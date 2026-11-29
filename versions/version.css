@@ -76,6 +76,8 @@
 
 /* Tous les écrans du téléphone */
 .page-version .dz-ecrans { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 36px 24px; }
+/* Les fenêtres du Mac (images-release.py) : une par ligne, à la largeur de la colonne. */
+.page-version .dz-fenetres { grid-template-columns: 1fr; }
 
 /* La bascule clair/sombre : sous chaque écran qui existe aussi en sombre, seulement là. */
 .page-version figure > .bascule { margin: 12px 0 0; }

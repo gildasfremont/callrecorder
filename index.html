@@ -57,7 +57,7 @@
   </div>
 
   <div class="stage">
-    <img class="decoupe" id="appels" srcset="img/appels-1280w.webp?v=2 1280w, img/appels.webp?v=2 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="img/appels.webp?v=2" width="2560" height="1582" alt="La fenêtre de Callrecorder, avec les appels d’octobre d’un directeur financier&nbsp;: par-dessus la liste, la revue budgétaire sur Teams avec Sophie, Karim et Julie, ses captures de la visio, les répliques horodatées de chacun et le lecteur en bas.">
+    <img class="decoupe" id="appels" srcset="img/appels-1280w.webp?v=3 1280w, img/appels.webp?v=3 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="img/appels.webp?v=3" width="2560" height="1582" alt="La fenêtre de Callrecorder, avec les appels d’octobre d’un directeur financier&nbsp;: par-dessus la liste, la revue budgétaire sur Teams avec Sophie, Karim et Julie, ses captures de la visio, les répliques horodatées de chacun et le lecteur en bas.">
     <img class="pixel" data-tab="appel" srcset="img/pixel-7-300w.webp 300w, img/pixel-7.webp?v=3 600w" sizes="(max-width: 1080px) 23vw, 241px" src="img/pixel-7.webp?v=3" width="600" height="1270" alt="Devant, un Google Pixel 7 ouvert sur l’app Callrecorder&nbsp;: la même liste, de la revue budgétaire du 31 octobre à la Caisse Régionale Sud, avec un appel WhatsApp et deux appels téléphoniques.">
     <img class="pixel" data-tab="reunion" hidden srcset="img/pixel-7-reunion-300w.webp 300w, img/pixel-7-reunion.webp 600w" sizes="(max-width: 1080px) 23vw, 241px" src="img/pixel-7-reunion.webp" width="600" height="1270" alt="Devant, un Google Pixel 7 qui a enregistré la revue mensuelle dans la salle, ouvert sur ses répliques&nbsp;: vous, Voix 1 et Voix 2.">
     <img class="pixel" data-tab="note" hidden srcset="img/pixel-7-notes-300w.webp 300w, img/pixel-7-notes.webp 600w" sizes="(max-width: 1080px) 23vw, 241px" src="img/pixel-7-notes.webp" width="600" height="1270" alt="Devant, un Google Pixel 7 qui écoute depuis 8 h&nbsp;: le Journal en tête, puis les enregistrements de la semaine, dont un appel WhatsApp et un appel téléphonique.">
@@ -398,9 +398,9 @@
       reunion: "La fenêtre de Callrecorder\u00a0: la revue mensuelle avec un transporteur, enregistrée en salle, ouverte par-dessus la liste\u00a0; sa transcription alterne «\u00a0Moi\u00a0», «\u00a0Voix\u00a01\u00a0» et «\u00a0Voix\u00a02\u00a0», chacune dans sa couleur.",
       note: "La fenêtre de Callrecorder\u00a0: les enregistrements d’une responsable marketing, du 27 au 30 octobre, avec les notes vocales qu’elle s’est dictées, chacune avec son heure, entre ses visios et un appel."
     };
-    const srcs = { appel: "img/appels.webp?v=2", reunion: "img/appels-reunion.webp?v=3", note: "img/appels-note.webp?v=2" };
+    const srcs = { appel: "img/appels.webp?v=3", reunion: "img/appels-reunion.webp?v=4", note: "img/appels-note.webp?v=3" };
     // La variante réduite pour les petits écrans (scripts/images.py).
-    const small = { appel: "img/appels-1280w.webp?v=2", reunion: "img/appels-reunion-1280w.webp?v=3", note: "img/appels-note-1280w.webp?v=2" };
+    const small = { appel: "img/appels-1280w.webp?v=3", reunion: "img/appels-reunion-1280w.webp?v=4", note: "img/appels-note-1280w.webp?v=3" };
     const set = tab => small[tab] + " 1280w, " + srcs[tab] + " 2560w";
     Object.keys(srcs).forEach(tab => { const i = new Image(); i.sizes = img.sizes; i.srcset = set(tab); i.src = srcs[tab]; });
     document.querySelectorAll(".tabs:not(.install-tabs) button").forEach(button => button.addEventListener("click", () => {
