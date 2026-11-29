@@ -59,16 +59,16 @@
         </div></details>
         <details class="row" id="claude"><summary>Donner à Claude l’accès à vos enregistrements</summary><div class="answer">
           <ol>
-            <li>Si Claude était installé avant Callrecorder, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Intégrations</b>, puis <b>Claude</b>. Activez <b>Accès des agents à vos enregistrements</b>&nbsp;: Claude Code, Claude Desktop et Codex (en bêta) sont reliés.</li>
+            <li>Si Claude était installé avant Callrecorder, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Claude</b>. Activez <b>Accès des agents à vos enregistrements</b>&nbsp;: Claude Code, Claude Desktop et Codex (en bêta) sont reliés.</li>
             <li>Quittez Claude, puis relancez-le.</li>
             <li>Demandez-lui par exemple&nbsp;: «&nbsp;Qu’est-ce que j’ai promis à Paul jeudi&nbsp;?&nbsp;»</li>
           </ol>
-          <img class="decoupe extrait" src="../img/fenetre/agents.webp?v=1" width="1408" height="422" loading="lazy" alt="Intégrations, la partie Agents&nbsp;: Claude, Claude Code, Codex et Autre agent, chacun avec son état, relié ou non.">
+          <img class="decoupe extrait" src="../img/fenetre/agents.webp?v=1" width="1408" height="422" loading="lazy" alt="Agents&nbsp;: Claude, Claude Code, Codex et Autre agent, chacun avec son état, relié ou non.">
         </div></details>
         <details class="row" id="autre-assistant"><summary>Relier vos enregistrements à un autre agent IA</summary><div class="answer">
           <p>Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Callrecorder est un serveur MCP local&nbsp;: Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.</p>
           <ol>
-            <li>Dans la barre latérale de la fenêtre, ouvrez <b>Intégrations</b>, puis <b>Autre agent</b>.</li>
+            <li>Dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Autre agent</b>.</li>
             <li>Si l’agent sait modifier lui-même sa configuration, comme Cursor en mode agent, cliquez sur <b>Copier la consigne</b>. Collez-la-lui dans une conversation.</li>
             <li>Sinon, cliquez sur <b>Copier la configuration MCP</b>. Collez-la dans le fichier de configuration de l’agent, par exemple <code>~/.cursor/mcp.json</code> ou <code>~/.gemini/settings.json</code>.</li>
             <li>Redémarrez l’agent, puis demandez-lui&nbsp;: «&nbsp;Liste mes derniers appels&nbsp;».</li>
@@ -198,7 +198,7 @@
       <p class="group-label">Si ça coince</p>
       <div class="group">
         <details class="row" id="claude-ne-voit-pas"><summary>Claude ne voit pas vos appels</summary><div class="answer">
-          <p>Quittez complètement Claude (⌘Q), puis relancez-le&nbsp;: il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez <b>Intégrations&nbsp;› Claude</b> dans Callrecorder et vérifiez que <b>Accès des agents à vos enregistrements</b> est activé.</p>
+          <p>Quittez complètement Claude (⌘Q), puis relancez-le&nbsp;: il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez <b>Agents&nbsp;› Claude</b> dans Callrecorder et vérifiez que <b>Accès des agents à vos enregistrements</b> est activé.</p>
         </div></details>
         <details class="row" id="erreur-installation"><summary>Une erreur pendant l’installation</summary><div class="answer">
           <p>Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent&nbsp;: l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.</p>
