@@ -11,8 +11,8 @@
 <meta property="og:site_name" content="Callrecorder">
 <meta property="og:title" content="Callrecorder · Souvenez-vous de tout">
 <meta property="og:description" content="Callrecorder se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, de vos réunions et de vos notes vocales&nbsp;: une mémoire que vos agents IA consultent.">
-<meta property="og:url" content="https://gildasfremont.github.io/callrecorder/">
-<meta property="og:image" content="https://gildasfremont.github.io/callrecorder/img/partage/accueil-1e55993c.jpg">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/img/partage/accueil-1e55993c.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Callrecorder, souvenez-vous de tout&nbsp;: un micro de radio dessiné à l’encre et à l’aquarelle.">
@@ -196,7 +196,7 @@
       </div>
 
       <div class="install">
-        <div class="ailleurs" hidden><p>Callrecorder s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.</p><a class="button default" href="mailto:?subject=Callrecorder&amp;body=https%3A%2F%2Fgildasfremont.github.io%2Fcallrecorder%2F%23installation" data-partage>Envoyer le lien</a></div>
+        <div class="ailleurs" hidden><p>Callrecorder s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.</p><a class="button default" href="mailto:?subject=Callrecorder&amp;body=https%3A%2F%2Fcallrecorder.gildas.fyi%2F%23installation" data-partage>Envoyer le lien</a></div>
 
         <div class="choix">
           <div class="volets">
@@ -218,7 +218,7 @@
             </ul>
             <p class="ajout" hidden></p>
             <div class="avec">
-              <button class="prompt" type="button" data-copy="msg" title="Copier le message"><span id="msg">Installe Callrecorder sur mon Mac&nbsp;: <br><span class="url">https://gildasfremont.github.io/<wbr>callrecorder/<wbr>agents.md</span></span><span class="hint" aria-hidden="true">Copier</span></button>
+              <button class="prompt" type="button" data-copy="msg" title="Copier le message"><span id="msg">Installe Callrecorder sur mon Mac&nbsp;: <br><span class="url">https://callrecorder.gildas.fyi/<wbr>agents.md</span></span><span class="hint" aria-hidden="true">Copier</span></button>
               <ol class="steps"></ol>
               <p class="help">Un souci en route&nbsp;? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations&nbsp;? Reliez-la dans Callrecorder, Réglages&nbsp;› Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac&nbsp;: passez par leur app, <a href="https://claude.ai/download">Claude pour Mac</a> par exemple.</p>
             </div>
@@ -345,7 +345,7 @@
     const link = box.querySelector("[data-partage]");
     if (navigator.share) link.addEventListener("click", e => {
       e.preventDefault();
-      navigator.share({ title: "Callrecorder", url: "https://gildasfremont.github.io/callrecorder/#installation" }).catch(() => {});
+      navigator.share({ title: "Callrecorder", url: "https://callrecorder.gildas.fyi/#installation" }).catch(() => {});
     });
   })();
 </script>

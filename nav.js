@@ -1,3 +1,5 @@
+// Le site est servi à callrecorder.gildas.fyi ; l'ancienne adresse sur GitHub Pages y renvoie, page pour page.
+if (location.hostname === "gildasfremont.github.io") location.replace("https://callrecorder.gildas.fyi" + location.pathname.replace(/^\/callrecorder/, "") + location.search + location.hash);
 // La barre du haut : cachée en descendant, de retour dès qu'on remonte, toujours là tout en haut de la page.
 (() => {
   const nav = document.querySelector(".nav");

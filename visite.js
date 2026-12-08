@@ -1,7 +1,7 @@
 // La fréquentation, sans cookie : la page vue et le site d'où l'on vient, puis deux gestes, copier la ligne
 // d'installation et ouvrir le message. Le service compte par jour ; rien ne part depuis une copie locale du site.
 (function () {
-  if (location.hostname !== 'gildasfremont.github.io' || !navigator.sendBeacon) return;
+  if (location.hostname !== 'callrecorder.gildas.fyi' || !navigator.sendBeacon) return;
   var endpoint = 'https://callrecorder-notes.vercel.app/api/visite';
   function send(data) {
     data.page = location.pathname;
