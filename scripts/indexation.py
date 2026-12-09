@@ -3,6 +3,7 @@
 
     python3 scripts/indexation.py            refait robots.txt, sitemap.xml, llms.txt, llms-full.txt
                                              et pose dans chaque page son lien canonique et son og:url
+    python3 scripts/indexation.py --indexnow signale toutes les pages aux moteurs IndexNow (Bing…), site en ligne
     python3 scripts/indexation.py --verifie  vérifie seulement ; 1 si un fichier n'est plus à jour
 
 À relancer après tout ajout ou changement de page. Tout se déduit des pages elles-mêmes (titre, description,
@@ -149,7 +150,24 @@ def construire():
     return sorties
 
 
+def indexnow():
+    """Signale toutes les pages du sitemap aux moteurs qui suivent IndexNow (Bing, Yandex, Seznam…), une fois le
+    site en ligne. La clé est le fichier `<32 caractères hexadécimaux>.txt` à la racine, qui contient la même chose."""
+    import json
+    import urllib.request
+    cle = next(p.stem for p in RACINE.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem))
+    adresses = re.findall(r"<loc>([^<]+)</loc>", (RACINE / "sitemap.xml").read_text(encoding="utf-8"))
+    hote = SITE.split("//")[1]
+    corps = json.dumps({"host": hote, "key": cle, "keyLocation": f"{SITE}/{cle}.txt", "urlList": adresses}).encode()
+    requete = urllib.request.Request("https://api.indexnow.org/indexnow", data=corps,
+                                     headers={"Content-Type": "application/json; charset=utf-8"})
+    with urllib.request.urlopen(requete) as reponse:
+        print(f"IndexNow : {len(adresses)} pages signalées ({reponse.status}).")
+
+
 def main():
+    if "--indexnow" in sys.argv:
+        return indexnow()
     verifie = "--verifie" in sys.argv
     perimes = []
     for chemin, contenu in construire().items():
