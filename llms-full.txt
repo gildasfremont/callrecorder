@@ -1,0 +1,2515 @@
+# Callrecorder · tout le site
+
+Source : https://callrecorder.gildas.fyi/ ; chaque page est séparée par une ligne « --- ».
+
+---
+
+URL : https://callrecorder.gildas.fyi/
+
+Aller au contenu
+
+# Souvenez-vous de tout
+
+Vos conversations mémorisées, transcrites sur votre Mac sans y penser et accessibles à vos agents IA.
+
+Claude
+
+Pour le conseil du 20 : qu’est-ce que les banques m’ont vraiment dit sur la ligne de crédit ce mois-ci ?
+
+5 appels lus : la revue budgétaire et 4 appels avec les banques
+
+Deux banques sur trois renouvellent, mais pas aux mêmes conditions :
+
+- « On renouvelle, mais avec un covenant sur la dette nette. » Banque Aurore, 28 oct.
+
+- « On peut monter à trois millions si vous nous donnez vos prévisions de trésorerie. » Banque Ferrand, 23 oct.
+
+- « Le comité ne se réunit pas avant décembre. » Caisse Régionale Sud, 21 oct.
+
+En revue budgétaire, vous avez dit « rien d’inquiétant » : c’est vrai pour deux banques, pas pour la Caisse Régionale. À dire à Sophie avant le conseil.
+
+Claude
+
+À la revue de jeudi, qu’est-ce que Transports Morel s’est engagé à faire, et pour quand ?
+
+1 réunion lue : revue mensuelle avec Transports Morel, 29 oct.
+
+Trois engagements, le premier dès mercredi :
+
+- « Je vous mets un chauffeur dédié sur Lyon dès le 4 novembre. » les retards
+
+- « Je vous envoie l’avoir d’octobre avant le 15. » la casse
+
+- « Sept heures, c’est noté, je le mets dans le contrat. » l’arrivée au quai
+
+Le filmage des palettes au quai n’a pas de date. Je peux préparer un mail qui confirme les quatre points.
+
+Claude
+
+Range ce que je me suis dicté cette semaine.
+
+5 notes vocales lues, du 27 au 30 oct.
+
+À faire
+
+- Relancer l’agence pour les visuels du salon, avant mercredi
+
+- Vérifier le budget LinkedIn : 80 % du trimestre déjà dépensés  Idées
+
+- Noël : le prénom dans l’objet du mail
+
+- Webinaire de jeudi : les chiffres de l’étude en premier  Perso
+
+- Réserver le resto pour l’anniversaire de Léa, samedi
+
+Je peux ajouter les deux premières à vos rappels.
+
+Installer Callrecorder
+
+macOS 15 ou plus récent · Mac M1 ou plus récent
+
+Enregistre ce qui se dit sur
+
+et s’en souvient pour
+
+## Vos appels s’ajoutent à votre mémoire
+
+Votre agent la consulte quand vous lui posez une question.
+
+### Une seule installation
+
+Votre IA l’installe avec vous, ou vous installez tout sur le Mac. Callrecorder demande lui-même ses autorisations, puis démarre avec votre Mac.
+
+### Une mémoire qui se constitue toute seule
+
+Zoom, Teams, Meet, FaceTime, WhatsApp : chaque appel est enregistré dès qu’il commence, et transcrit dès qu’il se termine.
+
+### Les réunions autour d’une table
+
+Un rendez-vous dans une salle, sans visio : posez le Mac sur la table et cliquez sur Enregistrer une réunion. La réunion s’ajoute à votre mémoire comme un appel.
+
+### Vos téléphones
+
+Les appels de l’iPhone, pris sur le Mac, s’ajoutent à votre mémoire, sans rien installer sur l’iPhone. Sur Android, l’app Callrecorder enregistre vos appels et vos réunions, puis les envoie au Mac. En bêta.
+
+### Raccrochez : votre agent est déjà au courant
+
+Demandez ce qui a été promis, décidé ou oublié : Claude, Codex et les autres agents consultent votre mémoire et vous répondent, avec l’appel et l’heure de chaque citation. Rien à copier-coller.
+
+### L’audio reste sur votre Mac
+
+La transcription se fait sur place, sans compte ni serveur. L’audio ne quitte le Mac que si vous placez vos enregistrements dans Google Drive, iCloud Drive ou Dropbox.
+
+Le fonctionnement en détail
+
+## Installez avec votre assistant IA
+
+macOS 15 ou plus récent · Mac M1 ou plus récent
+
+Callrecorder s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.Envoyer le lien
+
+- Installe avec vous
+
+- Améliore chaque transcription
+
+- Répond sur vos conversations
+
+Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations ? Reliez-la dans Callrecorder, Réglages › Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac : passez par leur app, Claude pour Mac par exemple.
+
+### Pas d’IA
+
+- CollerLa ligne dans le Terminal : ⌘ Espace, tapez « Terminal », puis Entrée.
+
+- AutoriserCallrecorder s’ouvre et demande le micro, le son des apps, puis l’écran, facultatif : cliquez sur Autoriser quand macOS le demande. Pour l’écran, macOS demande aussi Touch ID ou votre mot de passe.
+
+- LireLisez le texte affiché après le bip. Cette lecture devient votre premier enregistrement : il est dans Callrecorder, dans la barre des menus.
+
+Rien ne part de votre Mac, aucune IA n’est reliée. À la fin, Réglages › Agents s’ouvre : vous y reliez la vôtre si vous le voulez. Des chiffres techniques aident à améliorer l’app : ils ne partent que si vous le cochez, dans Réglages › Général.
+
+---
+
+URL : https://callrecorder.gildas.fyi/fonctionnalites/
+
+Aller au contenu
+
+# Fonctionnement
+
+Callrecorder garde les appels, les réunions et les notes de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
+
+## Les appels s’enregistrent dès qu’ils commencent
+
+Callrecorder se met en route dès qu’une application d’appel utilise le micro du Mac, et s’arrête quand elle le libère. Une visio Zoom est enregistrée, comme l’appel du client qui vous rappelle sur WhatsApp sans prévenir ou la réunion ouverte dans un onglet de Chrome. Si vous avez un iPhone, les appels que vous passez ou prenez sur le Mac grâce à Continuité le sont aussi, sans rien installer sur le téléphone ; ceux que vous décrochez sur l’iPhone lui-même ne le sont pas. Siri et la dictée, qui se servent pourtant du micro, ne déclenchent rien, et une visio où personne ne parle en face ne laisse rien dans votre liste.
+
+Ce matin, vous rejoignez la visio d’un client avec votre adresse personnelle plutôt qu’avec celle du travail : elle est enregistrée quand même, car l’enregistrement ne dépend d’aucun compte. Aucun robot n’y entre et personne n’est prévenu, c’est donc à vous de dire que vous enregistrez. Si vous coupez l’enregistrement en cours de route, il ne repart pas avant la fin de l’appel.
+
+Choisir les apps et les sites enregistrésEnregistrer les appels de votre iPhone
+
+## Les réunions, les notes et les appels du téléphone rejoignent la même liste
+
+Autour d’une table, sans visio, c’est vous qui lancez l’enregistrement en cliquant sur Enregistrer. Entre deux appels, une idée vous vient : vous appuyez sur fn + D, où que vous soyez sur le Mac, vous la dites, puis vous appuyez sur Entrée. La note est aussitôt transcrite et datée.
+
+Un téléphone Android relié au Mac bêta enregistre aussi. Il garde vos appels téléphoniques ordinaires et ceux de WhatsApp avec les deux voix, et peut lancer seul l’enregistrement des rendez-vous de votre agenda où vous êtes vraisemblablement plusieurs : un déjeuner, un entretien, une réunion avec des invités, mais pas une plage notée « Prépa ». Votre IA voit lesquels seront enregistrés dans les sept jours à venir, et change la règle si vous le lui demandez. Le son part ensuite sur le Mac, qui le transcrit ; le téléphone n’en garde qu’une version légère.
+
+Si vous avez passé la matinée en visio sur le Mac et l’après-midi au téléphone, vous retrouvez toute la journée dans l’ordre ; un onglet par appareil permet de n’en afficher qu’un bêta. Quand une visio se poursuit au téléphone, vous réunissez les deux enregistrements en une seule conversation. Si vous avez lancé une réunion avec le téléphone et que le Mac s’endort, le téléphone continue, et vous retrouvez une seule conversation.
+
+Enregistrer une réunion en face à facePrendre une note vocaleRelier un téléphone AndroidRéunir deux enregistrements d’une même conversation
+
+## Chaque enregistrement garde le rendez-vous qui lui correspond
+
+Si vous lui donnez accès à votre agenda, Callrecorder le lit au moment de chaque conversation. Mardi à 10 h, vous avez « Point fournisseur », qui chevauche un autre créneau : l’enregistrement garde le rendez-vous pour lequel il a été lancé, et note l’autre comme ayant lieu en même temps. Un congé posé sur toute la journée n’est jamais pris pour une réunion. Si le point fournisseur revient chaque mardi, votre IA retrouve les autres fois de la série.
+
+Pour ce point fournisseur, Claude relit ensuite la transcription avec votre compte Claude. Il s’aide de l’agenda, des contacts et de ce qui était à l’écran pour écrire correctement les noms ; il dit aussi qui parle, trouve le vrai début et la vraie fin de la réunion, et repère les moments où quelqu’un demande à ne pas être enregistré, ou dit « garde ça pour toi ». Cette relecture se coupe si vous préférez.
+
+## La transcription se fait sur le Mac
+
+Prenons un appel passé du bureau, sans casque, avec un fournisseur qui passe de l’anglais au français. La voix de votre interlocuteur sort du haut-parleur et revient dans votre micro : Callrecorder la retire avant de transcrire, et chaque passage est transcrit dans sa langue (sur macOS 26). Il reconnaît aussi votre voix, qu’il apprend en écoutant vos notes et vos appels passés au casque, et l’inscrit sous le nom « Moi ». La transcription ne passe par aucun compte ni aucun serveur.
+
+Si le Mac est déjà très occupé à ce moment-là, la transcription avance par morceaux, que vous pouvez lire au fur et à mesure. S’il se met en veille, elle reprend à son réveil, et aucune mise à jour ne vient l’interrompre.
+
+Écouter une seule voix, nommer une voixRetranscrire, ou relire avec Claude
+
+## Votre IA lit toute la conversation
+
+Callrecorder ne rédige pas de compte rendu. Il garde la transcription complète et la met à la disposition de l’IA dont vous vous servez : Claude Code et Claude Desktop y sont reliés dès l’installation, Codex aussi bêta ; Cursor, VS Code ou Gemini CLI demandent trois lignes de configuration. C’est votre IA qui rédige un résumé ou un message de relance, quand vous le lui demandez.
+
+Vous pouvez par exemple demander à Claude ce que vous avez promis à Paul jeudi : il retrouve l’appel et cite la phrase, avec l’heure. Comme la recherche porte sur le sens, il trouve le passage même si vous ne vous rappelez plus les mots exacts.
+
+Quand vous préparez la suite d’une réunion avec Claude Code, il suffit de copier son identifiant (clic droit sur l’enregistrement) et de le donner à Claude : il lit lui-même la réunion, sans que vous ayez à la lui résumer. Depuis la transcription, vous pouvez aussi envoyer un passage à Claude, avec les répliques qui l’entourent et ce qui était à l’écran.
+
+Claude range les nouveaux appels dans des groupes décrits chacun d’une phrase, un client ou un recrutement par exemple. Si un client est confidentiel, vous pouvez fermer son groupe à votre IA : aucune IA ne lit alors ses enregistrements, pas même la relecture, et aucune copie ne les emporte.
+
+Donner à Claude l’accès à vos enregistrementsRelier vos enregistrements à un autre agent IARanger vos enregistrements en groupes
+
+## Vos conversations restent lisibles sans Callrecorder
+
+C’est un engagement : vos conversations vous appartiennent, et vous devez pouvoir vous en servir sans Callrecorder. Chaque enregistrement est un dossier sur votre Mac, avec le texte en Markdown et le son en M4A, des formats que d’autres outils savent lire ; ils resteraient lisibles si Callrecorder disparaissait. Votre IA y accède par MCP, un protocole ouvert que suivent Claude, Codex, Cursor et beaucoup d’autres : si vous en changez, la nouvelle lit les mêmes conversations, sans export ni conversion.
+
+Une fois transcrit, l’enregistrement s’allège, et son audio part à la corbeille au bout de sept jours, à moins que vous ne choisissiez de le garder. Le texte reste. Le corriger n’efface rien : chaque version est conservée.
+
+Garder l’audio d’un enregistrementCopier ou exporter une transcription
+
+---
+
+URL : https://callrecorder.gildas.fyi/guides/
+
+Aller au contenu
+
+# Guides
+
+Démarrer
+
+Ouvrir la fenêtre de Callrecorder
+
+Cliquez sur l’icône de Callrecorder dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Conversations (⌘0) l’ouvre aussi.
+
+En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Écoute en continu (⌘2), Contacts, Agents et Local. En bas, Intégrations et Autorisations. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
+
+- Si Claude était installé avant Callrecorder, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Accès des agents à vos enregistrements : Claude Code, Claude Desktop et Codex (en bêta) sont reliés.
+
+- Quittez Claude, puis relancez-le.
+
+- Demandez-lui par exemple : « Qu’est-ce que j’ai promis à Paul jeudi ? »    Relier vos enregistrements à un autre agent IA
+
+Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Callrecorder est un serveur MCP local : Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.
+
+- Dans la barre latérale de la fenêtre, ouvrez Agents, puis Autre agent.
+
+- Si l’agent sait modifier lui-même sa configuration, comme Cursor en mode agent, cliquez sur Copier la consigne. Collez-la-lui dans une conversation.
+
+- Sinon, cliquez sur Copier la configuration MCP. Collez-la dans le fichier de configuration de l’agent, par exemple ~/.cursor/mcp.json ou ~/.gemini/settings.json.
+
+- Redémarrez l’agent, puis demandez-lui : « Liste mes derniers appels ».
+
+La configuration tient en trois lignes : un serveur nommé calls, la commande /Applications/CallRecorder.app/Contents/MacOS/CallRecorder et l’argument mcp.  Revoir les autorisations et les réglages
+
+Les réglages sont dans la barre latérale de la fenêtre (⌘,) : Agents et Local en haut, Intégrations et Autorisations en bas. Quand il manque quelque chose, un badge le signale sur l’entrée concernée, par exemple le micro sur Autorisations. Le panneau de la barre des menus le dit aussi, avec le bouton Autoriser.
+
+Autorisations donne chaque accès d’un clic. Les accès y sont rangés par usage : Enregistrement, Transcription, Pendant l’appel, Notifications et Protection des données. Vous y réglez aussi les apps et les sites enregistrés, la reconnaissance de votre voix, les captures d’écran, la pastille et l’icône de la barre des menus. Local règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent.  Choisir les apps et les sites enregistrés
+
+Dans la barre latérale, ouvrez Autorisations › Apps et sites. Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien : Google Meet, Zoom, Teams, WhatsApp Web, Slack… Callrecorder reconnaît le site au titre de la fenêtre. Autres sites couvre les appels qu’il ne reconnaît pas.  Vérifier que tout s’enregistre : la page État
+
+En bas à droite de la fenêtre, cliquez sur la version, puis sur État. La page montre ce que Callrecorder a enregistré et transcrit ces 7 derniers jours, ce que les agents ont lu, les appels où le micro ou le son des apps n’a rien capté, ce qui attend et ce qui a échoué. Échap ramène aux enregistrements.
+
+Enregistrer
+
+Enregistrer une réunion en face à face
+
+Posez le Mac sur la table, entre vous. Cliquez sur Enregistrer, en haut à droite de la fenêtre (⌘N), ou sur l’icône de Callrecorder dans la barre des menus, puis sur Enregistrer une réunion. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur Arrêter l’enregistrement (⌘N). La transcription suit.
+
+Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois que Callrecorder l’a apprise à partir de vos notes et de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Prendre une note vocale
+
+- Dans Autorisations, activez Prise de note rapide.
+
+- Autorisez Callrecorder dans Réglages Système › Confidentialité et sécurité › Accessibilité, pour que fn + D fonctionne. Le bouton Ouvrir Réglages Système y mène.
+
+- Dans n’importe quelle app, appuyez sur fn + D : Callrecorder enregistre une note. Parlez, puis appuyez sur Entrée.
+
+Sans fn + D, choisissez Prendre une note (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur Enregistrer. La note est transcrite aussitôt et rangée dans le groupe Notes. Le filtre Notes de la recherche rassemble les notes. Claude et les autres agents la lisent comme un appel.  Capturer l’écran pendant un appel
+
+Callrecorder capture déjà la fenêtre de l’appel quand l’affichage change. Pour garder une diapositive ou un document tout de suite :
+
+- Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur Capturer dans la pastille. Dans le panneau de la barre des menus, cliquez sur Capturer l’appel.
+
+- Ou, depuis n’importe quel bureau, appuyez sur fn + S : un son confirme la capture, sans ouvrir Callrecorder. Ce raccourci demande l’accès Accessibilité, le même que fn + D.
+
+En réunion, la capture prend la fenêtre au premier plan, une présentation ou un document par exemple. Dans l’enregistrement, chaque capture se place sous la réplique qu’elle accompagne. Cliquez sur une capture pour l’afficher en grand. Les flèches du clavier passent d’une capture à l’autre.  Enregistrer les appels de votre iPhone
+
+Grâce à Continuité, le Mac sert de combiné à votre iPhone : la voix passe par le micro et les haut-parleurs du Mac, et Callrecorder l’enregistre.
+
+- Sur l’iPhone, ouvrez Réglages › Téléphone › Appels sur d’autres appareils, puis activez votre Mac.
+
+- Vérifiez que l’iPhone et le Mac utilisent le même compte Apple et sont sur le même Wi-Fi.
+
+- Passez vos appels depuis le Mac, dans l’app Téléphone (FaceTime avant macOS 26), et décrochez sur le Mac ceux qui arrivent.
+
+Un appel décroché sur l’iPhone lui-même ne passe pas par le Mac : il n’est pas enregistré.  Relier un téléphone Android (bêta)
+
+Dans la barre latérale, ouvrez Écoute en continu, puis cliquez sur Ajouter un appareil. Callrecorder vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : Manuel, Événements du calendrier ou Tout le temps.  Arrêter ou supprimer un enregistrement
+
+Pendant l’enregistrement, cliquez sur Arrêter l’enregistrement. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Pour effacer l’enregistrement en cours, faites un clic droit sur l’icône de la barre des menus, puis choisissez Supprimer cet appel.
+
+Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur ⌘⌫. Vous pouvez aussi ouvrir son menu ⋯, puis choisir Supprimer… L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur Annuler dans le message qui s’affiche, ou appuyez sur ⌘Z. Les derniers enregistrements supprimés restent aussi dans Local › Récemment supprimés.
+
+Au quotidien
+
+Retrouver et réécouter un enregistrement
+
+Dans Enregistrements, tout se suit par jour, le plus récent en haut. Cliquez sur Jours, dans la barre d’outils, pour voir un jour par ligne, puis sur un jour pour y aller.
+
+Cliquez sur un enregistrement : il s’ouvre par-dessus la liste, avec le lecteur en bas. Espace lit ou met en pause. Cliquez sur l’onde ou sur l’heure d’une réplique pour aller à ce moment. La vitesse va jusqu’à 2×. Échap, la croix ou un clic à côté referment l’enregistrement. Double-cliquez dessus pour l’ouvrir dans sa propre fenêtre (⌘O).   Chercher dans vos enregistrements
+
+Appuyez sur ⌘F, ou cliquez sur Rechercher, en haut de la barre latérale. La recherche fouille les titres et les transcriptions, et trouve aussi les personnes et les réglages. Les enregistrements les plus pertinents viennent d’abord. Entrée ouvre le premier. Échap ou la croix du champ ferment la recherche.
+
+Le temps de la recherche, la barre latérale devient la liste des filtres : une période, Appels, Réunions, Notes, Personnes, puis vos groupes. Si aucun filtre n’est allumé, tout s’affiche.
+
+Dans un enregistrement ouvert, la loupe (⌥⌘F) cherche dans son seul texte : Entrée ou ⌘G passent au mot suivant, ⇧⌘G au précédent.    Écouter une seule voix, nommer une voix
+
+Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Dans le menu des pistes, choisissez ce que vous entendez : Tout entendre, Sans ma voix ou Sans en face.
+
+Pour nommer une voix, cliquez sur son nom, dans cette ligne ou dans la transcription, puis tapez son vrai nom. Pour une voix de télévision ou de radio, choisissez C’est un média.   Envoyer un passage à Claude ou le corriger
+
+Dans la transcription, survolez une réplique : son menu ⋯ propose de l’écouter, de l’envoyer ou de la corriger. Pour un passage de plusieurs répliques, cliquez sur Choisir un passage à partir d’ici, puis cliquez sur la dernière en maintenant ⇧. Une barre apparaît en bas : Écouter n’y joue que ce passage.
+
+- Envoyer à Claude ouvre une conversation avec le passage et ce qui l’entoure : les répliques d’avant et d’après, ce qui était à l’écran. Le même menu propose aussi de l’envoyer à Cowork ou à ChatGPT, ou de copier le tout avec son contexte.
+
+- Modifier… corrige la réplique sur place : Entrée valide, Échap annule. La correction crée une nouvelle transcription, et la précédente reste dans les versions. Attribuer à donne la réplique à une autre voix. Autres transcriptions du passage… montre ce que chaque transcription avait entendu.   Tout ce que Callrecorder sait d’un enregistrement : Détail
+
+Dans un enregistrement ouvert, appuyez sur ⌘I, ou choisissez Détail dans son menu ⋯. Une feuille rassemble tout ce que Callrecorder en sait : l’enregistrement (titre, groupe, lieu), les réserves, le texte, le son, les voix, ce qui était montré à l’écran, ce qui était ouvert sur le Mac pendant ce temps, les agents qui l’ont lu, et ce qui s’est enregistré au même moment. Échap la referme.  Retranscrire, ou relire avec Claude
+
+Ouvrez le menu ⋯ de l’enregistrement, en haut. Nouvelle transcription retranscrit l’enregistrement. Relire avec Claude fait relire la dernière transcription par Claude, qui s’aide de ce qui était à l’écran pendant l’appel. Chaque relecture crée une nouvelle version. Versions, dans le même menu, les liste toutes et coche celle que vous lisez.  Copier ou exporter une transcription
+
+Dans le menu ⋯ de l’enregistrement, Copier la transcription (⇧⌘C) met tout le texte dans le presse-papiers. Exporter l’enregistre en texte, Word, PDF, Markdown ou sous-titres. La même commande se trouve dans Fichier › Exporter la transcription. Vos transcriptions sont aussi en Markdown dans le dossier CallRecordings de votre dossier personnel.  Réunir deux enregistrements d’une même conversation
+
+Un appel coupé puis repris donne deux enregistrements. Pour les réunir :
+
+- Choisissez-les d’un ⌘-clic, ou cochez le rond qui apparaît au survol, dans la marge de la liste.
+
+- Cliquez sur Réunir…, dans la barre qui apparaît en bas, puis sur Réunir.
+
+Rien n’est perdu : les deux enregistrements n’en font plus qu’un, et la transcription repart.
+
+Ranger et garder
+
+Ranger vos enregistrements en groupes
+
+Un groupe réunit des enregistrements qui vont ensemble : un client, un recrutement, le perso. Pour ranger un enregistrement, ouvrez son menu ⋯, puis Groupe. Vous pouvez aussi le glisser sur la barre latérale : le temps du geste, elle montre vos groupes et Nouveau groupe. Pour en ranger plusieurs, choisissez-les, puis cliquez sur Groupe dans la barre du bas.
+
+Pour gérer les groupes, cliquez dans Rechercher, puis sur Gérer les groupes…, sous vos groupes. Cliquez sur Ajouter un sous-titre pour dire ce qu’un groupe rassemble, par exemple « Refonte de la boutique en ligne, du devis à la mise en ligne ». Après chaque appel, Claude se sert de ce sous-titre comme consigne. Quand il est sûr de lui, il range l’enregistrement dans le groupe qui lui correspond, et une petite icône Claude le signale. Il ne touche jamais à un enregistrement que vous avez déjà rangé.
+
+Pour fermer un groupe aux agents, éteignez Accessible aux agents. Aucun agent ne lit alors ses enregistrements, Claude compris, et aucune copie ne les emporte.  Héberger vos enregistrements en ligne (Google Drive, iCloud, Dropbox)
+
+Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de votre Mac. Si vous placez ce dossier dans Google Drive, iCloud Drive ou Dropbox, il est hébergé en ligne et sauvegardé si votre Mac se perd. Vous retrouvez alors vos transcriptions sur votre téléphone et vos autres ordinateurs. Aucun compte Callrecorder n’est nécessaire : c’est votre propre espace en ligne.
+
+- Installez l’app du service sur votre Mac, par exemple Google Drive pour ordinateur, puis connectez-vous. iCloud Drive est déjà là si vous l’avez activé dans Réglages Système.
+
+- Dans la barre latérale de Callrecorder, ouvrez Local. Sous Emplacements, cliquez sur Changer de dossier.
+
+- Dans la barre latérale de la fenêtre qui s’ouvre, cliquez sur Google Drive (ou iCloud Drive, Dropbox). Ouvrez Mon Drive ou un dossier à l’intérieur, puis cliquez sur Déplacer ici.
+
+Callrecorder y déplace le dossier CallRecordings avec tous vos enregistrements, puis redémarre. La ligne indique alors où ils sont.
+
+Les nouveaux enregistrements partent en ligne au fur et à mesure. Quand la durée de conservation de l’audio est passée, il part dans la corbeille du service. Le changement de dossier attend la fin de l’enregistrement ou de la transcription en cours. Pour revenir en arrière, choisissez à nouveau votre dossier personnel.
+
+Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie : Local › Emplacements › Ajouter une copie  Garder l’audio d’un enregistrement
+
+Une fois l’enregistrement transcrit et relu, le son d’origine s’efface et une version plus légère reste pour l’écoute. L’audio part à la corbeille au bout de 7 jours. Vous pouvez changer cette durée dans Local, à Conservation de l’audio. Avec Pour toujours, il reste jusqu’à ce que vous le supprimiez. La transcription et les captures restent. Au-dessus du lecteur, un avis dit quand l’audio partira, avec Garder l’audio.
+
+Pour le garder, choisissez Garder l’audio dans le menu ⋯ de l’enregistrement ou au clic droit dans la liste. Dans le menu Conversation, la commande s’appelle Garder l’enregistrement. Vous pouvez aussi le demander à Claude : « Garde l’enregistrement de cet appel ».
+
+Si ça coince
+
+Claude ne voit pas vos appels
+
+Quittez complètement Claude (⌘Q), puis relancez-le : il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez Agents › Claude dans Callrecorder et vérifiez que Accès des agents à vos enregistrements est activé.  Une erreur pendant l’installation
+
+Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent : l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.  Mettre Callrecorder à jour
+
+Callrecorder vous propose chaque nouvelle version. Mettre à jour apparaît alors dans la barre d’outils de la fenêtre, et Réglages porte l’étiquette « Mise à jour » dans le panneau de la barre des menus. Pour vérifier vous-même, cliquez sur la version en bas à droite de la fenêtre, puis sur Rechercher les mises à jour. Les changements de chaque version sont dans le journal des versions.
+
+---
+
+URL : https://callrecorder.gildas.fyi/technique/
+
+# Technique
+
+Modèles utilisés, veille et mesures de Callrecorder. Rien ici n’annonce une version.
+
+## Modèles utilisés
+
+Presque tout se calcule sur l’appareil qui enregistre. Seule la relecture par Claude part ailleurs, si vous l’avez.
+
+### Mac
+
+- TranscriptionSpeechTranscriber, le moteur d’Apple, depuis macOS 26. Avant, Whisper large-v3-turbo par whisper.cpp, avec Silero VAD pour ne garder que la parole.
+
+- Qui parleFluidAudio, qui porte en Core ML les modèles de pyannote : tours de parole et empreintes de voix.
+
+- Écho sans casqueUn filtre adaptatif retire du micro le son joué par le Mac. En essai, LocalVQE, un petit modèle de 2,3 Mo.
+
+- Voix à la réécouteL’isolation de voix d’Apple, jugée piste par piste, et un gain réglé réplique par réplique.
+
+- Bruits et paroleSoundAnalysis d’Apple classe les sons de l’écoute de fond.
+
+- Texte à l’écranVision d’Apple lit les captures de la fenêtre d’appel.
+
+- Recherche par le sensEn essai, EmbeddingGemma 300M par ONNX Runtime, sur le Mac.
+
+- RelectureClaude, par Claude Code s’il est connecté à votre compte : la transcription part alors chez Anthropic, sur votre forfait.
+
+### Téléphone
+
+- Parole et silenceSilero VAD, en ONNX.
+
+- Qui parleEn essai, WeSpeaker ResNet34-LM, en ONNX, avec l’empreinte de votre voix envoyée par le Mac.
+
+- MoteurONNX Runtime pour Android fait tourner les deux modèles.
+
+- Le resteLe Mac recalcule qui parle sur l’enregistrement entier, plus justement, et renvoie au téléphone un son allégé.
+
+### Données locales
+
+- Le sonEnregistré, transcrit et analysé sur le Mac ou le téléphone. Il ne part que si vous placez vos enregistrements dans un dossier synchronisé.
+
+- Les voixVotre empreinte reste sur vos appareils. Celles des autres servent le temps de la transcription, sans être gardées.
+
+- Les modèlesTéléchargés une fois depuis Hugging Face, puis utilisés hors ligne.
+
+### Stack
+
+- MacSwift et SwiftUI, sur macOS 15 et plus, Apple Silicon.
+
+- TéléphoneKotlin et Jetpack Compose, Android 10 et plus.
+
+- AgentsUn serveur MCP sur le Mac ouvre la mémoire aux agents IA reliés, sauf les enregistrements qui leur sont fermés.
+
+- MémoireDes fichiers ouverts, lisibles sans l’app : le son, la transcription en Markdown, les métadonnées en JSON.
+
+## Veille
+
+Chaque modèle, jugé sur quatre critères : tourner sur l’appareil, vite sur un M1 ou un Pixel, en français, sous une licence ouverte.
+
+### Transcription d’Apple Utilisé
+
+Pour transcrire sur le Mac
+
+developer.apple.com
+
+### Whisper large-v3-turbo Utilisé
+
+Pour transcrire avant macOS 26
+
+huggingface.co
+
+### FluidAudio Utilisé
+
+Pour dire qui parle sur le Mac
+
+huggingface.co
+
+### Isolation de voix d’Apple Utilisé
+
+Pour mettre les voix en avant à la réécoute
+
+### SoundAnalysis d’Apple Utilisé
+
+Pour classer les bruits et repérer la parole
+
+developer.apple.com
+
+### Silero VAD Utilisé
+
+Pour séparer la parole du silence
+
+github.com
+
+### EmbeddingGemma 300M Utilisé
+
+Pour chercher par le sens
+
+huggingface.co
+
+### Claude Utilisé
+
+Pour relire une transcription
+
+anthropic.com
+
+### LocalVQE En essai
+
+Pour retirer l’écho sans casque
+
+huggingface.co
+
+### WeSpeaker ResNet34-LM En essai
+
+Pour dire qui parle sur le téléphone
+
+huggingface.co
+
+### YAMNet En essai
+
+Pour reconnaître une télévision, une radio ou une vidéo au son, sur le téléphone et sur le Mac
+
+kaggle.com
+
+### Aussi regardés
+
+Reconnaissance vocale de Google · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · Nemotron, transcription multilingue · Nemotron 3 Diarization · WhisperKit · Qwen3-ASR · Cohere Transcribe · Canary 1B v2 · Voxtral Mini · Granite Speech 5 · sherpa-onnx · Reconnaissance de Google par Gemini Nano · Core AI et Create ML · DeepFilterNet3 · bge-reranker-v2-m3 · Conv-TasNet · SepFormer, MossFormer2, FRCRN, MetricGAN+, noisereduce · DAC 16 kHz · SNAC 32 kHz · DPDFNet2 · GTCRN.
+
+## Mesures
+
+33 mesures, du 27 octobre 2026 au 30 novembre 2026, sur de vraies conversations et un corpus fictif. Un modèle n’entre dans l’app qu’après avoir été mesuré.
+
+---
+
+URL : https://callrecorder.gildas.fyi/confidentialite/
+
+Aller au contenu
+
+# Données et confidentialité
+
+Pensez à informer vos interlocuteurs de l’enregistrement et à respecter la législation applicable.
+
+## Sur votre Mac
+
+L’audio est enregistré et transcrit sur votre Mac. Callrecorder y garde la transcription, des captures de la fenêtre d’appel et le texte qu’elles montrent. Une fois l’enregistrement transcrit et relu, le son d’origine est effacé et une version plus légère reste pour l’écoute, sauf pour les enregistrements dont vous gardez l’audio. L’audio part ensuite à la corbeille au bout de 7 jours, une durée réglable dans Local. Si elle est réglée sur « Pour toujours », la version légère reste jusqu’à ce que vous la supprimiez. Le reste est gardé jusqu’à ce que vous le supprimiez.
+
+Votre empreinte de voix, apprise sur vos notes et vos appels au casque, sert à reconnaître vos phrases. Dans la fenêtre de Callrecorder, Autorisations › Reconnaître ma voix la coupe et l’efface, sauf les copies gardées dans le dossier de chaque enregistrement où elle vous a reconnu. Les voix des autres servent à les distinguer le temps de la transcription : aucune empreinte n’en est gardée.
+
+Callrecorder ne lit les messages de WhatsApp que si vous activez Intégrations › Vocaux WhatsApp. Il n’y prend que les vocaux que vous vous envoyez à vous-même. macOS vous demande alors d’autoriser l’accès aux données de WhatsApp.
+
+## Sur votre téléphone Android
+
+L’app du téléphone enregistre sur le téléphone, puis envoie le son à votre Mac, par le câble ou par le réseau, en chiffré. Une fois le son rangé sur le Mac, le téléphone n’en garde que la transcription et une version légère des enregistrements récents.
+
+Les appels passés sur le téléphone se captent aussi par le Wi-Fi, sans réglage pour le couper. Le son que le téléphone entend avant et après une réunion est gardé à part, avec la même durée de conservation que le reste, et un agent relié peut le lire.
+
+## Les données qui quittent le Mac
+
+L’audio ne quitte le Mac que si vous placez le dossier des enregistrements dans Google Drive, iCloud Drive ou Dropbox, ou si vous y copiez des groupes (Local › Emplacements › Ajouter une copie) : ce service en garde alors une copie.
+
+Claude Code, Claude Desktop et Codex, s’ils sont installés, ont d’office accès à vos enregistrements. Un agent IA relié peut lire tous ceux qui ne sont pas dans un groupe fermé aux agents : transcriptions, texte lu à l’écran, captures. Tout ce qu’il lit part chez son éditeur, sauf s’il tourne sur votre Mac. Pour couper cet accès : Intégrations, à la page de chaque agent, la ligne « Accès des agents à vos enregistrements ».
+
+Si Claude Code est connecté à votre compte sur ce Mac, il relit chaque enregistrement, d’office : la transcription, les captures de la fenêtre d’appel, le texte lu à l’écran, les titres de vos groupes et votre nom partent chez Anthropic, sur votre forfait. Les groupes fermés aux agents n’y partent pas. Pour couper cette relecture : Intégrations › Claude Code, à la ligne « Améliorer chaque transcription ». La transcription, elle, reste faite sur votre Mac.
+
+Envoyer à Claude ouvre Claude, Cowork ou ChatGPT avec le passage choisi, les répliques autour et ce qui était à l’écran. Rien ne part sans ce clic.
+
+## Les données envoyées à Gildas
+
+Pendant l’installation, trois jours au plus, Callrecorder envoie d’office son journal de fonctionnement à Gildas Frémont pour l’aider à corriger les problèmes : votre nom et vos dossiers y sont masqués, l’audio et les transcriptions n’en font jamais partie. Cet envoi s’arrête de lui-même après votre premier appel transcrit. Ensuite, Callrecorder envoie chaque jour la version de l’app et de macOS, un identifiant tiré au hasard et des chiffres : appels enregistrés, ratés, transcrits et lus, leur durée, leur nombre par app. Jamais leur contenu ni leur nom. Ces envois sont gardés 90 jours. Vous pouvez les couper dans Autorisations, à la ligne « Envoyer des informations à Gildas ».
+
+Si vous laissez un message depuis ce site, il est envoyé à Gildas Frémont et conservé en privé sur un serveur (Vercel, à Paris) jusqu’à ce que son Callrecorder le récupère, puis effacé du serveur. Seuls sont gardés le texte, sa date et une empreinte de votre adresse IP, qui sert à limiter les envois abusifs. Si vous dictez votre message, votre navigateur fait transcrire votre voix par son propre service (Google pour Chrome, Microsoft pour Edge, Apple pour Safari) : seul le texte est envoyé.
+
+## Ce site
+
+Pour savoir combien de personnes le visitent et d’où elles viennent, ce site compte ses pages vues, sans cookie : la page, le site d’où vous venez, et si vous copiez la ligne d’installation ou ouvrez le message. Vos visites du jour sont reconnues par une empreinte de votre adresse IP et de votre navigateur, qui change chaque jour et n’est jamais gardée : seuls les totaux du jour le sont, pendant 13 mois.
+
+GitHub héberge ce site et les versions de l’app : il voit votre adresse IP quand vous visitez le site ou que Callrecorder cherche une mise à jour. Ce site charge ses polices depuis Google Fonts : Google reçoit aussi votre adresse IP. Au besoin, Callrecorder télécharge ses modèles de voix et de transcription depuis Hugging Face, qui voit alors votre adresse IP.
+
+## Éditeur et conditions d’utilisation
+
+Gildas Frémont édite ce site et Callrecorder, à titre personnel. Pour le joindre, laissez-lui un message en bas de cette page. Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, +1 877 448 4820.
+
+Callrecorder est gratuit. Vous pouvez l’installer et vous en servir, pour vous comme pour votre travail. L’app, son code, ses textes et ses images restent la propriété de Gildas Frémont : il est interdit de les copier, de les revendre ou de les décompiler, hors des cas prévus par la loi.
+
+Callrecorder est fourni tel quel, sans garantie. Dans les limites prévues par la loi, Gildas Frémont ne répond ni d’un enregistrement perdu ou mal transcrit, ni de l’usage qui en est fait. Vous décidez de ce que vous enregistrez et en restez responsable.
+
+© 2026 Gildas Frémont.
+
+Mise à jour le 20 novembre 2026.
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/
+
+# Versions
+
+Callrecorder vous propose chaque nouvelle version. Pour vérifier vous-même : la version, en bas à droite de la fenêtre › Rechercher les mises à jour.
+
+À venir : ce que la prochaine version apporte
+
+0.32.1Dernière8 décembre 2026Détails
+
+La recherche montre de nouveau ses résultats : dans la 0.32.0, elle les comptait sans les afficher. Les enregistrements trouvés prennent la carte du fil, avec leur jour et les mots cherchés surlignés, et les filtres comme la première ouverture gardent le même dessin.
+
+0.32.08 décembre 2026Détails
+
+Toute la fenêtre est redessinée pour répondre tout de suite : on passe d’une page à l’autre sans attendre, et chaque page se tient à jour d’elle-même. La barre latérale se range autour de Mac, Intégrations et Contacts, Paramètres devient un simple menu, et la carte d’un enregistrement retrouve un dessin net, avec son lecteur et ses captures en petite photo. Les réserves sont repérées par Claude, dans Contacts. Avec un téléphone Android, en bêta, les appels s’enregistrent dans tous les modes, et le capteur d’appels se relance seul.
+
+0.31.028 novembre 2026Détails
+
+Le Journal d’un jour se lit en lignes, l’Écoute se parcourt plus vite et chaque enregistrement a sa carte. Une note n’existe plus que si vous l’avez voulue, et un événement de la journée n’est plus pris pour une réunion. Sur un Mac chargé, le texte arrive par morceaux au lieu d’attendre des heures. Avec un téléphone Android, en bêta, la voix d’en face d’un appel porte le nom du contact, la pastille d’un enregistrement se fait discrète, et le Mac peut se joindre de loin, si vous l’allumez.
+
+0.30.021 novembre 2026Détails
+
+Callrecorder s’installe depuis votre IA, Claude, Claude Code ou Codex, qui le fait avec vous, ou tout sur le Mac, sans que rien n’en parte. Ce qui s’enregistre se voit partout : dans la liste, dans la barre d’outils et dans la barre des menus, qui passe au rouge. Les Réglages se rangent en Agents, Local et Intégrations, et Local dit la place que prendrait chaque durée de conservation. Vos agents retrouvent un passage dit avec d’autres mots, et le Mac reconnaît au son une télévision ou une radio. La fenêtre ne se fige plus, et l’app fait travailler le Mac quatre fois moins. Avec un téléphone Android, en bêta, l’Écoute en continu prend sa place dans la barre latérale.
+
+0.29.116 novembre 2026
+
+Avec « Suppression manuelle », chaque enregistrement disait que son audio partait à la corbeille le jour même. Cet avis ne s’affiche plus : rien n’était jeté.
+
+0.29.016 novembre 2026Détails
+
+Callrecorder change de fenêtre : Enregistrements et Écoute en tête (⌘1, ⌘2), les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste, avec son lecteur, ses voix et sa recherche. Deux enregistrements d’une même conversation se réunissent en un, et Détail (⌘I) montre tout ce que l’app sait d’un enregistrement. Un enregistrement se réécoute jusqu’à deux fois plus vite, et les mises à jour suivantes s’installeront sans rien vous demander. Moins de gels, au lancement comme pendant l’usage.
+
+0.28.010 novembre 2026Détails
+
+Quand quelqu’un demande à ne pas être enregistré, Callrecorder le repère : vous le voyez dans la liste et en tête de la conversation, puis vous le confirmez ou l’écartez dans Réglages › Réserves. Une transcription s’exporte en PDF. Le Mac prévient quand son disque se remplit, et Réglages › Espace occupé montre où va la place et ce que chaque geste libérerait. Les voix faibles sont mieux transcrites, et le Mac ne transcrit plus rien pendant un enregistrement. Sur le Mac comme sur le téléphone, l’interface a été revue écran par écran. Sur le téléphone, Reprendre continue la même conversation.
+
+0.27.010 novembre 2026Détails
+
+Chaque jour a son Journal, pour tout le monde, sur le Mac comme sur le téléphone. Le calendrier montre un mois à la fois, et les Réglages s’ouvrent sur Général. Une notification du Mac peut attendre : Plus tard. Le journal envoyé pour aider à corriger l’app ne contient plus aucun nom, ni rien de ce qui se dit. Sur le téléphone, les enregistrements à trois micros ne restent plus bloqués en route, et la FAQ dit quand la voix d’en face est gardée. L’icône n’a plus de cadre gris dans les menus.
+
+0.26.08 novembre 2026Détails
+
+Les appels passés sans casque se transcrivent sans l’écho de votre interlocuteur, et les corrections de Claude servent aux transcriptions suivantes. Sur le téléphone, rien ne s’enregistre sans votre geste tant que vous ne choisissez pas un autre mode. Les fonctions encore en bêta y sont signalées, et ses Réglages répondent aux questions courantes. Le téléphone garde la transcription et un son léger de vos conversations récentes.   Les 36 versions d’avant, de la 0.3.0 à la 0.25.0
+
+0.25.08 novembre 2026Détails
+
+Votre téléphone est mieux protégé : un autre Mac ne peut plus se relier à lui sans votre accord, et un appareil qui se ferait passer pour votre Mac ne peut plus rien lui demander, ni le couper du vôtre. Branchez-le une fois à votre Mac pour le mettre à jour. Chaque conversation du téléphone montre d’où elle vient (WhatsApp, Signal, Telegram, Meet, réseau mobile), et ses Réglages sont plus courts. Quand Claude relit une conversation, il ne lit plus qu’elle.
+
+0.24.07 novembre 2026Détails
+
+Le téléphone Android arrive, en bêta : son app enregistre vos réunions et vos appels, puis les envoie au Mac. Seul le Pixel 7 sous Android 17 a été essayé. Sur un autre téléphone, vérifiez le premier appel enregistré. Une nouvelle icône. Après un plantage, les pistes d’un enregistrement se réparent seules au lancement. Avec la suppression manuelle, la version légère du son reste jusqu’à ce que vous la supprimiez.
+
+0.23.07 novembre 2026Détails
+
+Vous choisissez combien de temps garder le son. Une fois transcrite, une conversation prend beaucoup moins de place : une heure de visio passe de 178 à 41 Mo. Vous pouvez donc la garder bien plus longtemps. Le nouveau choix « Suppression manuelle » la laisse sur votre Mac jusqu’à ce que vous la supprimiez. Le son d’origine, lui, part un jour après la transcription.
+
+0.22.07 novembre 2026Détails
+
+Pendant un enregistrement, une pastille flotte par-dessus vos fenêtres : le temps écoulé, Capturer et Arrêter. Elle se déplace, ne prend ni le clavier ni le premier plan, et reste hors des partages d’écran. Vous pouvez la masquer dans les Réglages. Les transcriptions ne perdent plus de lignes, l’app résiste mieux aux fichiers abîmés, et ses textes sont plus courts et plus justes.
+
+0.21.06 novembre 2026Détails
+
+La relecture de Claude ne s’arrête plus en route sur les noms accentués. L’installation ne pose plus de questions sur ce qui part du Mac. Les textes de l’app sont plus courts et plus justes, et plusieurs causes de plantage sont corrigées.
+
+0.20.05 novembre 2026Détails
+
+Callrecorder n’enregistre plus les appels Android : il fallait garder le téléphone branché au Mac, ce qui ne tient pas dans une journée normale. Une app Android se prépare en bêta. Les appels Android déjà enregistrés restent dans votre mémoire, et les appels de l’iPhone ne changent pas.
+
+0.19.04 novembre 2026
+
+Votre voix est reconnue dans vos conversations : vos phrases deviennent « Moi », même en réunion, et la relecture de Claude nomme les autres voix. L’empreinte de votre voix reste sur le Mac. Couper Réglages › Paramètres › Reconnaître ma voix l’efface. La fenêtre Appels devient Conversations (⌘L), et vos réglages d’enregistrement se retrouvent sous Paramètres › Enregistrement. La forme d’onde s’affiche dès l’ouverture d’une conversation, et la colonne de la liste est plus large.
+
+0.16.01er novembre 2026
+
+La recherche de la fenêtre Appels trouve aussi ce qui a été dit : la réplique s’affiche sous l’appel, les mots surlignés, et l’appel s’ouvre à ce moment. Un téléphone Android se relie par un QR code, qui lui donne aussi le Wi-Fi du Mac, ou par le câble, sans rien demander. Pour Claude, l’app devient une mémoire : il cherche dans ce qui a été dit et retrouve les personnes de vos appels, chaque information avec l’appel d’où elle vient. Corrections : filtrée sur un groupe, la page Notes ne montre que ses notes ; la poignée de la colonne est plus large.
+
+0.15.01er novembre 2026
+
+Capture d’écran à la demande pendant un appel ou une réunion : un bouton, la barre des menus ou fn + S. Chaque capture garde le fichier ou la page montrés, en lien dans la transcription (« Contexte »). Nouvelle fenêtre des captures. Corrections : en réunion, une même personne n’est plus comptée deux fois ; en plein écran, la loupe reste en place.
+
+0.14.21er novembre 2026
+
+Les vocaux WhatsApp ne sont plus importés sans votre accord. Les versions 0.14.0 et 0.14.1 lisaient le dossier de WhatsApp dès qu’il était installé, et macOS vous demandait sans explication d’autoriser « l’accès aux données d’autres apps ». L’import se règle désormais dans Réglages › Enregistrements › Vocaux WhatsApp. Il est coupé au départ, et la ligne prévient de la demande de macOS. Si vous refusez, l’import se coupe et la demande ne revient plus. Correction : l’appel de test ne s’arrête plus dans la seconde qui suit son lancement, et votre voix n’y est plus jugée « non reconnue » à tort.
+
+0.14.11er novembre 2026
+
+Correction : dans Réglages › Enregistrements › Espace occupé, un type vide n’est plus affiché « Zéro ko ». Les appels de plus d’un mois, dont l’audio est parti à la corbeille, ne citent que leurs transcriptions et leur contexte.
+
+0.14.01er novembre 2026
+
+Après chaque appel, une notification permet de le ranger dans un groupe ou de le supprimer sans ouvrir l’app. Les appels supprimés se restaurent depuis Réglages › Enregistrements › Récemment supprimés. Les autorisations du micro, du son et de l’écran se renouvellent chaque semaine au moment que vous choisissez, plutôt que d’être redemandées par macOS en plein appel. Les vocaux WhatsApp que vous vous envoyez deviennent des notes transcrites. Les Réglages montrent l’espace que vos appels occupent sur le Mac, par type (audio, transcriptions, contexte) et par ancienneté. La conservation, le dossier des appels et la prise de note rapide rejoignent le groupe Enregistrements. Nouvelle icône à l’aquarelle.
+
+0.13.031 octobre 2026
+
+Surlignez un passage d’une transcription : créez-en une note, envoyez-le à Claude avec son contexte, ou corrigez-le sur place (l’attribuer à une autre personne, comparer les versions). Le lecteur ne joue alors que ce passage. Les notes tirées d’un appel rejoignent vos notes, avec l’appel d’où elles viennent, et se filtrent par appel. Les pistes peuvent s’afficher séparément, et chacune peut être coupée à l’écoute. L’icône redevient celle d’avant.
+
+0.12.030 octobre 2026
+
+Claude range chaque appel dans le bon groupe, en suivant le sous-titre de vos groupes. Un groupe gardé hors des IA ne lui est jamais montré. Les groupes montrent leurs 5 derniers appels, les plus anciens en piles par mois, et se replient d’un clic. Notes dictées avec fn + D. Icônes revues, dont celle de l’app. Télécharger devient Exporter. Un enregistrement raté ne tourne plus sans fin, et une piste muette ne bloque plus la transcription.
+
+0.11.030 octobre 2026
+
+Copiez vos appels dans Google Drive, iCloud Drive ou un autre dossier, tous ou seulement certains groupes : Réglages › Outils et intégrations › Autres outils. Claude ou ChatGPT avec leur connecteur Google Drive, Zapier ou un script les y retrouvent, avec un index et un mode d’emploi. Les groupes gardés hors des IA ne sont jamais copiés.
+
+0.10.130 octobre 2026
+
+Les mises à jour se trouvent maintenant dans Réglages › Général : la version installée, Rechercher une mise à jour, et Installer… quand une mise à jour est disponible. Une étiquette « Mise à jour » au bout du bouton Réglages le signale.
+
+0.10.030 octobre 2026
+
+En réunion, chaque voix a désormais son nom et sa couleur : « Voix 1 », « Voix 2 »… Callrecorder les distingue selon l’endroit d’où vient le son. Vos appels peuvent aussi être rangés dans le dossier de votre choix, Google Drive ou iCloud par exemple : Réglages › Général › Dossier des appels › Changer…
+
+0.9.029 octobre 2026
+
+Enregistrez vos réunions en face à face : un clic sur « Enregistrer une réunion », et la conversation est transcrite comme un appel. Un clic sur l’icône de la barre des menus ouvre vos appels. La transcription est prête quelques secondes après la fin d’un appel, chaque passage transcrit dans sa langue.
+
+0.8.029 octobre 2026
+
+Codex a accès à vos appels comme Claude, sans rien régler. C’est une bêta : si vous l’utilisez, dites-moi ce qui coince. L’installation se fait désormais par le Terminal, en trois étapes guidées. En cas d’échec, elle dit en français quoi faire.
+
+0.7.129 octobre 2026
+
+La liste des appels flotte dans un panneau de verre, comme la barre latérale du Finder sur macOS 26. Le titre de l’appel, précédé du logo de son app ou de son site, se coupe quand la fenêtre rétrécit. Copier, Télécharger et les versions de la transcription flottent en bas à droite, sur le texte. Icônes plus grandes et survols plus nets.
+
+0.7.029 octobre 2026
+
+Groupes : rangez vos appels dans Réglages › Groupes, filtrez la recherche par groupe, et gardez un groupe hors de Claude. Fenêtre Appels repensée : la liste sous la barre d’outils, la recherche qui s’ouvre depuis la loupe (⌘F), et la liste qui se replie pour ne garder que l’appel. Les Réglages prennent les mesures de Réglages Système. Menu des versions d’une transcription plus lisible, avec la date à droite.
+
+0.6.227 octobre 2026
+
+Corrections : la fenêtre Appels revient à l’écran si elle s’ouvrait en dehors ; les Réglages n’encombrent plus le journal du système ; après l’appel de test, une alerte prévient si votre voix ou celle de l’interlocuteur n’a pas été captée, et propose de recommencer.
+
+0.6.127 octobre 2026
+
+Premier lancement plus simple : la fenêtre Appels s’ouvre sur les autorisations qui manquent et l’appel de test, qui se fait dans sa propre fenêtre puis devient un appel comme les autres. Transcription en fil avec avatars, l’enregistrement aligné sur le texte, chaque phrase à l’heure où elle est dite. La relecture de Claude s’ouvre d’elle-même. Réglages resserrés. Corrections : la transcription d’Apple qui échouait juste après un appel, l’app lancée en double au démarrage, l’accès de Claude Desktop perdu après une réinstallation.
+
+0.6.027 octobre 2026
+
+Une seule fenêtre : vos appels à gauche, en liste ou en calendrier, et l’appel choisi à droite, qui s’ouvre aussitôt. Les transcriptions d’un appel dans un menu. Choisissez les apps et les sites dont les appels sont enregistrés. Des menus et des raccourcis comme dans toute app Mac : Espace pour lire, ⌘Z pour remettre un appel supprimé, les Réglages en bas à gauche de la fenêtre (⌘,). S’il manque le micro ou le son des apps, les Réglages s’ouvrent et montrent quoi autoriser. Après chaque appel, Claude peut améliorer la transcription : noms propres corrigés, titre et participants, dans une nouvelle version. La qualité max disparaît : la transcription d’Apple, relue par Claude, fait aussi bien que Whisper. L’app est plus lisible avec VoiceOver, Réduire les animations et Augmenter le contraste.
+
+0.5.526 octobre 2026
+
+Une ligne par appel, avec sa première capture, l’app et la durée. Fenêtre de l’appel : la transcription calée sur l’enregistrement, les captures à côté des répliques, les silences visibles, un texte plus lisible. Plusieurs transcriptions par appel. Une nouvelle se prépare au centre de la fenêtre, avec les mots à reconnaître et Faire remplir par Claude, et se fait sous vos yeux. Nombreuses corrections.
+
+0.5.426 octobre 2026
+
+Cartes des appels : toute la carte ouvre la fenêtre de l’appel, avec un extrait de quelques répliques. Fenêtre de l’appel : les captures dans une colonne à droite, les répliques espacées selon le temps écoulé.
+
+0.5.326 octobre 2026
+
+Les appels Android s’enregistrent sans rien installer : l’outil scrcpy est livré dans l’app.
+
+0.5.226 octobre 2026
+
+Appels Android : le numéro et le nom de l’interlocuteur, retrouvés même quand le téléphone est rebranché après l’appel.
+
+0.5.026 octobre 2026
+
+Callrecorder enregistre les appels de l’iPhone (app Téléphone du Mac) et des Pixel branchés en USB. Transcription rapide par la reconnaissance vocale d’Apple sur macOS 26, ou qualité max par Whisper, nourrie des mots lus à l’écran.
+
+0.4.025 octobre 2026
+
+Nouvelle fenêtre des appels : calendrier, cartes avec l’enregistrement à écouter, les captures et un extrait de la transcription. Une fenêtre par appel, avec la transcription liée à l’enregistrement, les captures, la copie et l’export. Après 7 jours, seul l’audio part à la corbeille. La suppression d’un appel s’annule pendant 5 secondes.
+
+0.3.525 octobre 2026
+
+Fond de l’installation simplifié.
+
+0.3.425 octobre 2026
+
+Un panneau collé à Réglages Système indique quoi faire pour chaque autorisation. Claude relancé après la connexion, assistant de configuration remis au premier plan, journal d’installation (désactivable), répliques mieux découpées.
+
+0.3.324 octobre 2026
+
+Relance fiable après une mise à jour.
+
+0.3.224 octobre 2026
+
+Relance fiable après l’autorisation de l’écran.
+
+0.3.124 octobre 2026
+
+Callrecorder enregistre aussi les appels Slack, Webex et Loom.
+
+0.3.024 octobre 2026
+
+Première version publique : enregistrement automatique, transcription sur le Mac, assistant de configuration avec appel de test.
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/a-venir/
+
+Pas encore publié
+
+# À venir
+
+Rien de nouveau depuis la 0.32.1 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
+
+## En essai
+
+Déjà dans l’app, mais pas encore ouvert à tous : ces essais s’ouvriront quand ils seront prêts. Rien n’est promis ni daté.
+
+### Les voix mises en avant à la réécoute (bêta)
+
+À la réécoute, la parole passe au niveau d’écoute et le reste derrière, sur le Mac comme sur le téléphone.
+
+### L’écho retiré par un modèle (bêta)
+
+Sans casque, la voix de l’autre qui repasse par le haut-parleur est retirée de votre micro par un modèle, plutôt que par un filtre, pour que votre voix soit transcrite seule.  Voir les 4 autres essais
+
+### Ce qui entoure un enregistrement
+
+Un enregistrement ouvert montre le moment de l’Écoute juste avant lui et celui juste après. Quand c’est la même conversation, une réunion reprise après une pause, « Réunir » les met ensemble, et la pause se replie.
+
+### L’enregistrement en cours, ouvert
+
+Ce qui s’enregistre s’ouvre comme un autre enregistrement : le texte en direct, et les captures d’écran à leur heure.
+
+### L’Écoute ne garde que la parole
+
+Le son de l’Écoute ne garde que les moments où quelqu’un parle, à deux secondes près, pour prendre moins de place.
+
+### Et aussi
+
+- Votre voix reconnue à partir de plusieurs empreintes.
+
+- Les lieux de la journée, sans recherche de position ni tracé.
+
+- L’événement d’agenda d’un enregistrement sous sa date, et les autres fois d’une réunion qui se répète.
+
+- Une dictée dans un navigateur ne lance pas d’enregistrement.
+
+- Les réponses courtes (« oui », « d’accord ») vont plus souvent à la bonne voix (bêta).
+
+## Recherches en cours
+
+Une recherche peut ne rien donner : rien n’est promis ni daté.
+
+### La relecture de Claude, sur de vraies conversations
+
+Relue par Claude, une conversation transcrite garde-t-elle plus de mots justes ?
+
+Un peu, sur trois extraits.
+
+Au 1er décembre 2026
+
+### L’heure de chaque mot
+
+L’heure que l’app donne à un mot est-elle celle où il a été dit ?
+
+Pas encore pour l’app : son moteur donne l’heure de chaque mot, mais elle n’était gardée qu’au début et à la fin de chaque phrase.
+
+Au 30 novembre 2026  Voir les 54 autres recherches
+
+### L’anglais et les phrases mêlées
+
+Une conversation en anglais, ou qui passe du français à l’anglais, se transcrit-elle dans la bonne langue ?
+
+Pas encore mesuré.
+
+Au 30 novembre 2026
+
+### Un banc plus large
+
+Les conclusions tirées de deux heures tiennent-elles sur d’autres conversations, réunions en visio et appels ?
+
+En partie.
+
+Au 1er décembre 2026
+
+### Chaque version, sur les mêmes conversations
+
+D’une version à l’autre, l’app transcrit-elle mieux ?
+
+Aucune version publiée n’a abîmé les transcriptions : toutes rendent exactement le même texte, celui du moteur d’Apple, qui n’a pas changé.
+
+Au 1er décembre 2026
+
+### Retrouver ce qui a été dit, dans de vraies conversations
+
+Sur de vraies conversations, la recherche retrouve-t-elle une phrase qu’on se rappelle à peu près ?
+
+Presque : quatre fois sur cinq, la bonne réplique arrive dans les cinq premiers résultats.
+
+Au 1er décembre 2026
+
+### Ce que les agents cherchent vraiment
+
+Quand un agent cherche dans la mémoire, trouve-t-il la bonne phrase, et lui suffit-elle pour répondre ?
+
+Il trouve toujours quelque chose, mais relit chaque fois la conversation entière juste après : la recherche indique l’appel, pas assez la phrase.
+
+Au 1er décembre 2026
+
+### Qui parle, à trois voix et plus
+
+Dans une réunion ou un repas à plusieurs, l’app rend-elle chaque phrase à la bonne voix ?
+
+Oui, avec un modèle plus récent, déjà en essai dans la version de développement.
+
+Au 30 novembre 2026
+
+### Les phrases sautées
+
+Quand l’app saute un bout de phrase dite clairement, est-ce le moteur qui ne l’entend pas, ou la façon dont l’app découpe le son ?
+
+C’est le moteur.
+
+Au 3 décembre 2026
+
+### Retranscrire un son déjà allégé
+
+Une conversation dont le son a été allégé se retranscrit-elle aussi bien qu’avec le son d’origine ?
+
+Pas tout à fait : retranscrite depuis le son allégé, une conversation perd environ un mot sur quarante.
+
+Au 30 novembre 2026
+
+### Rien d’écrit quand personne ne parle
+
+Combien de mots les moteurs inventent-ils sur un silence, un souffle ou un bruit de cuisine ?
+
+L’app n’invente presque rien : rien sur un silence, un bruit de circulation ou un clavier, à peine un mot par dix minutes sur un souffle ou une cuisine.
+
+Au 30 novembre 2026
+
+### Les mots qui comptent
+
+L’app perd-elle plus souvent les mots qui portent le sens, les noms, les nombres, les dates ?
+
+Les noms propres, oui : ce sont les mots porteurs que l’app écrit le plus mal.
+
+Au 30 novembre 2026
+
+### Le banc des vraies conversations, juste à un point près
+
+Quand une version transcrit mieux de vraies conversations, le voit-on à coup sûr ?
+
+Oui.
+
+Au 30 novembre 2026
+
+### Les noms qu’on connaît déjà
+
+Donner au moteur les noms et les termes qu’on connaît déjà (agenda, contacts) lui fait-il retrouver les mots qu’il rate ?
+
+Non.
+
+Au 30 novembre 2026
+
+### Chercher par ce qu’on entend
+
+Peut-on retrouver un moment par ce qu’on y entendait (de la musique, un rire, la pluie, une gare), et pas seulement par ce qui s’y disait ?
+
+Oui, pour les bruits que le Mac reconnaît déjà, sans modèle nouveau.
+
+Au 23 novembre 2026
+
+### La voix gardée, le bruit du dehors baissé
+
+Dehors, peut-on baisser le bruit de la circulation et de la foule dans ce qui est gardé, sans abîmer la voix ni ce que la transcription en tire ?
+
+Oui, sur la mesure.
+
+Au 23 novembre 2026
+
+### Les sons autour, en très léger
+
+Peut-on garder les sons qui entourent la parole (rires, musique, circulation, télévision) dans un format si léger qu’il ne coûte presque rien, tout en pouvant encore les réécouter et les reconnaître ?
+
+Objectif atteint, mesuré en deux fois sur une vingtaine d’heures d’écoute réelles, puis confirmé sur une dizaine d’heures arrivées depuis.
+
+Au 29 novembre 2026
+
+### Reconnaître votre voix
+
+L’empreinte de votre voix vous reconnaît-elle partout : au casque, au téléphone, dans une salle ?
+
+Oui, dès qu’on la juge sur quelques secondes de voix.
+
+Au 26 novembre 2026
+
+### Les lieux de la journée
+
+Peut-on retracer une journée par ses lieux, sans lancer de recherche de position ni garder de tracé ?
+
+Mesuré sur huit jours réels, mais rien n’a changé dans l’app.
+
+Au 27 novembre 2026
+
+### Les longues réunions, découpées en tranches
+
+Sur une longue réunion à plusieurs, le modèle récent qui dit qui parle mêle-t-il deux personnes en une, et le découper en tranches l’en empêche-t-il ?
+
+Oui, il les mêlait, parce qu’il entendait la réunion d’un seul bloc.
+
+Au 18 novembre 2026
+
+### Qui parle quand, avec un modèle plus récent
+
+Un modèle plus récent dirait-il mieux qui parle quand, surtout quand le téléphone entend les voix de loin ?
+
+Mesuré sur de vraies conversations à deux voix dont on sait qui parle, entendues par le micro du Mac et par le téléphone posé dans la pièce.
+
+Au 25 novembre 2026
+
+### Séparer les voix d’une pièce
+
+En réunion, un modèle peut-il rendre une voix lointaine plus claire à la réécoute, sans l’effacer ?
+
+Non, pas sur de vraies voix.
+
+Au 18 novembre 2026
+
+### Ce qu’une IA comprend du texte
+
+Une transcription imparfaite garde-t-elle assez de sens pour qu’une IA, qui lit tout l’échange, retrouve ce qui a été dit ?
+
+Mesuré sur une conversation entendue à la fois de près, par le Mac, et de loin, par le téléphone posé dans la pièce.
+
+Au 14 novembre 2026
+
+### Les sons autour de vous, médias compris
+
+L’app peut-elle dire ce qu’on entend autour d’une conversation, et surtout reconnaître une télévision, une radio ou une vidéo, pour ne pas les prendre pour une vraie conversation ?
+
+Les bruits de chaque heure sont classés sur le Mac, sans être montrés.
+
+Au 24 novembre 2026
+
+### Ne garder que la parole
+
+L’écoute de fond est surtout faite de silence. Peut-on ne garder que les passages où l’on parle, sans rien perdre ?
+
+Au 24 novembre 2026
+
+### Garder léger sans rien perdre
+
+Peut-on tout garder, chaque jour, sans que la place devienne un problème, et sans que le texte y perde ?
+
+L’écoute arrive en qualité pleine, est transcrite, puis repasse en format léger : le premier texte ne perd rien.
+
+Au 12 novembre 2026
+
+### L’écho, sans casque
+
+Sans casque, ce que joue le Mac revient dans son micro. Peut-on retirer cet écho du son lui-même, et pas seulement les phrases en double ?
+
+Au 10 novembre 2026
+
+### Quel moteur de transcription
+
+Un autre moteur que celui du Mac transcrirait-il mieux le français ?
+
+Non, ni sur un son propre, ni sur une voix entendue de loin par le téléphone.
+
+Au 18 novembre 2026
+
+### Savoir qu’une conversation commence
+
+Le téléphone peut-il reconnaître, pendant qu’elle a lieu, une conversation qui mérite un meilleur son, sans bouton ni rendez-vous ?
+
+Une règle simple est en essai sur le téléphone de développement, mais elle n’y a pas encore tourné.
+
+Au 15 novembre 2026
+
+### Qui parle, sur le téléphone
+
+Le téléphone peut-il dire qui parle pendant qu’il enregistre, sans attendre le Mac ?
+
+Un essai tourne sur le téléphone de développement.
+
+Au 14 novembre 2026
+
+### Trois micros du téléphone pour dire qui parle
+
+Posé sur la table, le téléphone entend une réunion par trois micros. Savoir d’où vient chaque voix aide-t-il à dire qui parle ?
+
+Mesuré sur de vraies réunions : la réponse est non, là où ça compterait.
+
+Au 16 novembre 2026
+
+### Corriger sans Claude ce qu’il corrige toujours
+
+Les corrections que Claude refait d’une conversation à l’autre peuvent-elles devenir des règles que l’app applique seule, sans lui ?
+
+Presque pas.
+
+Au 16 novembre 2026
+
+### Chercher par le sens, avec un modèle plus récent
+
+Le successeur du modèle de la recherche par le sens retrouve-t-il plus souvent le bon passage, sans prendre plus de place ?
+
+Non.
+
+Au 17 novembre 2026
+
+### Les moments coupés là où ça change
+
+Le Journal peut-il couper la journée là où quelque chose change vraiment (un appel commence ou finit, un rendez-vous de l’agenda, un départ d’un lieu), plutôt qu’au fil des morceaux d’enregistrement ?
+
+Mesuré sur cinq journées réelles, face aux moments qu’ont posés des lecteurs qui ne voyaient ni la règle ni les faits.
+
+Au 21 novembre 2026
+
+### Une personne, une seule étiquette tant qu’on l’entend
+
+Une voix que l’app ne connaît pas peut-elle garder la même étiquette d’un bout à l’autre de la journée, pour qu’un seul nom suffise, sans que l’app la reconnaisse plus de deux jours après l’avoir entendue ?
+
+Non, pas au timbre seul.
+
+Au 21 novembre 2026
+
+### Une journée, un seul fil
+
+Comment montrer une journée entière, enregistrements et écoute de fond, sans la montrer deux fois ?
+
+En maquettes : un fil continu qui traverse les jours, une seule recherche, le calendrier comme simple sélecteur.
+
+Au 10 novembre 2026
+
+### Ce que les captures ajoutent au texte lu à l’écran
+
+Pendant un appel, Claude lit déjà le texte de l’écran. Les images de l’écran l’aident-elles en plus à savoir qui était là ?
+
+Non, pas pour les personnes : avec ou sans images, la relecture trouve les mêmes, et les noms viennent du texte lu à l’écran.
+
+Au 15 novembre 2026
+
+### Des mots redits en boucle
+
+Un moteur de transcription qui « boucle » redit la même phrase plusieurs fois de suite. Cela arrive-t-il dans votre mémoire, et faut-il s’en garder ?
+
+Mesuré sur près de trois semaines de transcriptions réelles.
+
+Au 17 novembre 2026
+
+### Le bon terme, sous les yeux
+
+Quand le bon nom est déjà dans l’invitation, dans vos contacts ou à l’écran pendant l’appel, la transcription l’écrit-elle bien ?
+
+Mesuré sur tout le corpus.
+
+Au 22 novembre 2026
+
+### Le vrai début d’une réunion
+
+Quand l’enregistrement démarre avant la réunion (le trajet, l’attente, la salle d’attente de la visio) ou continue après, l’app peut-elle trouver seule le moment où elle commence et finit vraiment ?
+
+Oui, à condition de le demander.
+
+Au 24 novembre 2026
+
+### Ce que l’app consomme sur le Mac
+
+Combien de processeur l’app prend-elle par heure d’écoute de fond, où, et comment le diviser par deux ?
+
+Le processeur de chaque travail est maintenant relevé, heure par heure.
+
+Au 28 novembre 2026
+
+### Les transcriptions qui tournent mal
+
+Certaines transcriptions sont-elles beaucoup plus lentes, plus fautives ou plus souvent en échec que les autres, et pourquoi ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### Le lien avec le téléphone, vu de près
+
+Le lien entre le Mac et le téléphone tombe-t-il à des moments qui se ressemblent ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### Ce que coûte la relecture
+
+Combien coûte chaque relecture de Claude, et quelles conversations coûtent bien plus que les autres ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### Les essais, d’après leurs propres relevés
+
+Les essais en cours font-ils ce pour quoi ils ont été allumés ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### Ce qui sert, ce qui ne sert pas
+
+Quels gestes, quelles recherches et quels outils des agents servent vraiment, et lesquels échouent sans bruit ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### La place, jour après jour
+
+Combien la mémoire grossit-elle par jour, et quelles conversations échappent à l’allègement ?
+
+Pas encore fouillé.
+
+Au 29 novembre 2026
+
+### Le premier lancement sur Android, fenêtre par fenêtre
+
+Sur un téléphone neuf, quelles fenêtres du système l’installation fait-elle apparaître, et lesquelles bloquent ?
+
+Pas encore mesuré.
+
+Au 2 décembre 2026
+
+### Le travail lourd, quand le Mac est libre
+
+Le traitement de fond tombe-t-il pendant qu’on se sert du Mac, et pourrait-il attendre qu’il soit libre ?
+
+Oui, en partie : une bonne part du traitement de fond tombe pendant qu’on se sert du Mac, et l’index du sens pourrait attendre qu’il soit libre sans retarder aucun texte.
+
+Au 3 décembre 2026
+
+### Ce que l’émulateur ne montre pas
+
+Quels avertissements voit-on en installant l’app hors du Play Store, et que changent Samsung et Xiaomi ?
+
+Au 2 décembre 2026
+
+### Le quota de Claude, réparti entre modèles
+
+Les petites tâches de Claude (classer, repérer les réserves) peuvent-elles passer à un modèle plus léger sans rien perdre ?
+
+Pas encore mesuré.
+
+Au 2 décembre 2026
+
+### Le téléphone en fait plus
+
+Le téléphone peut-il faire une partie du travail (repérer la parole, couper le son) pour soulager le Mac, sans vider sa batterie ?
+
+Au 2 décembre 2026
+
+### Une journée chargée, en accéléré
+
+Quand tout arrive en même temps (une longue réunion, l’écoute, la relecture), où le traitement s’empile-t-il ?
+
+Au 2 décembre 2026
+
+### La mémoire vive, quand les modèles se croisent
+
+Les modèles de l’app (voix, transcription, sens) chargés en même temps prennent-ils trop de mémoire sur un Mac de 8 Go ?
+
+Pas encore mesuré.
+
+Au 2 décembre 2026
+
+### Après une mise à jour ou une longue pause
+
+Après une mise à jour, ou des mois sans ouvrir l’app, le téléphone lui retire-t-il des autorisations, et l’app le dit-elle ?
+
+Pas encore mesuré.
+
+Au 2 décembre 2026
+
+### Le premier lancement sur le Mac, fenêtre par fenêtre
+
+Combien de fenêtres d’autorisation macOS montre-t-il au premier lancement, et dans quel ordre ?
+
+Pas encore mesuré.
+
+Au 2 décembre 2026
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.32.1/
+
+# La 0.32.1
+
+La 0.32.1 répare la recherche : dans la 0.32.0, elle comptait ses résultats sans les montrer. Les résultats, les filtres et la première ouverture prennent maintenant la nouvelle carte, comme le reste du fil.
+
+## Prêt pour la prochaine version
+
+### La recherche montre de nouveau ses résultats
+
+AvantDans la 0.32.0, une recherche disait combien d’enregistrements elle avait trouvés, mais la liste restait vide.
+
+AprèsLes enregistrements trouvés s’affichent en un bloc, les plus pertinents d’abord, avec la même carte que le fil : leur jour sous le titre, et les mots cherchés surlignés. Les personnes et les réglages trouvés sont au-dessus, un clic les ouvre.
+
+### Les filtres et la première ouverture, dans le même dessin
+
+AvantUn filtre (appels, réunions, notes, un groupe) ou une mémoire encore vide repassaient à l’ancien dessin de la liste.
+
+AprèsLe fil filtré garde ses cartes, et dit « Rien ne correspond à ces filtres » quand rien ne reste. À la première ouverture, l’essai de l’installation est à sa place, ou « Autoriser le micro… » s’il manque.
+
+## À l’écran
+
+Sur des conversations fictives.
+
+Les résultats d’une recherche, avec la carte du fil et les mots surlignés
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.32.0/
+
+# La 0.32.0
+
+Depuis la 0.31.0, toute la fenêtre est redessinée pour répondre tout de suite : on passe d’une page à l’autre sans attendre, et chaque page se tient à jour d’elle-même. La barre latérale se range autour de ce qui compte (Mac, Intégrations, Contacts), Paramètres devient un simple menu, et la carte d’un enregistrement retrouve un dessin net, avec son lecteur et ses captures en petite photo. Avec un téléphone Android, encore en bêta, les appels s’enregistrent dans tous les modes, et le capteur d’appels se relance seul.
+
+## Prêt pour la prochaine version
+
+### Une fenêtre qui répond tout de suite
+
+AvantChanger de page rechargeait son contenu : Contacts ou Groupes pouvaient faire attendre la fenêtre, et revenir sur une page la refaisait depuis le début.
+
+AprèsLe fil, le Journal des écoutes, Contacts, Groupes, Intégrations et Mac sont prêts dès l’ouverture de la fenêtre. Un clic change de page aussitôt, sans montrer l’ancienne sous le nouveau titre, et chaque page se met à jour par petits morceaux, même quand on ne la regarde pas.
+
+### La carte d’un enregistrement, redessinée
+
+AvantUne grande image à droite pour une visio, le nombre de captures en chiffres, et la lecture cachée dans le menu.
+
+AprèsDeux lignes, le titre et ce qui le situe, avec l’heure et le symbole de l’app. Les captures sont une petite photo posée sur la carte, qui se redresse au survol. Le bouton de lecture lit ou met en pause, et son tour montre la part déjà écoutée.
+
+### La barre latérale, rangée
+
+AvantLocal, Autorisations, Intégrations et Réglages : quatre entrées pour des choses voisines.
+
+Après« Mac » réunit tout ce qui touche à ce Mac, avec des onglets en haut : Emplacements, Conservation, Place, Hors de la liste et Autorisations (micro, son des apps, écran, agenda et Contacts du Mac). « Intégrations » réunit les agents et les comptes Google, un compte par ligne, affichés tout de suite.
+
+### Paramètres, un simple menu
+
+AvantUne page de réglages, avec une phrase d’explication sous chaque option.
+
+AprèsUn bouton discret en bas de la barre latérale ouvre un menu de coches, comme dans les autres apps : Notifications, Afficher dans la barre des menus, Fenêtre flottante pendant l’enregistrement, Partager les statistiques d’utilisation. Si Callrecorder ne s’ouvre plus à la connexion, une ligne en tête du menu le dit, et y remédie.
+
+### Les menus ⋯, un seul dessin
+
+AvantChaque menu ⋯ avait sa forme, et la mention légale étirait celui des Enregistrements sur toute la fenêtre.
+
+AprèsLe même ⋯ partout, des sections nettes (Enregistrement, Transcription), les choix qui se cochent comme dans macOS, et ce qui retire en dernier. Ils s’ouvrent aussi avec VoiceOver.
+
+### Les réserves, dans Contacts, repérées par Claude
+
+AvantLes réserves (« ne m’enregistre pas », « garde ça pour toi ») étaient rangées dans les réglages, et repérées par une liste d’expressions qui se trompait souvent.
+
+AprèsElles sont en tête de Contacts, à côté des personnes qu’elles concernent. C’est la relecture de Claude qui les repère, en lisant chaque conversation : sûres, elles sont notées ; s’il doute, elles attendent votre avis.
+
+### Moins d’options, qui ne servaient plus
+
+AvantUne option pour transcrire après chaque enregistrement, un accès à l’écran à renouveler chaque semaine, et l’import des vocaux WhatsApp, qui redemandait sans cesse l’accès à ses données.
+
+AprèsTout est transcrit, toujours. L’accès à l’écran ne se renouvelle plus. Les vocaux WhatsApp ne s’importent plus ; ceux déjà importés restent.
+
+### Le téléphone Android (bêta)
+
+AvantEn mode Manuel, les appels du téléphone ne s’enregistraient pas, et le Mac et le téléphone pouvaient lancer un enregistrement l’un chez l’autre même loin l’un de l’autre.
+
+Après« Enregistrer les appels » marche dans les trois modes, Manuel compris. Le Mac et le téléphone ne lancent l’enregistrement l’un de l’autre que s’ils sont à côté, reconnus par le Bluetooth ; de loin, chacun n’enregistre que ce qu’il a lancé.
+
+### Le capteur d’appels, visible et autonome (bêta)
+
+AvantAprès un redémarrage du téléphone, le capteur d’appels s’arrêtait sans rien dire : les appels n’avaient plus que votre voix, et il fallait rebrancher le câble.
+
+AprèsLe téléphone relance seul son capteur, même sans le Mac. À l’ajout d’un téléphone, un code QR lui donne sa clé, une fois pour toutes. S’il s’arrête quand même, le téléphone et le Mac le disent, avec le geste à faire. Le soir, une notification prévient si la batterie ne tiendra pas la nuit.
+
+### Et aussi
+
+- Une carte se glisse de nouveau vers un groupe.
+
+- Un menu ⋯ en face de « Tous » et de « Ce Mac », dans les Enregistrements.
+
+- Les onglets d’appareil tombent au même endroit dans les Enregistrements et le Journal.
+
+- Plus de vides dans le fil, ni de cartes étirées.
+
+## À l’écran
+
+Sur des conversations fictives.
+
+La carte d’un enregistrement, redessinée, avec son lecteur et ses captures en petite photo
+
+La page Mac et ses onglets en haut
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.31.0/
+
+# La 0.31.0
+
+Depuis la 0.30.0, le Journal se lit en lignes, l’Écoute se parcourt plus vite et chaque enregistrement se reconnaît à sa carte. Une note n’existe plus que si vous l’avez voulue, un événement de la journée n’est plus pris pour une réunion, et sur un Mac chargé le texte arrive par morceaux au lieu d’attendre des heures. Avec un téléphone Android, encore en bêta, la voix d’en face d’un appel porte le nom du contact, la pastille d’un enregistrement se fait discrète, et le Mac peut se joindre de loin, si vous l’allumez.
+
+## À l’écran
+
+Sur des conversations fictives.
+
+Chaque enregistrement à sa carte
+
+Les voix d’un enregistrement, une ligne chacune
+
+## Prêt pour la prochaine version
+
+### Le Journal d’un jour, en lignes
+
+AvantLe Journal défilait réplique par réplique, heure par heure.
+
+AprèsUne ligne par moment de la journée, avec son heure, son titre et sa durée, qui s’ouvre sur ce qui s’y est dit, sur le Mac comme sur le téléphone. La fenêtre s’ouvre sur aujourd’hui.
+
+### Chaque enregistrement à sa carte
+
+AvantUne ligne par enregistrement dans la liste.
+
+AprèsUne carte : l’heure et la durée en haut, le titre au milieu, l’app et les gens en bas à gauche, les images en bas à droite.
+
+### L’Écoute, dense et rapide à parcourir
+
+AvantUne ligne haute par moment, et un bouton pour choisir la période.
+
+AprèsLe jour en tête, qui reste en haut en défilant, une ligne serrée par moment, avec une icône pour son thème (travail, famille, santé…). La molette accélère quand on insiste, le mois s’affiche en grand, et les mois se lisent au bord droit : un clic y mène.
+
+### Les voix d’un enregistrement, une ligne chacune
+
+AvantUn bouton pour tout entendre, et un menu pour couper une piste.
+
+AprèsChaque voix a sa ligne : son rond de couleur pour n’entendre qu’elle, ses passages mis bout à bout, d’où vient son nom, et « Nommer… ». Le son part dès le clic.
+
+### Une note, c’est vous qui la faites
+
+AvantUn passage de l’Écoute où vous parliez seul pouvait devenir une note de lui-même, et remplir vos Enregistrements.
+
+AprèsUne note, c’est que vous avez appuyé sur Enregistrer, ou choisi « En faire une note » au clic droit d’un moment du Journal. Les notes sorties seules reviennent au Journal, sans rien effacer, et un geste les remet. « Mettre dans les Enregistrements » garde un moment sans passer par une IA.
+
+### Réunion, mémo ou caché
+
+AvantUn enregistrement de moins d’une minute partait au Journal, même un vocal lancé exprès.
+
+AprèsChaque enregistrement a une classe : réunion, mémo quand une seule voix parle, ou caché. La durée ne range plus rien, et la classe se change par le menu.
+
+### Un événement de la journée n’est pas une réunion
+
+AvantUn événement d’agenda d’une journée ou plus pouvait devenir la réunion de chaque enregistrement fait pendant ce temps.
+
+AprèsCe n’est pas un rendez-vous : il est seulement noté comme ayant lieu en même temps. Les anciens rattachements de ce genre se retirent, gardés à part : rien n’est perdu.
+
+### Sur un Mac chargé, le texte arrive petit à petit
+
+AvantQuand le Mac était chargé, sans être à bout, les transcriptions attendaient, parfois des heures.
+
+AprèsLa suivante passe par morceaux, coupés entre deux phrases, et chaque morceau se lit dès qu’il est fait. Un enregistrement en cours, la chaleur ou l’économie d’énergie la retiennent toujours.
+
+### Le téléphone Android (bêta)
+
+AvantUn enregistrement s’arrêtait au bout d’une heure, et la voix d’en face d’un appel restait souvent anonyme quand la relecture lui donnait un autre nom.
+
+AprèsChaque enregistrement va jusqu’à sa vraie fin. Sur un appel du téléphone, la voix d’en face porte le nom du contact. « Données mobiles », dans les Réglages du téléphone, laisse le son attendre le Wi-Fi, et la nouvelle version de l’app arrive par le lien avec le Mac. Ajouter un téléphone ne demande plus Android 17.
+
+### La pastille du téléphone, discrète
+
+AvantAvant un rendez-vous, la pastille de l’enregistrement s’affichait déjà comme si tout avait commencé, et prenait la largeur de son menu.
+
+AprèsRepliée, elle tient en un signe, un minuteur et une flèche ; un toucher la déplie vers le bas (photo, Arrêter l’enregistrement), sans la déplacer. Avant l’heure du rendez-vous, elle s’efface et dit l’heure prévue, et son rond se remplit jusqu’à elle.
+
+### Les heures de l’écoute en continu (bêta)
+
+AvantAvec « Tout le temps », le téléphone écoutait jour et nuit.
+
+AprèsUne plage d’heures, la même chaque jour, qui peut passer minuit : hors de ses heures, seule l’écoute de fond s’arrête, les rendez-vous, les appels et le bouton continuent. Elle se règle sur le téléphone et se change sur le Mac (menu ⋯, Heures de l’écoute). Coupée au départ.
+
+### Joindre ce Mac de loin, si vous le voulez
+
+AvantUn essai de la bêta, allumé sans le demander.
+
+AprèsUn réglage, coupé au départ, dans le menu ⋯ de chaque téléphone, et qui se confirme. Allumé, le téléphone envoie ses enregistrements au Mac resté chez vous, en 4G ou sur un autre Wi-Fi, sans passer par aucun serveur : votre box ouvre un port vers le Mac, seul un téléphone déjà relié peut y entrer, et tout ce qui y passe est chiffré.
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.30.0/
+
+# La 0.30.0
+
+Callrecorder s’installe depuis votre IA, ou tout sur le Mac. Ce qui s’enregistre se voit partout, dans la liste, la barre d’outils et la barre des menus. Les réglages se rangent en trois pages, Agents, Local et Intégrations, la fenêtre ne se fige plus, et vos agents retrouvent un passage dit avec d’autres mots. Avec un téléphone Android, encore en bêta, l’Écoute en continu prend sa place dans la barre latérale : un aperçu de ce que Callrecorder veut devenir, la mémoire de toute la journée.
+
+## Prêt pour la prochaine version
+
+### S’installer depuis son IA, ou tout sur le Mac
+
+AvantUne ligne à coller dans le Terminal, qui demandait les autorisations une à une. Claude ne se reliait pas quand son app était ouverte.
+
+AprèsVous collez une phrase dans votre IA, Claude, Claude Code ou Codex, et elle installe Callrecorder avec vous. L’app s’ouvre et demande elle-même le micro, le son des apps puis l’écran. Les agents sont reliés tout de suite, et l’app Claude se ferme et se rouvre seule. Avec « Tout sur mon Mac », rien ne part de votre Mac dès le premier lancement : aucune IA n’est reliée, et les chiffres techniques ne partent que si vous le cochez.
+
+### Une barre latérale plus courte
+
+AvantEnregistrements, Extraits et Contacts en haut, puis Intégrations, Téléphone, Autorisations et Stockage.
+
+AprèsEn haut, ce dont vous vous servez : Enregistrements, Écoute en continu, Contacts, Agents et Local. En bas, Intégrations et Autorisations.
+
+Un passage se garde toujours depuis le menu ⋯ d’une réplique.
+
+### Local, pour la place et la conservation
+
+AvantStockage, puis Espace occupé dans une page à part.
+
+AprèsUne seule page : où sont vos enregistrements, la durée de conservation de l’audio avec la place que prendrait chaque durée, et « Libérer » sur chaque part, qui dit ce qu’il rend. Les transcriptions restent. Récemment supprimés, Écartées et Gardés sont rangés ensemble, sous « Hors de la liste ».
+
+### Ce qui s’enregistre se voit
+
+AvantL’enregistreur remplaçait le bouton Enregistrer, et la barre des menus gardait son icône.
+
+AprèsDans la liste, l’enregistrement en cours a son signe rouge, sa durée sans les pauses et la dernière phrase reconnue. Dans la barre d’outils comme dans la pastille, un cartouche montre la durée, avec Pause et Arrêter. L’icône de la barre des menus passe au rouge, avec la durée.
+
+### Le panneau de la barre des menus
+
+AvantUne liste de commandes, avec Réglages et Enregistrer une réunion.
+
+AprèsUne grande touche Enregistrer, Pause et Capturer pendant un enregistrement, puis les cinq derniers enregistrements.
+
+### Un enregistrement ouvert, sur une colonne
+
+AvantLe texte et ses panneaux côte à côte, et un bouton pour l’ouvrir dans une nouvelle fenêtre.
+
+AprèsUne seule colonne, au milieu de la fenêtre, avec les boutons du Mac. ⌘F ouvre une barre de recherche en haut, comme dans Safari : les répliques trouvées, ‹ ›, puis Terminé. Une photo prise en hauteur reste en hauteur.
+
+### Le vrai début d’une réunion
+
+AvantUne réunion commençait à l’heure où l’enregistrement démarrait, avec ce qui se disait en attendant les autres.
+
+AprèsLa relecture de Claude repère le vrai début et la vraie fin, et ce qui les entoure devient un moment à part. Le menu d’une réplique propose aussi Début de la réunion et Fin de la réunion : votre choix tient, même après une nouvelle relecture.
+
+### L’Écoute en continu, avec un téléphone Android (bêta)
+
+AvantEnregistrements et Écoute se choisissaient en tête de la fenêtre, et les téléphones se réglaient dans une page à part.
+
+AprèsÉcoute en continu est une entrée de la barre latérale, sous Enregistrements (⌘2). En tête, un onglet par appareil : Tous, ce Mac, puis chaque téléphone. Pour un téléphone, Écouter l’allume ou le coupe, et une phrase sous les onglets ne paraît qu’en cas de souci.
+
+L’écoute vient aujourd’hui d’un téléphone Android, essayé sur un Pixel 7 : c’est une bêta, qui montre où va Callrecorder. Sans téléphone, la page dit que rien n’écoute et propose d’en ajouter un. L’écoute par le micro du Mac viendra plus tard.
+
+### Un appel du téléphone Android, un enregistrement
+
+AvantUn appel passé sur le téléphone Android pouvait arriver en double sur le Mac, parfois en trois à six copies.
+
+AprèsUn seul enregistrement par appel, rangé sous le bon téléphone. Une réunion lancée depuis le téléphone est rangée sous lui dès le départ.
+
+### Chercher par le sens
+
+AvantVos agents ne retrouvaient un passage que par ses mots, et seul un Mac où le modèle avait été posé à la main cherchait par le sens.
+
+AprèsL’app télécharge seule son modèle de recherche (329 Mo sur le disque, une fois, en fond, jamais pendant un enregistrement), puis prépare chaque enregistrement, en fond et par petits lots qui laissent la place au reste. Une question posée autrement, ou dans une autre langue, retrouve la réplique. Quand rien ne répond, la recherche le dit au lieu de proposer un faux résultat. Rien de ce qui est dit ne quitte le Mac.
+
+### La télévision reconnue au son
+
+AvantDans l’Écoute, une télévision ou une vidéo restait une voix parmi d’autres jusqu’à la relecture de Claude.
+
+AprèsLe Mac la reconnaît au son et la note « Média », sans attendre Claude. Ses répliques se replient en une ligne qui dit ce que c’était.
+
+### Une fenêtre qui ne se fige plus
+
+AvantToutes les cinq minutes, la fenêtre pouvait se figer jusqu’à 17 secondes, le temps de mesurer la place libre du disque.
+
+AprèsCette mesure se fait en fond. Ouvrir un enregistrement, même une longue séance, fige aussi moins la fenêtre, la liste ne se redessine plus sans cesse pendant un enregistrement, et un clic sur Lire fait partir le son en un tiers de seconde, contre une à deux secondes avant.
+
+### Le Mac travaille quatre fois moins
+
+AvantMême sans rien enregistrer, l’app occupait le plus souvent un tiers d’un cœur du processeur, dépensait 6,8 Wh par jour et écrivait 17 Go par jour sur le disque, à refaire sans fin le même travail sur les anciennes conversations.
+
+AprèsLe plus souvent 4 % d’un cœur, 1,7 Wh et 80 Mo par jour. Ouvrir une conversation fige moins longtemps la fenêtre.
+
+### Une nouvelle icône, sur le Mac et le téléphone
+
+AvantUne tête de micro entière, avec sa bague de couleur et une plaque noire.
+
+AprèsLa grille du micro seule, avec le nom de l’app posé dessus, sur une plaque blanche légèrement bombée. Le téléphone et l’onglet du navigateur prennent la même.
+
+### Ce qui change pour vos données
+
+- Le son que le téléphone entend avant et après une réunion n’est plus effacé : il est gardé à part, avec la même durée de conservation que le reste, et vos agents peuvent le lire.
+
+- Les appels du téléphone se captent toujours par le Wi-Fi : le réglage qui permettait de le couper disparaît.
+
+- Ce que d’autres ont écrit ou dit arrive à vos agents comme une donnée à lire, jamais comme une consigne à suivre. Ils savent aussi quand un passage a été entendu de loin.
+
+### Et aussi
+
+- Un appel, ou un enregistrement qui commence, met la lecture en pause, et Espace la reprend. Fermer un enregistrement arrête sa lecture.
+
+- Une ligne en tête d’aujourd’hui compte les enregistrements en route depuis le téléphone.
+
+- Un enregistrement dont le son est parti dit quand il a été supprimé : « audio supprimé hier à 23:48 ».
+
+- Quand Claude n’est plus relié, une notification le dit une fois, et les relectures reprennent ce qu’elles ont manqué dès son retour.
+
+- Ajouter un appareil s’ouvre en feuille, pour un téléphone Android.
+
+- Chaque icône sans mot a sa bulle d’aide, dans la liste comme dans un enregistrement ouvert.
+
+- La liste s’estompe en passant sous la barre d’outils, comme dans Mail.
+
+## Tous les écrans du téléphone qui changent
+
+Chaque fois, avant à gauche, après à droite, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil en lecture Voir les 34 autres écrans
+
+Accueil, pendant un enregistrement
+
+Accueil, un Journal par jour
+
+Accueil moments courts deplies
+
+Accueil moments courts
+
+Accueil, au double de la taille du texte
+
+Accueil
+
+Calendrier, au double de la taille du texte
+
+Calendrier
+
+Une conversation en cours
+
+Conversation feuille
+
+Une conversation, au double de la taille du texte
+
+Une conversation
+
+Un enregistrement en cours, sur l’accueil
+
+Un enregistrement en cours, dans une conversation
+
+Un enregistrement et une lecture en même temps
+
+Le Journal d’un jour, pendant un enregistrement
+
+Un enregistrement en cours, dans le Journal
+
+Un enregistrement en cours, dans les Réglages
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La liste, avec l’app de chaque conversation
+
+La musique autour de vous, dans le Journal
+
+Un enregistrement du Mac, ouvert depuis le Journal
+
+Le Journal d’hier
+
+Le Journal d’aujourd’hui, remonté au matin
+
+Le Journal d’aujourd’hui, ouvert en bas
+
+Le Journal d’un autre jour, ouvert en haut
+
+Le Journal d’un jour, au double de la taille du texte
+
+Le Journal d’un jour
+
+Un moment du Journal
+
+Accueil, pendant une lecture
+
+Lecture vitesse
+
+Mise en route
+
+Notes (image du site)
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.29.0/
+
+# La 0.29.0
+
+Callrecorder change de fenêtre : Enregistrements et Écoute en tête, les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste. Deux enregistrements d’une même conversation se réunissent en un, et le Détail dit tout ce que l’app sait d’une conversation. Les mises à jour arriveront ensuite sans rien vous demander, et une conversation se réécoute jusqu’à deux fois plus vite.
+
+## Prêt pour la prochaine version
+
+### Une fenêtre neuve
+
+AvantLa fenêtre Appels avait ses modes Liste, Calendrier et Interlocuteurs, et les Réglages s’ouvraient à part.
+
+AprèsUne seule fenêtre. En tête, Enregistrements et Écoute (⌘1, ⌘2). La barre latérale cherche, et mène aux contacts, aux groupes et aux réglages. Un enregistrement s’ouvre par-dessus la liste, avec son lecteur, ses voix et sa recherche ; ‹ ou Échap ramène à la liste, là où vous l’aviez laissée.
+
+L’ancienne fenêtre n’existe plus.
+
+### Réunir deux enregistrements en un
+
+AvantUne conversation coupée en deux, par une déconnexion par exemple, restait en deux morceaux.
+
+AprèsChoisissez les morceaux, puis Réunir… : après une confirmation, ils ne font plus qu’un enregistrement.
+
+### Le détail d’une conversation
+
+AvantCe que l’app savait d’une conversation restait dans ses fichiers.
+
+AprèsDétail (⌘I) le montre : d’où vient le son, le texte et ses versions, qui parle, ce qui était à l’écran, ce que vos agents en ont lu.
+
+### La lecture accélérée
+
+AvantUne conversation se réécoutait à sa vitesse.
+
+AprèsAu bout du lecteur, « 1× » passe à 1,25×, 1,5×, puis 2×, et revient à la normale. La voix garde sa hauteur, et la vitesse choisie reste d’une écoute à l’autre. Sur le Mac, aussi dans Conversation › Vitesse de lecture.
+
+### Les mises à jour, sans alerte
+
+AvantUne alerte proposait la nouvelle version, une seule fois : « Plus tard », et elle ne revenait pas.
+
+AprèsL’app télécharge et vérifie la nouvelle version en fond, puis l’installe seule quand rien ne s’enregistre ni ne se transcrit et que vous ne regardez pas l’app, ou au lancement suivant.
+
+Cette version arrivera encore par l’alerte ; les suivantes, sans.
+
+### Le Mac fermé pendant une conversation du téléphone
+
+AvantFermé juste après le bouton du téléphone, le Mac gardait sa conversation ouverte, sans son, jusqu’à son réveil.
+
+AprèsElle s’arrête quand le Mac s’endort. Le téléphone continue seul, puis son enregistrement la prolonge jusqu’à sa fin. Au réveil, pas de deuxième conversation.
+
+Essayé en vrai le 11 novembre, Mac fermé à deux moments différents : une seule conversation chaque fois, entière.
+
+### Le calendrier, seulement quand vous êtes plusieurs
+
+AvantRéglé sur « Événements du calendrier », le téléphone enregistrait à chaque événement : une préparation, une chose à faire, un rappel.
+
+AprèsIl n’enregistre que les événements où vous êtes sans doute plusieurs à parler : un invité, une visio, un titre qui le dit, comme un rendez-vous chez le médecin, un déjeuner ou un entretien. Votre agent voit ce qui s’enregistrera, et peut le changer.
+
+Calé sur 80 titres d’un vrai calendrier : 46 s’enregistrent, contre 80 avant.
+
+### Et aussi
+
+- Une écoute plus fidèle jusqu’au texte : le son reste sans perte jusqu’à sa transcription, puis s’allège.
+
+- Les longues répliques coupées à la fin d’une phrase, plus au milieu.
+
+- Une relecture de Claude plus rapide, qui part directement de ce qui a été dit.
+
+- Une voix qui vient de la télévision, d’une vidéo ou d’un podcast se note « Média » : elle n’est pas prise pour un contact.
+
+- Une page État, dans le menu de la version, qui résume la semaine et ce qui attend.
+
+- Une capture d’écran se prend en silence, et l’enregistreur dit si elle a eu lieu.
+
+- Transcrire maintenant fait passer une conversation devant celles qui attendent.
+
+- Moins de gels, au lancement comme pendant l’usage.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 45 autres écrans
+
+Accueil, un Journal par jour
+
+Accueil, au double de la taille du texte
+
+Accueil, sans conversation
+
+Accueil
+
+Calendrier, au double de la taille du texte
+
+Calendrier
+
+Une conversation en cours
+
+Une conversation, au double de la taille du texte
+
+Une conversation
+
+Un enregistrement en cours, sur l’accueil
+
+Un enregistrement en cours, dans une conversation
+
+Un enregistrement et une lecture en même temps
+
+Le Journal d’un jour, pendant un enregistrement
+
+Un enregistrement en cours, dans le Journal
+
+Un enregistrement en cours, dans les Réglages
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La recherche
+
+La liste, avec l’app de chaque conversation
+
+La musique autour de vous, dans le Journal
+
+Un enregistrement du Mac, ouvert depuis le Journal
+
+Le Journal d’hier
+
+Le Journal d’aujourd’hui, remonté au matin
+
+Le Journal d’aujourd’hui, ouvert en bas
+
+Le Journal d’un jour, la journée fictive du Mac
+
+Le Journal d’un autre jour, ouvert en haut
+
+Le Journal d’un jour, au double de la taille du texte
+
+Le Journal d’un jour
+
+Un moment du Journal
+
+Accueil, pendant une lecture
+
+Mise en route
+
+Une recherche sans résultat
+
+Les questions fréquentes, dans les Réglages
+
+Réglages, quand le Mac est injoignable
+
+Réglages, au double de la taille du texte
+
+Réglages
+
+Accueil (image du site)
+
+Notes (image du site)
+
+Une réunion (image du site)
+
+Accueil du soir au matin
+
+Accueil en lecture
+
+Accueil moments courts deplies
+
+Accueil moments courts
+
+Conversation feuille
+
+Lecture vitesse
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.28.0/
+
+# La 0.28.0
+
+Quand quelqu’un demande à ne pas être enregistré, l’app le repère et vous le montre. Une transcription s’exporte en PDF, le Mac prévient quand son disque se remplit et une page montre où va la place. Sur le Mac comme sur le téléphone, l’interface a été revue écran par écran, et le Mac reste plus léger pendant que vous travaillez.
+
+## Ce que vous gardez
+
+### Les réserves des personnes enregistrées
+
+AvantQuand quelqu’un disait « ne m’enregistre pas » ou « ne le donne pas à une IA », rien ne vous le rappelait ensuite.
+
+AprèsL’app le repère. Vous le voyez dans la liste et en tête de la conversation, puis vous le confirmez ou l’écartez. Réglages › Réserves les rassemble.
+
+### L’export en PDF
+
+Le menu Exporter d’une transcription propose aussi le PDF, à côté du texte, de Word, du Markdown et des sous-titres.
+
+### Faire de la place, en voyant ce que ça coûte
+
+Réglages › Espace occupé montre la place que prend l’audio, par type, par groupe et par ancienneté, et ce que chaque geste rendrait avant que vous le fassiez. Une notification prévient quand il reste moins de 5 Go sur le Mac, puis moins de 1 Go.
+
+### Copies dans un dossier
+
+La page des Réglages qui recopie vos conversations ailleurs, dans Google Drive par exemple, s’appelle maintenant Copies dans un dossier. Elle dit où vont les copies.
+
+### De meilleures transcriptions des voix faibles
+
+Le volume est réglé sur la parole plutôt que sur le bruit le plus fort : une voix lointaine ou basse est mieux entendue, et mieux transcrite.
+
+### Des titres plus prudents
+
+Les titres que Claude écrit parlent de « mon fils » ou du prénom de l’autre seulement quand il est sûr. Un prénom mal entendu n’y va plus.
+
+## Sur le Mac
+
+### Un Mac plus léger pendant que vous travaillez
+
+AvantUne transcription pouvait tourner en plein enregistrement, ou quand le Mac chauffait, et le ralentir.
+
+AprèsPendant un enregistrement, rien ne se transcrit. Le reste du temps, le travail de fond attend quand le Mac chauffe, manque de mémoire, économise sa batterie ou sert à autre chose.
+
+### Les fenêtres à leur place
+
+La fenêtre de Callrecorder s’ouvre avec son menu et sa place dans le Dock et ⌘Tab, au lieu de sembler posée sur l’app d’avant. Le système l’appelle partout Callrecorder.
+
+### Une interface revue écran par écran
+
+Des gris plus lisibles, un seul rouge pour ce qui enregistre, aujourd’hui entouré dans le calendrier. Les commandes du Mac : ⌘N pour une réunion, ⇧⌘N pour une note, ⌘0 pour les conversations, un menu Aide. Les Réglages ont un groupe par objet, un téléphone par groupe. Chaque bouton a un nom pour VoiceOver, et les erreurs sont en français.
+
+### Une suppression se rattrape
+
+Supprimer depuis la notification de fin d’appel laisse une notification « Appel supprimé », avec Remettre : la conversation ressort de la corbeille, à sa place.
+
+## Sur le téléphone
+
+### Reprendre ne coupe plus en deux
+
+AvantArrêter puis Reprendre faisait deux conversations, et arrêter pendant un appel en relançait aussitôt un nouvel enregistrement.
+
+AprèsAprès Arrêter, la pastille propose Reprendre pendant quatre secondes ; la reprise continue la même conversation, appel compris. Un appel arrêté à la main ne se réenregistre plus seul.
+
+### Une interface revue écran par écran
+
+Un enregistrement en cours s’affiche de la même façon partout. Les écrans vides le disent (« Aucune conversation ce jour-là »), « Hier » et le jour s’écrivent en tête, les noms ne sont plus coupés, et « Moi » porte vos initiales. Les cibles sont plus grandes, et rien ne se coupe quand le texte est agrandi. Les Réglages disent si le Mac est joignable et ce qui attend.
+
+### Des notifications nommées
+
+Dans les réglages d’Android, chaque sorte de notification dit ce qu’elle prévient : « En cours d’enregistrement », « Réunion qui commence », « Enregistrement arrêté seul »…
+
+### Un son qui pèse moins
+
+Le son brut arrivé du téléphone est rangé sans perte dans un format plus compact, et ses pistes jointes à une réunion ne prennent plus que la place utile. Rien n’est perdu.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 40 autres écrans
+
+Accueil, un Journal par jour
+
+Accueil
+
+Calendrier
+
+Une conversation en cours
+
+Une conversation, au double de la taille du texte
+
+Une conversation
+
+Un enregistrement en cours, sur l’accueil
+
+Un enregistrement en cours, dans une conversation
+
+Un enregistrement et une lecture en même temps
+
+Le Journal d’un jour, pendant un enregistrement
+
+Un enregistrement en cours, dans le Journal
+
+Un enregistrement en cours, dans les Réglages
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La recherche
+
+La liste, avec l’app de chaque conversation
+
+Le Journal d’hier
+
+Le Journal d’un jour
+
+Accueil, pendant une lecture
+
+Pastille
+
+Les questions fréquentes, dans les Réglages
+
+Réglages
+
+Accueil (image du site)
+
+Notes (image du site)
+
+Une réunion (image du site)
+
+Accueil, au double de la taille du texte
+
+Accueil, sans conversation
+
+Calendrier, au double de la taille du texte
+
+La musique autour de vous, dans le Journal
+
+Un enregistrement du Mac, ouvert depuis le Journal
+
+Le Journal d’aujourd’hui, remonté au matin
+
+Le Journal d’aujourd’hui, ouvert en bas
+
+Le Journal d’un jour, la journée fictive du Mac
+
+Le Journal d’un autre jour, ouvert en haut
+
+Le Journal d’un jour, au double de la taille du texte
+
+Un moment du Journal
+
+La pastille après Arrêter
+
+Une recherche sans résultat
+
+Réglages, quand le Mac est injoignable
+
+Réglages, au double de la taille du texte
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.27.0/
+
+# La 0.27.0
+
+Chaque jour a maintenant son Journal, pour tout le monde, sur le Mac comme sur le téléphone. Le calendrier se feuillette un mois à la fois, les Réglages s’ouvrent sur Général, et une notification peut attendre. Le journal envoyé pour nous aider à corriger l’app ne contient plus ni nom ni rien de ce qui se dit. Sur le téléphone, les enregistrements à trois micros arrivent sans attendre.
+
+## Le Journal
+
+### Un Journal par jour
+
+AvantLe Journal n’existait que les jours d’écoute en continu, et le téléphone ne le montrait que pendant l’écoute.
+
+AprèsChaque jour où quelque chose a été enregistré a sa ligne Journal, en tête du jour, sur le Mac et sur le téléphone. Sur le téléphone, elle s’ouvre sur le Journal de ce jour-là, avec ses conversations à leur heure.
+
+### Le tri pour tous
+
+Les appels du téléphone où rien n’a été entendu, et les réunions de quelques minutes où vous seul parlez hors de votre agenda, vont au Journal du jour au lieu d’encombrer la liste. Rien n’est effacé.
+
+## Sur le Mac
+
+### Le calendrier, un mois à la fois
+
+AvantLes mois défilaient tous à la suite, de haut en bas, et un clic sur un jour renvoyait à la liste.
+
+AprèsUn mois par page, ouvert sur le mois en cours ; on passe au suivant de côté. Un clic sur un jour montre ses conversations juste dessous.
+
+### Général et Stockage dans les Réglages
+
+L’enregistrement, les téléphones et l’application sont dans Général. Le dossier, la durée de conservation du son et la place occupée ont leur page, Stockage.
+
+### Les notifications peuvent attendre
+
+Le rappel de vérifier l’accès à l’écran dit ce qu’il faut faire dès son titre, et propose Plus tard : il revient une heure après. En fin d’appel, Classer dans propose vos trois groupes les plus remplis.
+
+### Les données qui quittent le Mac
+
+AvantLe journal envoyé pendant l’installation était nettoyé ligne par ligne, d’après une liste de noms connus : un nom pouvait passer.
+
+AprèsIl ne garde que du technique : les versions, les codes d’erreur, l’appareil. Tout le reste est remplacé avant l’envoi, ce qui se dit comme les noms.
+
+### Une icône nette partout
+
+Dans les menus, la batterie ou les notifications, l’icône n’est plus posée sur un carré gris. Elle suit le mode clair, sombre ou teinté du Mac.
+
+## Sur le téléphone
+
+### Plus aucun enregistrement bloqué
+
+AvantUn téléphone qui enregistre avec trois micros, comme le Pixel 7, envoyait des morceaux trop lourds : le Mac les refusait sans rien dire, et l’enregistrement restait en route.
+
+AprèsLe téléphone envoie des morceaux plus courts, que tout Mac accepte, et une coupure du Wi-Fi ne fait plus tout repartir. Un enregistrement qui ne correspond pas à la réunion attendue est rangé à part au lieu d’attendre.
+
+### La FAQ, plus précise
+
+Elle dit maintenant quand la voix d’en face est gardée pendant un appel : une fois le téléphone branché au Mac, même loin de lui ensuite, jusqu’à son prochain redémarrage.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 26 autres écrans
+
+Accueil
+
+Calendrier
+
+Une conversation en cours
+
+Une conversation
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La liste, avec l’app de chaque conversation
+
+Mise en route
+
+Les questions fréquentes, dans les Réglages
+
+Réglages
+
+Accueil (image du site)
+
+Notes (image du site)
+
+Une réunion (image du site)
+
+Accueil, un Journal par jour
+
+Une conversation, au double de la taille du texte
+
+Un enregistrement en cours, sur l’accueil
+
+Un enregistrement en cours, dans une conversation
+
+Un enregistrement et une lecture en même temps
+
+Le Journal d’un jour, pendant un enregistrement
+
+Un enregistrement en cours, dans le Journal
+
+Un enregistrement en cours, dans les Réglages
+
+Un échange dans le Journal
+
+Le Journal d’hier
+
+Le Journal du jour en cours
+
+Le Journal d’un jour
+
+Accueil, pendant une lecture
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.26.0/
+
+# La 0.26.0
+
+Cette version s’entend plus qu’elle ne se voit : les appels passés sans casque se transcrivent sans l’écho de votre interlocuteur, les transcriptions apprennent des corrections de Claude, et le téléphone garde les deux voix de vos appels. Elle se voit sur le téléphone : il n’enregistre plus rien sans un geste de votre part tant que vous ne lui dites pas le contraire, il dit ce qui est encore en bêta, et ses Réglages répondent aux questions qu’on se pose.
+
+## Les transcriptions
+
+### Sans casque, plus d’écho
+
+AvantPendant un appel sans casque, le micro du Mac entendait aussi votre interlocuteur sortir des haut-parleurs : ses phrases revenaient une seconde fois dans les vôtres.
+
+AprèsLe Mac retire de votre micro le son qu’il joue lui-même avant de transcrire. Avec un casque, rien ne change.
+
+### Les corrections de Claude servent la fois suivante
+
+AvantClaude corrigeait les mêmes erreurs à chaque conversation, par exemple « l’A » pour « l’IA ».
+
+AprèsUne correction que Claude refait plusieurs jours de suite devient une règle, appliquée d’office aux transcriptions suivantes. « l’A » devient « l’IA » dès l’installation.
+
+### Des phrases qui ne s’arrêtent plus au milieu
+
+Avant« Il n’arrivait pas. parce que le train… » : un point au milieu d’une phrase, dans une réplique sur seize environ.
+
+Après« Il n’arrivait pas, parce que le train… » : aussi dans les transcriptions déjà faites.
+
+### L’activité pendant l’appel
+
+Pendant un appel, le Mac note les apps et les pages ouvertes, les fichiers téléchargés et les liens montrés. Vos assistants peuvent le retrouver avec la conversation. Rien ne quitte le Mac, et un réglage le coupe : Relever ce qui se fait pendant l’appel.
+
+## Sur le téléphone
+
+### Rien ne s’enregistre sans vous
+
+AvantSans choix de votre part, vos rendez-vous du calendrier et vos appels lançaient un enregistrement.
+
+AprèsManuel par défaut : il enregistre quand vous touchez Enregistrer une réunion, sur le téléphone ou sur le Mac. Tout le temps et Enregistrer les appels portent la mention Bêta : ils marchent sur le Pixel essayé, pas forcément sur le vôtre.
+
+Avant
+
+Après
+
+### Les questions fréquentes, dans les Réglages
+
+En bas des Réglages du téléphone : quels téléphones marchent, s’il enregistre tout seul, pourquoi les appels passent par l’accessibilité, s’il faut le Mac à côté, ce que garde le téléphone, et s’il faut prévenir les personnes enregistrées.
+
+### Le téléphone garde ce qu’il a enregistré
+
+AvantQuand le Mac renvoyait un texte vide, ou jugeait une conversation muette, le téléphone pouvait en perdre les répliques qu’il avait.
+
+AprèsIl garde la dernière transcription reçue et un son léger de chaque conversation récente, dans 10 % de sa place au plus. Quand le Mac allège une conversation, son son allégé, plus complet, remplace celui du téléphone.
+
+### Les deux voix de vos appels
+
+Avec Enregistrer les appels allumé, sous Android 12 ou plus : une fois le téléphone branché au Mac, par le câble ou le débogage sans fil, ses appels gardent votre voix et celle d’en face sur deux pistes séparées, même loin du Mac, jusqu’à son prochain redémarrage.
+
+### Et aussi
+
+Les Réglages ne se ferment plus d’eux-mêmes sous Android 10. L’icône du téléphone porte la bague ambre de la bêta, comme celle du Mac en bêta.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 10 autres écrans
+
+Accueil
+
+Calendrier
+
+Une conversation en cours
+
+Une conversation
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La liste, avec l’app de chaque conversation
+
+Mise en route
+
+Réglages
+
+Les questions fréquentes, dans les Réglages
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.25.0/
+
+# La 0.25.0
+
+Cette version se voit surtout sur le téléphone : chaque conversation y montre d’où elle vient, et les Réglages sont plus courts. Elle se sent surtout ailleurs : votre téléphone ne se laisse plus prendre par un autre Mac sans vous le demander, ses sauvegardes n’emportent plus ce qui le relie à votre Mac, et Claude, quand il relit une conversation, ne lit plus qu’elle. Sur le Mac, presque rien ne change à l’écran, et vos assistants reçoivent une liste plus courte, plus vite lue.
+
+## Sur le téléphone
+
+### Chaque conversation montre d’où elle vient
+
+AvantLe même micro devant chaque conversation.
+
+AprèsLe logo de WhatsApp, Signal, Telegram ou Meet, un combiné pour un appel du réseau mobile, deux personnes pour une réunion, le micro pour une note. Dans la liste, en tête d’une conversation et dans la recherche.
+
+Avant
+
+Après
+
+Une conversation de chaque sorte
+
+La recherche
+
+Avec un Mac pas encore à jour, le téléphone le devine de son propre enregistrement.
+
+### Des Réglages plus courts
+
+AvantUne seule explication sous le groupe, qui changeait selon le mode choisi. Un groupe Appels de quatre lignes.
+
+AprèsChaque mode dit ce qu’il fait sous son nom : Manuel, Événements du calendrier, Tout le temps. Les appels tiennent en une ligne, Enregistrer les appels : tous, du réseau mobile comme d’une app.
+
+Avant
+
+Après
+
+Sur le Mac, Réglages › Téléphones reprend les mêmes mots.
+
+### Une réunion lancée du téléphone rejoint celle du Mac
+
+AvantSans Wi-Fi commun, le Mac suivait le téléphone par le Bluetooth avec quelques secondes de retard : la réunion se coupait en deux, ou perdait son début.
+
+AprèsLe Mac retient quel téléphone il suit, et l’enregistrement du téléphone rejoint la réunion du Mac, début compris.
+
+### Le Mac met votre téléphone à jour sans rien lui faire perdre
+
+AvantSi l’app du téléphone venait d’une autre installation, le Mac la remplaçait au branchement, et ce qu’elle n’avait pas encore envoyé était perdu.
+
+AprèsIl attend d’avoir reçu tout ce qu’elle garde, et qu’aucun appel, aucune réunion ni aucun enregistrement lancé par vous ne soit en cours. Alors seulement il la remplace, et le téléphone se relie de lui-même. Pendant l’écoute du Journal, la mise à jour peut passer : elle n’en coupe que la minute en cours.
+
+## Sécurité et vie privée
+
+Rien de tout cela ne se voit à l’écran. Voici ce que ça change, sur des exemples.
+
+### Un autre Mac ne prend plus votre téléphone sans vous le demander
+
+Un code Callrecorder relie votre téléphone à un Mac. Jusqu’ici, un code venu d’ailleurs, montré sur un écran pendant une réunion ou reçu dans un lien, suffisait à faire partir vos prochains enregistrements vers ce Mac-là, sans un mot. Désormais, le téléphone vous demande d’abord, en nommant les deux Mac ; tant que vous n’avez pas répondu, il reste relié au vôtre. Le premier code de votre propre Mac, sur votre réseau, relie toujours sans question.
+
+Et un appareil qui se ferait passer pour votre Mac, sur le Wi-Fi d’un café par exemple, ne peut plus rien demander au téléphone : ni lancer un enregistrement, ni changer un réglage, ni lire une conversation. Le téléphone attend d’abord la preuve que c’est bien votre Mac. Un tel appareil ne peut pas non plus le couper de votre Mac en prétendant ne pas le connaître : le téléphone garde son lien et retrouve votre Mac dès qu’il est là.
+
+### Changer de téléphone sans emporter la clé
+
+Quand vous passez à un nouveau téléphone, Android y recopie vos apps et leurs données. Callrecorder laisse désormais derrière lui la clé qui relie le téléphone à votre Mac, et les empreintes des voix. Le nouveau téléphone se relie une fois avec le code du Mac ; ce qui n’était pas encore parti vers le Mac le suit. La sauvegarde Google ne garde plus que la place de la pastille à l’écran : ni vos conversations, ni votre agenda, ni les voix de ceux qui vous parlent.
+
+### Claude ne lit plus que la conversation qu’il relit
+
+Après une conversation, Claude peut la relire pour corriger les noms et lui donner un titre. Pendant cette relecture, il pouvait ouvrir n’importe quel fichier de votre Mac. Il ne voit plus que le dossier de cette conversation, sans même ce que vous faisiez à l’écran pendant l’appel.
+
+### Les données qui quittent le Mac, dites plus justement
+
+AvantLe bilan d’usage disait « rien n’est envoyé », même quand l’envoi des chiffres d’usage est allumé, comme il l’est au départ.
+
+AprèsIl dit que des chiffres en partent chaque jour vers Gildas, et que Réglages › Paramètres les coupe. Ce sont des nombres, jamais une conversation.
+
+Le journal envoyé pendant les trois jours qui suivent l’installation masque en plus les noms des voix reconnues, les adresses e-mail, le nom du Mac et celui du Wi-Fi.
+
+## Vos assistants
+
+### Une liste plus courte, plus vite lue
+
+AvantClaude, Codex ou un autre assistant recevait toutes vos conversations, y compris celles enregistrées sans vous, avec tous leurs détails.
+
+AprèsLes 50 dernières, sans celles enregistrées sans vous, et 39 % de texte en moins : il répond plus vite. Il peut toujours demander les suivantes, ou chercher dans toutes. Les captures d’écran ne lui sont jointes que s’il les demande.
+
+Quand un autre assistant que Claude relie une personne à un contact, sa fiche le dit : « Reliée par Codex ».
+
+## Mettre à jour
+
+### Rien n’oblige à tout mettre à jour d’un coup
+
+Un téléphone et un Mac de versions différentes continuent de marcher ensemble. Le Mac met à jour l’app du téléphone quand il est branché, et rien ne se transforme au premier lancement.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 13 autres écrans
+
+Accueil
+
+Calendrier
+
+Une conversation en cours
+
+Une conversation
+
+Mise en route
+
+Réglages
+
+L’en-tête d’une conversation pas encore transcrite
+
+L’en-tête d’une conversation
+
+La recherche
+
+La liste, avec l’app de chaque conversation
+
+Accueil (image du site)
+
+Notes (image du site)
+
+Une réunion (image du site)
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.24.0/
+
+# La 0.24.0
+
+Avec la 0.24.0, le téléphone Android arrive pour tous, en bêta : son app enregistre vos réunions et vos appels, puis les envoie au Mac. Callrecorder change aussi d’icône, et un plantage ne fait plus perdre un enregistrement.
+
+## Le téléphone Android
+
+### L’app Android, ouverte à tous en bêta
+
+Ajoutez votre téléphone depuis Réglages › Téléphones › Ajouter un téléphone : un code à scanner, et l’app enregistre vos réunions et vos appels, puis les envoie au Mac.
+
+Seul le Pixel 7 sous Android 17 a été essayé : sur un autre téléphone, vérifiez le premier appel enregistré. L’app prévoit des replis pour les téléphones qui ne font pas comme le Pixel.
+
+## Sur le Mac
+
+### Un plantage ne fait plus perdre l’enregistrement
+
+AvantSi l’app s’arrêtait en plein enregistrement, ses pistes pouvaient rester illisibles.
+
+AprèsAu lancement suivant, elles se réparent seules.
+
+### Avec la suppression manuelle, la version légère reste
+
+Quand vous gardez l’audio jusqu’à le supprimer vous-même, la version légère du son reste aussi, et l’app le dit.
+
+### Une nouvelle icône
+
+Un micro debout, en métal noir mat, sur le Mac comme sur le téléphone.
+
+## Tous les écrans du téléphone qui changent
+
+Chaque fois, avant à gauche, après à droite, sur des conversations fictives.
+
+Mise en route
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.23.0/
+
+# La 0.23.0
+
+La 0.23.0 vous laisse choisir combien de temps garder le son, et rend ce choix moins coûteux : une fois transcrite, une conversation prend beaucoup moins de place, et une heure de visio passe de 178 à 41 Mo.
+
+## Le son de vos conversations
+
+### Une conversation transcrite prend beaucoup moins de place
+
+AvantLe son d’origine restait jusqu’à la fin de la conservation : 178 Mo pour une heure de visio.
+
+AprèsUn jour après la transcription, le son d’origine part et une version légère reste pour l’écoute : 41 Mo pour la même heure.
+
+Une conversation que vous avez gardée n’est pas allégée.
+
+### Suppression manuelle
+
+Un nouveau choix de conservation : l’audio ne part plus jamais tout seul. Il reste sur votre Mac jusqu’à ce que vous le supprimiez.
+
+## Le téléphone Android, en bêta
+
+### Plus de limite de 24 heures pour le son léger
+
+Le son léger d’une conversation reste sur le téléphone tant qu’il tient dans 10 % de sa place. Pendant un appel enregistré, la pastille remplace le point rouge, et les Réglages disent sous le bon choix qu’il manque un calendrier.
+
+## Tous les écrans du téléphone qui changent
+
+Avant à gauche, après à droite, puis les écrans nouveaux, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 5 autres écrans
+
+Accueil
+
+Calendrier
+
+Une conversation
+
+Réglages
+
+Une conversation en cours
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.22.0/
+
+# La 0.22.0
+
+La 0.22.0 met une pastille au-dessus de vos fenêtres pendant chaque enregistrement : le temps, Capturer et Arrêter, toujours à portée. Les transcriptions ne perdent plus de lignes, et la mémoire tient mieux quand un fichier est abîmé.
+
+## Sur le Mac
+
+### Une pastille pendant l’enregistrement
+
+Un point rouge, le temps écoulé, Capturer et Arrêter, par-dessus toutes vos fenêtres et tous vos bureaux. Elle se déplace et garde sa place, ne prend ni le clavier ni le premier plan, et reste hors des partages d’écran : les autres participants ne la voient pas. Vous pouvez la masquer dans les Réglages.
+
+### Les transcriptions ne perdent plus de lignes
+
+AvantIl arrivait, au hasard, que les dernières lignes d’une transcription manquent.
+
+AprèsLa transcription est lue jusqu’au bout, à chaque fois.
+
+### Un fichier abîmé ne fait plus perdre le reste
+
+Un fichier de la mémoire coupé ou mal écrit, après une coupure de courant par exemple, ne fait plus tomber l’app et ne cache plus les autres conversations : elle lit ce qu’elle peut et garde le reste.
+
+### Des textes plus courts, et ce qu’on efface se dit avant
+
+Les Réglages et l’installation disent le nécessaire. Un geste qui efface dit ce qu’il efface avant que vous le fassiez.
+
+## Le téléphone Android, en bêta
+
+### L’app Android prend l’allure du Mac
+
+Pour ceux qui essaient l’app Android : l’accueil reprend le panneau du Mac, une conversation s’ouvre comme sur le Mac, les Réglages sont simplifiés, et les transcriptions faites sur le Mac remontent au téléphone. Pendant un enregistrement, la même pastille flotte sur le téléphone, et la notification bouge doucement.
+
+## Les écrans du téléphone
+
+Tels qu’ils sont dans cette version, sur des conversations fictives.
+
+Accueil, pendant l’écoute
+
+Accueil, pendant un enregistrement Voir les 6 autres écrans
+
+Accueil
+
+Calendrier
+
+Une conversation
+
+Mise en route
+
+Pastille
+
+Réglages
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.21.0/
+
+# La 0.21.0
+
+La 0.21.0 rend la relecture par Claude plus sûre et l’installation plus simple : une relecture ne s’arrête plus sur un nom accentué, et l’installation ne pose plus de questions. Les textes de l’app sont plus courts et plus justes.
+
+## La relecture par Claude
+
+### Les accents n’arrêtent plus une relecture
+
+AvantUne relecture pouvait échouer en route sur un mot accentué, comme « très probable », sans dire pourquoi.
+
+AprèsElle va au bout. Si une relecture échoue malgré tout, l’app en dit la raison.
+
+## L’installation
+
+### Plus de questions sur ce qui part du Mac
+
+AvantDepuis la 0.20.0, l’installation proposait un par un la relecture par Claude et l’envoi de chiffres d’usage.
+
+AprèsLes deux sont de nouveau allumés d’office, comme avant la 0.20.0. Vous les coupez dans les Réglages.
+
+## Sur le Mac
+
+### Des textes plus courts et plus justes
+
+Les textes qui décrivaient mal l’app disent maintenant ce qu’elle fait, en moins de mots.
+
+### Les piles de mois se lisent mieux
+
+Dans un groupe, les conversations anciennes s’empilent par mois. Les vignettes de derrière ne transparaissent plus au travers de celle de devant, qui porte seule le logo de l’app.
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.20.0/
+
+# La 0.20.0
+
+La 0.20.0 arrête l’enregistrement des appels Android par le câble, qui demandait de garder le téléphone branché au Mac toute la journée : une app Android se prépare à la place. Elle vous laisse aussi chercher un mot dans une conversation, et vous demande, à l’installation, ce qui peut partir du Mac.
+
+## Sur le téléphone
+
+### Les appels Android ne s’enregistrent plus
+
+AvantBranché au Mac par un câble, un Pixel faisait enregistrer ses appels.
+
+AprèsPlus d’enregistrement des appels Android : garder le téléphone branché ne tient pas dans une journée normale. Une app Android se prépare, en bêta.
+
+Les appels Android déjà enregistrés restent dans votre mémoire. Les appels de l’iPhone, pris sur le Mac, ne changent pas.
+
+## Sur le Mac
+
+### Chercher un mot dans une conversation
+
+La loupe de la transcription s’étire sur toute la largeur et cherche dans ce qui a été dit ; ⌥⌘F l’ouvre aussi. Vous passez d’une occurrence à l’autre sans quitter la lecture.
+
+## Les données qui quittent le Mac
+
+### À l’installation, ce qui part du Mac vous est demandé
+
+AvantLa relecture par Claude et l’envoi de chiffres d’usage étaient allumés d’office.
+
+AprèsPour une nouvelle installation, ils sont coupés, et l’installation vous les propose un par un ; Entrée garde le réglage proposé.
+
+### Un fichier de groupes abîmé ne montre plus rien aux assistants
+
+Si le fichier qui range vos conversations en groupes devenait illisible, les groupes gardés hors des IA ne pouvaient plus être reconnus. Dans ce cas, plus aucune conversation n’est montrée à Claude ou à un autre assistant, plutôt que toutes.
+
+---
+
+URL : https://callrecorder.gildas.fyi/agents.md
+
+# Installer Callrecorder, pour l'agent qui aide
+
+Tu es l'agent dans lequel la personne a collé le message du site. Fais le moins d'opérations possible pour elle, et dis-lui clairement ce qui va se passer.
+
+1. **Dis d'abord si tu pourras lire sa mémoire.** Callrecorder la donne aux agents qui tournent sur ce Mac : Claude (l'app), Claude Code, Codex. Dans un navigateur, tu ne le peux pas : dis-lui d'ouvrir ton app, ou l'un de ceux-là.
+2. **Vérifie le Mac** : puce Apple (`uname -m` = `arm64`), macOS 15 ou plus récent.
+3. **Installe.** Si tu as un shell, lance la ligne toi-même ; sinon, donne-la à coller dans le Terminal (⌘ Espace, « Terminal », Entrée) :
+
+   `curl -fsSL https://github.com/gildasfremont/callrecorder/releases/latest/download/install.sh | zsh`
+
+4. **Passe la main à l'app.** Lancée par toi, l'installation ouvre Callrecorder devant la personne, qui demande le micro, le son des apps, puis l'écran (facultatif). La personne clique sur Autoriser ; pour l'écran, macOS lui demande aussi Touch ID ou son mot de passe, préviens-la. Toi, tu ne touches pas aux réglages de macOS. Collée dans le Terminal, c'est le Terminal qui la guide, et rien n'est relié : à la fin, Callrecorder ouvre Réglages › Agents, où la personne te relie.
+5. **Dis comment te retrouver.** Ton accès arrive au prochain lancement : Claude Code et Codex voient Callrecorder dans une nouvelle conversation. L'app Claude, elle, se ferme et se rouvre toute seule une fois les autorisations données : préviens la personne avant, cette conversation-ci sera coupée. Si tu ne le vois pas, la personne te relie dans Callrecorder, Réglages › Agents. Après son prochain appel, elle peut t'écrire : « Résume ma dernière conversation ».
+6. **Un souci ?** Demande le texte de l'erreur (Terminal ou app). Il ne contient que du technique.
