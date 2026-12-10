@@ -1196,9 +1196,7 @@ Au 2 décembre 2026
 
 Les modèles de l’app (voix, transcription, sens) chargés en même temps prennent-ils trop de mémoire sur un Mac de 8 Go ?
 
-Pas encore mesuré.
-
-Au 2 décembre 2026
+Au 10 décembre 2026
 
 ### Après une mise à jour ou une longue pause
 
