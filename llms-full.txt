@@ -786,13 +786,21 @@ Un peu, sur trois extraits.
 
 Au 1er décembre 2026
 
+### La relecture ciblée
+
+Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il autant, pour moins cher ?
+
+Moins cher, mais il corrige moins.
+
+Au 10 décembre 2026  Voir les 55 autres recherches
+
 ### L’heure de chaque mot
 
 L’heure que l’app donne à un mot est-elle celle où il a été dit ?
 
 Pas encore pour l’app : son moteur donne l’heure de chaque mot, mais elle n’était gardée qu’au début et à la fin de chaque phrase.
 
-Au 30 novembre 2026  Voir les 54 autres recherches
+Au 30 novembre 2026
 
 ### L’anglais et les phrases mêlées
 
