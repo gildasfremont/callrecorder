@@ -792,7 +792,7 @@ Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il a
 
 Moins cher, mais il corrige moins.
 
-Au 10 décembre 2026  Voir les 55 autres recherches
+Au 10 décembre 2026  Voir les 56 autres recherches
 
 ### L’heure de chaque mot
 
@@ -1045,6 +1045,14 @@ Le successeur du modèle de la recherche par le sens retrouve-t-il plus souvent 
 Non.
 
 Au 17 novembre 2026
+
+### Relier les conversations entre elles par le sens
+
+La recherche par le sens peut-elle relier d’elle-même deux conversations qui parlent de la même chose, et ces liens sont-ils justes ?
+
+Oui, sans modèle nouveau.
+
+Au 13 décembre 2026
 
 ### Les moments coupés là où ça change
 
