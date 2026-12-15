@@ -1192,9 +1192,9 @@ Au 2 décembre 2026
 
 Les petites tâches de Claude (classer, repérer les réserves) peuvent-elles passer à un modèle plus léger sans rien perdre ?
 
-Pas encore mesuré.
+Passage fait : non.
 
-Au 2 décembre 2026
+Au 15 décembre 2026
 
 ### Le téléphone en fait plus
 
