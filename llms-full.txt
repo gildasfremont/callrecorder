@@ -856,7 +856,7 @@ Quand l’app saute un bout de phrase dite clairement, est-ce le moteur qui ne l
 
 C’est le moteur.
 
-Au 9 décembre 2026
+Au 15 décembre 2026
 
 ### Retranscrire un son déjà allégé
 
