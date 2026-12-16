@@ -1216,9 +1216,7 @@ Au 10 décembre 2026
 
 Après une mise à jour, ou des mois sans ouvrir l’app, le téléphone lui retire-t-il des autorisations, et l’app le dit-elle ?
 
-Pas encore mesuré.
-
-Au 2 décembre 2026
+Au 16 décembre 2026
 
 ### Le premier lancement sur le Mac, fenêtre par fenêtre
 
