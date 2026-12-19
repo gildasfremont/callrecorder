@@ -548,7 +548,11 @@ Callrecorder vous propose chaque nouvelle version. Pour vérifier vous-même : l
 
 À venir : ce que la prochaine version apporte
 
-0.32.1Dernière8 décembre 2026Détails
+0.33.0Dernière19 décembre 2026Détails
+
+Les pages passent sous la barre d’outils, avec le flou du Mac, comme dans Photos, et la recherche montre les passages trouvés sous chaque enregistrement. Dans Apps et sites, chaque site a son logo. Avec un téléphone Android, en bêta, « Arrêter » ne lance plus jamais un enregistrement.
+
+0.32.18 décembre 2026Détails
 
 La recherche montre de nouveau ses résultats : dans la 0.32.0, elle les comptait sans les afficher. Les enregistrements trouvés prennent la carte du fil, avec leur jour et les mots cherchés surlignés, et les filtres comme la première ouverture gardent le même dessin.
 
@@ -736,7 +740,7 @@ Pas encore publié
 
 # À venir
 
-Rien de nouveau depuis la 0.32.1 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
+Rien de nouveau depuis la 0.33.0 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
 
 ## En essai
 
@@ -1225,6 +1229,48 @@ Combien de fenêtres d’autorisation macOS montre-t-il au premier lancement, et
 Pas encore mesuré.
 
 Au 2 décembre 2026
+
+---
+
+URL : https://callrecorder.gildas.fyi/versions/0.33.0/
+
+# La 0.33.0
+
+La 0.33.0 soigne la fenêtre : les pages passent sous la barre d’outils comme dans Photos, la recherche montre les passages trouvés, et le téléphone ne lance plus un enregistrement par erreur.
+
+## Prêt pour la prochaine version
+
+### Les pages sous la barre d’outils
+
+AvantChaque page commençait sous la barre d’outils, séparée d’elle.
+
+AprèsLa page monte jusqu’en haut de la fenêtre et passe sous la barre en défilant, avec le flou du Mac, comme dans Photos. Au repos, le haut reste clair.
+
+### La recherche montre les passages trouvés
+
+AvantUne recherche donnait les enregistrements trouvés, sans dire où dans chacun.
+
+AprèsSous chaque enregistrement trouvé, les passages où sont les mots cherchés.
+
+### « Arrêter » arrête, sur le téléphone (bêta)
+
+AvantIl arrivait que « Arrêter » lance un enregistrement, et que la notification reste sur un rendez-vous fini.
+
+Après« Arrêter » ne lance jamais d’enregistrement, et la notification suit ce qui s’enregistre vraiment.
+
+### Et aussi
+
+- Dans Apps et sites, chaque site a son logo et chaque app son icône.
+
+- Les menus des pages s’ouvrent sous leur bouton.
+
+- Les chevrons de repli pointent vers le bas quand c’est fermé, vers le haut quand c’est ouvert, partout.
+
+## À l’écran
+
+Sur des conversations fictives.
+
+Une recherche, avec les passages trouvés sous chaque enregistrement
 
 ---
 
