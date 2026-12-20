@@ -746,31 +746,9 @@ Rien de nouveau depuis la 0.33.0 pour l’instant. Ce qui sera prêt pour la pro
 
 Déjà dans l’app, mais pas encore ouvert à tous : ces essais s’ouvriront quand ils seront prêts. Rien n’est promis ni daté.
 
-### Les voix mises en avant à la réécoute (bêta)
-
-À la réécoute, la parole passe au niveau d’écoute et le reste derrière, sur le Mac comme sur le téléphone.
-
-### L’écho retiré par un modèle (bêta)
-
-Sans casque, la voix de l’autre qui repasse par le haut-parleur est retirée de votre micro par un modèle, plutôt que par un filtre, pour que votre voix soit transcrite seule.  Voir les 3 autres essais
-
-### Ce qui entoure un enregistrement
-
-Un enregistrement ouvert montre le moment de l’Écoute juste avant lui et celui juste après. Quand c’est la même conversation, une réunion reprise après une pause, « Réunir » les met ensemble, et la pause se replie.
-
-### L’enregistrement en cours, ouvert
-
-Ce qui s’enregistre s’ouvre comme un autre enregistrement : le texte en direct, et les captures d’écran à leur heure.
-
 ### Et aussi
 
 - Votre voix reconnue à partir de plusieurs empreintes.
-
-- L’événement d’agenda d’un enregistrement sous sa date, et les autres fois d’une réunion qui se répète.
-
-- Une dictée dans un navigateur ne lance pas d’enregistrement.
-
-- Les réponses courtes (« oui », « d’accord ») vont plus souvent à la bonne voix (bêta).
 
 ## Recherches en cours
 
