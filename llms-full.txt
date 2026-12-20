@@ -752,7 +752,7 @@ Déjà dans l’app, mais pas encore ouvert à tous : ces essais s’ouvriront q
 
 ### L’écho retiré par un modèle (bêta)
 
-Sans casque, la voix de l’autre qui repasse par le haut-parleur est retirée de votre micro par un modèle, plutôt que par un filtre, pour que votre voix soit transcrite seule.  Voir les 4 autres essais
+Sans casque, la voix de l’autre qui repasse par le haut-parleur est retirée de votre micro par un modèle, plutôt que par un filtre, pour que votre voix soit transcrite seule.  Voir les 3 autres essais
 
 ### Ce qui entoure un enregistrement
 
@@ -762,15 +762,9 @@ Un enregistrement ouvert montre le moment de l’Écoute juste avant lui et celu
 
 Ce qui s’enregistre s’ouvre comme un autre enregistrement : le texte en direct, et les captures d’écran à leur heure.
 
-### L’Écoute ne garde que la parole
-
-Le son de l’Écoute ne garde que les moments où quelqu’un parle, à deux secondes près, pour prendre moins de place.
-
 ### Et aussi
 
 - Votre voix reconnue à partir de plusieurs empreintes.
-
-- Les lieux de la journée, sans recherche de position ni tracé.
 
 - L’événement d’agenda d’un enregistrement sous sa date, et les autres fois d’une réunion qui se répète.
 
