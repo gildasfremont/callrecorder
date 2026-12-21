@@ -75,7 +75,7 @@ if (location.hostname === "gildasfremont.github.io") location.replace("https://c
     if (!d) {
       d = document.createElement("dialog");
       d.className = "agrandie";
-      d.innerHTML = '<button class="button fermer" type="button">Fermer</button><div class="defile"><img alt=""></div>';
+      d.innerHTML = '<button class="button fermer" type="button">' + (document.documentElement.lang === "en" ? "Close" : "Fermer") + '</button><div class="defile"><img alt=""></div>';
       d.querySelector(".fermer").addEventListener("click", () => d.close());
       document.body.append(d);
     }

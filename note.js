@@ -11,6 +11,9 @@
   var box = form.querySelector('textarea'), bar = form.querySelector('.rec-bar'), state = form.querySelector('.rec-state');
   var toggle = form.querySelector('.rec-toggle'), send = form.querySelector('.send'), thanks = form.querySelector('.sent-status span');
   var another = form.querySelector('.another'), key = form.querySelector('.rec-key');
+  // La page anglaise (/en/) a ses phrases ; la française reste la langue par défaut.
+  var en = document.documentElement.lang === 'en';
+  function t(fr, anglais) { return en ? anglais : fr; }
   var Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
   var rec = null, heard = false, check = null, meter = null;
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -89,15 +92,17 @@
     if (!rec || heard || !navigator.mediaDevices) return;
     navigator.mediaDevices.enumerateDevices().then(function (list) {
       var system = list.filter(function (d) { return d.kind === 'audioinput' && d.deviceId === 'default'; })[0];
-      if (!system || !system.label) return say('Je ne vous entends pas : vérifiez votre micro, ou tapez votre message.', 'problem');
+      if (!system || !system.label) return say(t('Je ne vous entends pas : vérifiez votre micro, ou tapez votre message.', 'I can’t hear you: check your microphone, or type your message.'), 'problem');
       return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
         var used = micName(stream.getAudioTracks()[0].label);
         stream.getTracks().forEach(function (t) { t.stop(); });
         if (!rec || heard) return;
         var wanted = micName(system.label);
         say(used && used !== wanted
-          ? 'Votre navigateur écoute « ' + used + ' ». Choisissez « ' + wanted + ' » dans l’icône micro de la barre d’adresse.'
-          : 'Je ne vous entends pas : parlez près de « ' + wanted + ' », ou tapez votre message.', 'problem');
+          ? t('Votre navigateur écoute « ' + used + ' ». Choisissez « ' + wanted + ' » dans l’icône micro de la barre d’adresse.',
+              'Your browser is listening to “' + used + '”. Choose “' + wanted + '” from the microphone icon in the address bar.')
+          : t('Je ne vous entends pas : parlez près de « ' + wanted + ' », ou tapez votre message.',
+              'I can’t hear you: speak close to “' + wanted + '”, or type your message.'), 'problem');
       });
     }).catch(function () {});
   }
@@ -110,9 +115,9 @@
       rec = null;
     }
     stopLevel();
-    toggle.textContent = 'Dicter';
+    toggle.textContent = t('Dicter', 'Dictate');
     toggle.classList.remove('on');
-    key.textContent = 'Espace pour dicter';
+    key.textContent = t('Espace pour dicter', 'Space to dictate');
     say(message, kind);
   }
 
@@ -121,7 +126,7 @@
     var before = box.value.trim(), said = '';
     heard = false;
     rec = new Recognition();
-    rec.lang = 'fr-FR';
+    rec.lang = en ? (/^en\b/i.test(navigator.language) ? navigator.language : 'en-US') : 'fr-FR';
     rec.continuous = true;
     rec.interimResults = true;
     rec.onsoundstart = function () { heard = true; };
@@ -140,17 +145,17 @@
     rec.onerror = function (e) {
       // Un silence ou une relance : la dictée continue (onend la relance).
       if (e.error === 'no-speech' || e.error === 'aborted') return;
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') stop('Le micro n’est pas autorisé pour ce site : autorisez-le, ou tapez votre message.', 'problem');
-      else if (e.error === 'audio-capture') stop('Aucun micro trouvé : tapez votre message.', 'problem');
-      else stop('La dictée n’a pas marché : tapez votre message.', 'problem');
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') stop(t('Le micro n’est pas autorisé pour ce site : autorisez-le, ou tapez votre message.', 'This site isn’t allowed to use the microphone: allow it, or type your message.'), 'problem');
+      else if (e.error === 'audio-capture') stop(t('Aucun micro trouvé : tapez votre message.', 'No microphone found: type your message.'), 'problem');
+      else stop(t('La dictée n’a pas marché : tapez votre message.', 'Dictation didn’t work: type your message.'), 'problem');
     };
     // Chrome s'arrête après un silence : on relance tant qu'on n'a pas arrêté.
     rec.onend = function () { if (rec) try { rec.start(); } catch (e) { stop(); } };
     toggle.textContent = 'Pause';
     toggle.classList.add('on');
-    key.textContent = 'Espace pour la pause';
+    key.textContent = t('Espace pour la pause', 'Space to pause');
     say();
-    try { rec.start(); } catch (e) { return stop('La dictée n’a pas démarré : tapez votre message.', 'problem'); }
+    try { rec.start(); } catch (e) { return stop(t('La dictée n’a pas démarré : tapez votre message.', 'Dictation didn’t start: type your message.'), 'problem'); }
     listenLevel();
     check = setTimeout(diagnose, 4000);
   }
@@ -163,7 +168,7 @@
   function begin() {
     form.classList.remove('sent');
     fit();
-    if (Recognition) { toggle.textContent = 'Dicter'; toggle.classList.remove('on'); key.textContent = 'Espace pour dicter'; }
+    if (Recognition) { toggle.textContent = t('Dicter', 'Dictate'); toggle.classList.remove('on'); key.textContent = t('Espace pour dicter', 'Space to dictate'); }
     box.focus({ preventScroll: true });
     say();
     toEnd(true);
@@ -188,10 +193,10 @@
     if (rec) stop();
     send.disabled = true;
     fetch(endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text: text }) }).then(function (r) {
-      if (r.ok) { box.value = ''; form.classList.add('sent'); thanks.textContent = 'Merci, c’est envoyé. Je vous lis très vite.'; return; }
-      say(r.status === 429 ? 'Beaucoup de messages aujourd’hui : réessayez demain, ou écrivez-moi sur LinkedIn.' : 'L’envoi n’a pas marché. Réessayez, ou écrivez-moi sur LinkedIn.', 'problem');
+      if (r.ok) { box.value = ''; form.classList.add('sent'); thanks.textContent = t('Merci, c’est envoyé. Je vous lis très vite.', 'Thanks, it’s sent. I’ll read it soon.'); return; }
+      say(r.status === 429 ? t('Beaucoup de messages aujourd’hui : réessayez demain, ou écrivez-moi sur LinkedIn.', 'Lots of messages today: try again tomorrow, or write to me on LinkedIn.') : t('L’envoi n’a pas marché. Réessayez, ou écrivez-moi sur LinkedIn.', 'Sending didn’t work. Try again, or write to me on LinkedIn.'), 'problem');
     }).catch(function () {
-      say('L’envoi n’a pas marché. Réessayez, ou écrivez-moi sur LinkedIn.', 'problem');
+      say(t('L’envoi n’a pas marché. Réessayez, ou écrivez-moi sur LinkedIn.', 'Sending didn’t work. Try again, or write to me on LinkedIn.'), 'problem');
     }).then(fit);
   });
 })();

@@ -8,6 +8,11 @@
 
 À relancer après tout ajout ou changement de page. Tout se déduit des pages elles-mêmes (titre, description,
 texte) et de git (date du dernier changement) : rien à tenir à la main.
+
+Le site est en français et en anglais (décision du 21 décembre 2026) : la page anglaise vit au même chemin sous /en/
+(scripts/anglais.py en pose la copie à traduire). Quand une page a sa jumelle, le script lie les deux : les liens
+hreflang dans la tête, le lien de langue dans la barre du haut, et langue.js, qui propose la langue du navigateur et
+garde le choix.
 """
 import html
 import re
@@ -27,12 +32,59 @@ def pages():
     chemins = ["" if c == "." else c + "/" for c in chemins]
 
     def cle(c):
+        langue = 1 if anglais(c) else 0
+        c = francais(c)
         if c in ORDRE:
-            return (0, ORDRE.index(c), ())
+            return (langue, 0, ORDRE.index(c), ())
         m = re.fullmatch(r"versions/(\d+)\.(\d+)\.(\d+)/", c)
-        return (1, 0, tuple(-int(x) for x in m.groups())) if m else (2, 0, (c,))
+        return (langue, 1, 0, tuple(-int(x) for x in m.groups())) if m else (langue, 2, 0, (c,))
 
     return sorted(chemins, key=cle)
+
+
+def anglais(chemin):
+    return chemin == "en/" or chemin.startswith("en/")
+
+
+def francais(chemin):
+    """Le chemin de la page française d'une page, anglaise ou non."""
+    return chemin[3:] if anglais(chemin) else chemin
+
+
+LANGUE_JS = '<script src="/langue.js?v=1"></script>'
+
+
+def avec_langues(source, chemin, toutes):
+    """Lie une page à sa jumelle dans l'autre langue : hreflang, lien de langue dans la barre, langue.js."""
+    source = re.sub(r'\n[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*">', "", source)
+    source = re.sub(r'\n?[ \t]*<a class="langue"[^>]*>[^<]*</a>', "", source)
+    source = re.sub(r'\n?' + re.escape(LANGUE_JS), "", source)
+    fr = francais(chemin)
+    en = "en/" + fr
+    if fr not in toutes or en not in toutes:
+        return source
+    liens = "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}/{c}">'
+                    for l, c in (("fr", fr), ("en", en), ("x-default", fr)))
+    source = re.sub(r'(<link rel="canonical" href="[^"]*">)', lambda m: m.group(1) + liens, source, count=1)
+    source = source.replace("</head>", LANGUE_JS + "\n</head>", 1)
+    if anglais(chemin):
+        lien = f'<a class="langue" href="/{fr}" hreflang="fr" lang="fr" title="Français">FR</a>'
+    else:
+        lien = f'<a class="langue" href="/{en}" hreflang="en" lang="en" title="English">EN</a>'
+
+    def barre(m):
+        nav = m.group(0)
+        liens = re.search(r'(<div class="links">)(.*?)(\n?[ \t]*</div>)', nav, re.S)
+        if not liens:
+            return nav
+        retrait = re.search(r"\n([ \t]*)<a", liens.group(2))
+        retrait = "\n" + retrait.group(1) if retrait else ""
+        dedans = liens.group(2)
+        bouton = re.search(r'\n?[ \t]*<a class="button', dedans)
+        dedans = dedans[:bouton.start()] + retrait + lien + dedans[bouton.start():] if bouton else dedans + retrait + lien
+        return nav[:liens.start(2)] + dedans + nav[liens.end(2):]
+
+    return re.sub(r'<nav class="nav[^"]*"[^>]*>.*?</nav>', barre, source, count=1, flags=re.S)
 
 
 def fichier(chemin):
@@ -107,10 +159,11 @@ def construire():
     sorties = {}
     liste = pages()
     infos = []
+    toutes = set(liste)
     for chemin in liste:
         source = fichier(chemin).read_text(encoding="utf-8")
         url = SITE + "/" + chemin
-        sorties[fichier(chemin)] = avec_canonique(source, url)
+        sorties[fichier(chemin)] = avec_langues(avec_canonique(source, url), chemin, toutes)
         infos.append({"chemin": chemin, "url": url, "titre": titre(source), "description": meta(source, "description"),
                       "date": date(chemin), "texte": texte(source)})
 
@@ -129,23 +182,35 @@ def construire():
     accueil = infos[0]
     def entree(i):
         return f"- [{i['titre']}]({i['url']})" + (f" : {i['description']}" if i["description"] else "")
-    parties = [i for i in infos if not re.fullmatch(r"versions/.+/", i["chemin"])]
-    versions = [i for i in infos if re.fullmatch(r"versions/.+/", i["chemin"])]
+    def parties(langue):
+        return [i for i in infos if anglais(i["chemin"]) == langue and not re.fullmatch(r"versions/.+/", francais(i["chemin"]))]
+
+    def versions(langue):
+        return [i for i in infos if anglais(i["chemin"]) == langue and re.fullmatch(r"versions/.+/", francais(i["chemin"]))]
+
+    en = [i for i in infos if anglais(i["chemin"])]
     sorties[RACINE / "llms.txt"] = "\n".join([
         "# Callrecorder", "",
         f"> {accueil['description']}", "",
-        "Callrecorder est une app pour Mac (puce Apple, macOS 15 ou plus récent). Le site est en français.",
-        f"Pour installer Callrecorder en aidant quelqu'un, suivre {SITE}/agents.md.",
+        "Callrecorder est une app pour Mac (puce Apple, macOS 15 ou plus récent). Le site est en français"
+        + (f", et en anglais sous {SITE}/en/." if en else "."),
+        f"Pour installer Callrecorder en aidant quelqu'un, suivre {SITE}/agents.md"
+        + (f" (en anglais : {SITE}/en/agents.md)." if en else "."),
         f"Tout le texte du site, d'un seul tenant : {SITE}/llms-full.txt", "",
-        "## Pages", "", *[entree(i) for i in parties],
+        "## Pages", "", *[entree(i) for i in parties(False)],
         f"- [Installer Callrecorder, pour l'agent qui aide]({SITE}/agents.md) : les étapes, pour un assistant IA", "",
-        "## Versions", "", *[entree(i) for i in versions], "",
+        "## Versions", "", *[entree(i) for i in versions(False)], "",
+        *(["## In English", "", *[entree(i) for i in parties(True)],
+           f"- [Installing Callrecorder, for the agent helping]({SITE}/en/agents.md): the steps, for an AI assistant", "",
+           "## Releases", "", *[entree(i) for i in versions(True)], ""] if en else []),
     ])
 
     blocs = [f"# Callrecorder · tout le site\n\nSource : {SITE}/ ; chaque page est séparée par une ligne « --- ».\n"]
     for i in infos:
         blocs.append(f"---\n\nURL : {i['url']}\n\n{i['texte']}\n")
-    blocs.append("---\n\nURL : " + SITE + "/agents.md\n\n" + (RACINE / "agents.md").read_text(encoding="utf-8").strip() + "\n")
+    for md in ("agents.md", "en/agents.md"):
+        if (RACINE / md).exists():
+            blocs.append(f"---\n\nURL : {SITE}/{md}\n\n" + (RACINE / md).read_text(encoding="utf-8").strip() + "\n")
     sorties[RACINE / "llms-full.txt"] = "\n".join(blocs)
     return sorties
 
