@@ -1,6 +1,6 @@
 {
-  "name": "Callrecorder",
-  "short_name": "Callrecorder",
+  "name": "Earwall",
+  "short_name": "Earwall",
   "description": "Vos conversations mémorisées, transcrites sur votre Mac sans y penser et accessibles à vos agents IA.",
   "lang": "fr",
   "start_url": "/callrecorder/",

@@ -21,7 +21,7 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-SITE = "https://callrecorder.gildas.fyi"
+SITE = "https://earwall.gildas.fyi"
 RACINE = Path(__file__).resolve().parent.parent
 # Les parties du site, dans l'ordre où un lecteur les découvre ; les versions viennent ensuite, de la plus récente.
 ORDRE = ["", "fonctionnalites/", "guides/", "technique/", "confidentialite/", "versions/", "versions/a-venir/"]
@@ -190,22 +190,22 @@ def construire():
 
     en = [i for i in infos if anglais(i["chemin"])]
     sorties[RACINE / "llms.txt"] = "\n".join([
-        "# Callrecorder", "",
+        "# Earwall", "",
         f"> {accueil['description']}", "",
-        "Callrecorder est une app pour Mac (puce Apple, macOS 15 ou plus récent). Le site est en français"
+        "Earwall est une app pour Mac (puce Apple, macOS 15 ou plus récent). Le site est en français"
         + (f", et en anglais sous {SITE}/en/." if en else "."),
-        f"Pour installer Callrecorder en aidant quelqu'un, suivre {SITE}/agents.md"
+        f"Pour installer Earwall en aidant quelqu'un, suivre {SITE}/agents.md"
         + (f" (en anglais : {SITE}/en/agents.md)." if en else "."),
         f"Tout le texte du site, d'un seul tenant : {SITE}/llms-full.txt", "",
         "## Pages", "", *[entree(i) for i in parties(False)],
-        f"- [Installer Callrecorder, pour l'agent qui aide]({SITE}/agents.md) : les étapes, pour un assistant IA", "",
+        f"- [Installer Earwall, pour l'agent qui aide]({SITE}/agents.md) : les étapes, pour un assistant IA", "",
         "## Versions", "", *[entree(i) for i in versions(False)], "",
         *(["## In English", "", *[entree(i) for i in parties(True)],
-           f"- [Installing Callrecorder, for the agent helping]({SITE}/en/agents.md): the steps, for an AI assistant", "",
+           f"- [Installing Earwall, for the agent helping]({SITE}/en/agents.md): the steps, for an AI assistant", "",
            "## Releases", "", *[entree(i) for i in versions(True)], ""] if en else []),
     ])
 
-    blocs = [f"# Callrecorder · tout le site\n\nSource : {SITE}/ ; chaque page est séparée par une ligne « --- ».\n"]
+    blocs = [f"# Earwall · tout le site\n\nSource : {SITE}/ ; chaque page est séparée par une ligne « --- ».\n"]
     for i in infos:
         blocs.append(f"---\n\nURL : {i['url']}\n\n{i['texte']}\n")
     for md in ("agents.md", "en/agents.md"):
