@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>How it works · Callrecorder</title>
+<meta name="description" content="Callrecorder keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Callrecorder">
+<meta property="og:title" content="How it works · Callrecorder">
+<meta property="og:description" content="Callrecorder keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.">
+<link rel="canonical" href="https://callrecorder.gildas.fyi/fonctionnalites/">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/fonctionnalites/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/img/partage/fonctionnalites-6f97a0f5.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How Callrecorder works.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icone-tuile-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/icone-tuile-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-plein-192.png">
+<link rel="apple-touch-icon" href="/img/icone-plein-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=acdelor&display=swap">
+<link rel="stylesheet" href="/style.css?v=144">
+<style>
+  /* Fonctionnement : le récit, des paragraphes et les images entre eux. */
+  .recit .col > p { font-size: var(--t-body); line-height: 1.6; }
+  .recit figure { margin: 36px auto 40px; }
+  .recit figure.rangee { display: flex; gap: 14px; margin: 24px 0 28px; }
+  .recit figure.rangee img { width: 56px; height: 56px; border: 0; border-radius: 0; box-shadow: none; }
+  .recit figure.dessin { max-width: 460px; margin-left: 0; }
+  .recit figure.dessin img, .recit figure.telephone img { border: 0; border-radius: 0; box-shadow: none; }
+  .recit figure.telephone { max-width: 200px; }
+  .beta { display: inline-block; margin: 0 2px; padding: 1px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; vertical-align: 2px; letter-spacing: 0; }
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Skip to content</a>
+
+<div class="wrap">
+  <nav class="nav" aria-label="Site">
+    <a class="home" href="../" aria-label="Callrecorder, home"><span class="marque" aria-hidden="true">callrecorder</span></a>
+    <div class="links">
+      <a href="../fonctionnalites/" aria-current="page">How it works</a>
+      <a href="../guides/">Guides</a>
+      <a class="button" href="../#installation">Install</a>
+    </div>
+  </nav>
+
+  <main id="contenu" tabindex="-1">
+
+  <header class="page-head avec-sommaire">
+    <h1>How it works</h1>
+    <p class="chapo">Callrecorder keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.</p>
+  </header>
+
+  <div class="with-toc">
+    <aside class="toc">
+      <nav aria-label="How it works">
+        <a href="#appels">Calls</a>
+        <a href="#journee">Your day</a>
+        <a href="#rendez-vous">Appointments</a>
+        <a href="#transcription">Transcription</a>
+        <a href="#ia">Your AI</a>
+        <a href="#fichiers">Your conversations</a>
+      </nav>
+    </aside>
+    <div class="features">
+  <section class="feature recit" id="appels">
+    <div class="col">
+      <h2>Calls are recorded as soon as they start</h2>
+      <p>Callrecorder starts as soon as a calling app uses the Mac’s microphone, and stops when it lets go. A Zoom call gets recorded, and so does the client who calls you back on WhatsApp out of the blue, or the meeting open in a Chrome tab. If you have an iPhone, calls you make or take on the Mac through Continuity are recorded too, with nothing to install on the phone; calls you pick up on the iPhone itself are not. Siri and dictation use the microphone but don’t trigger anything, and a video call where nobody on the other end speaks leaves nothing in your list.</p><figure class="rangee"><img src="/img/encre/zoom.webp" width="56" height="56" loading="lazy" alt="Zoom"><img src="/img/encre/teams.webp" width="56" height="56" loading="lazy" alt="Teams"><img src="/img/encre/meet.webp" width="56" height="56" loading="lazy" alt="Google Meet"><img src="/img/encre/whatsapp.webp" width="56" height="56" loading="lazy" alt="WhatsApp"><img src="/img/encre/slack.webp" width="56" height="56" loading="lazy" alt="Slack"></figure>
+      <p>This morning, you join a client’s video call with your personal address instead of your work one: it’s recorded anyway, because recording doesn’t depend on any account. No bot joins and nobody is notified, so it’s up to you to say you’re recording. If you stop the recording partway through, it doesn’t start again until the call ends.</p>
+      <p class="meta"><a href="../guides/#apps-sites">Choose which apps and sites are recorded</a><a href="../guides/#iphone">Record your iPhone calls</a></p>
+    </div>
+  </section>
+
+  <section class="feature recit" id="journee">
+    <div class="col">
+      <h2>Meetings, notes and phone calls go into the same list</h2>
+      <p>Around a table, with no video call, you start the recording yourself by clicking Record. Between two calls, an idea comes to you: press fn + D wherever you are on the Mac, say it, then press Return. The note is transcribed and dated right away.</p><figure class="dessin"><img srcset="/img/reunion-600w.webp 600w, /img/reunion.webp?v=8 900w" sizes="(max-width: 640px) 90vw, 460px" src="/img/reunion.webp?v=8" width="900" height="600" loading="lazy" alt="Two people in ink and watercolor, facing each other across a table, deep in conversation."></figure>
+      <p>An Android phone connected to the Mac <span class="beta">beta</span> records too. It keeps your regular phone calls and WhatsApp calls with both voices, and can start recording on its own for calendar events where you’re likely not alone: a lunch, an interview, a meeting with guests, but not a block labeled “Prep”. Your AI can see which ones will be recorded over the next seven days, and changes the rule if you ask. The audio then goes to the Mac, which transcribes it; the phone keeps only a lightweight version.</p><figure class="telephone"><img srcset="/img/pixel-7-300w.webp 300w, /img/pixel-7.webp?v=3 600w" sizes="200px" src="/img/pixel-7.webp?v=3" width="600" height="1270" loading="lazy" alt="A Google Pixel 7 open on the Callrecorder app: the list of recordings, with a WhatsApp call and two phone calls."></figure>
+      <p>If you spent the morning on video calls on the Mac and the afternoon on the phone, you get the whole day in order; a tab for each device lets you show just one <span class="beta">beta</span>. When a video call carries on over the phone, you merge the two recordings into one conversation. If you started a meeting with the phone and the Mac goes to sleep, the phone keeps going, and you end up with a single conversation.</p><figure><img class="decoupe" srcset="/img/fenetre/enregistrement-1280w.webp 1280w, /img/fenetre/enregistrement.webp 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/enregistrement.webp" width="2560" height="1582" loading="lazy" alt="The list of recordings, with the tabs All, This Mac and Google Pixel 7: a meeting in progress, the budget review, then the calls from previous days, by day."></figure>
+      <p class="meta"><a href="../guides/#reunion">Record an in-person meeting</a><a href="../guides/#note-vocale">Take a voice note</a><a href="../guides/#android">Connect an Android phone</a><a href="../guides/#reunir">Merge two recordings of the same conversation</a></p>
+    </div>
+  </section>
+
+  <section class="feature recit" id="rendez-vous">
+    <div class="col">
+      <h2>Each recording keeps its calendar event</h2>
+      <p>If you give it access to your calendar, Callrecorder reads it at the time of each conversation. On Tuesday at 10 am, you have “Supplier check-in”, which overlaps another slot: the recording keeps the event it was started for, and notes the other one as happening at the same time. A full-day time-off entry is never taken for a meeting. If the supplier check-in comes back every Tuesday, your AI finds the other times in the series.</p>
+      <p>For that supplier check-in, Claude then reviews the transcript with your Claude account. It uses the calendar, your contacts and what was on screen to spell names correctly; it also says who’s speaking, finds the real start and end of the meeting, and spots the moments when someone asks not to be recorded, or says “keep that to yourself”. You can turn this review off if you prefer.</p>
+    </div>
+  </section>
+
+  <section class="feature recit" id="transcription">
+    <div class="col">
+      <h2>Transcription happens on the Mac</h2>
+      <p>Take a call from the office, without a headset, with a supplier who switches between English and French. The other person’s voice comes out of the speaker and back into your microphone: Callrecorder removes it before transcribing, and each passage is transcribed in its own language (on macOS 26). It also recognizes your voice, which it learns from your notes and the calls you take with a headset, and labels it “Me”. Transcription goes through no account and no server.</p><figure><img class="decoupe" srcset="/img/fenetre/voix-1280w.webp?v=2 1280w, /img/fenetre/voix.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/voix.webp?v=2" width="2560" height="1582" loading="lazy" alt="The budget review open, with Voices: above the waveform, one line per voice: Me, Sophie Marchand, Karim Benali and Julien."></figure>
+      <p>If the Mac is already very busy at that moment, transcription moves forward in chunks, which you can read as they come. If it goes to sleep, transcription picks up when it wakes, and no update interrupts it.</p>
+      <p class="meta"><a href="../guides/#voix">Listen to a single voice, name a voice</a><a href="../guides/#retranscrire">Transcribe again, or review with Claude</a></p>
+    </div>
+  </section>
+
+  <section class="feature recit" id="ia">
+    <div class="col">
+      <h2>Your AI reads the whole conversation</h2>
+      <p>Callrecorder doesn’t write minutes. It keeps the full transcript and makes it available to the AI you use: Claude Code and Claude Desktop are connected from install, and so is Codex <span class="beta">beta</span>; Cursor, VS Code or Gemini CLI take three lines of configuration. Your AI writes a summary or a follow-up message when you ask it to.</p><figure class="strip"><img class="decoupe extrait" src="/img/fenetre/agents.webp?v=2" width="1408" height="422" loading="lazy" alt="Agents: Claude, Claude Code, Codex and Other agent, each with its status, connected or not."></figure>
+      <p>You can ask Claude, for example, what you promised Paul on Thursday: it finds the call and quotes the sentence, with the time. Since search works on meaning, it finds the passage even if you don’t remember the exact words.</p>
+      <p>When you’re preparing the follow-up to a meeting with Claude Code, just copy its ID (right-click the recording) and give it to Claude: it reads the meeting itself, without you having to summarize it. From the transcript, you can also send a passage to Claude, with the lines around it and what was on screen.</p>
+      <p>Claude sorts new calls into groups, each described in one sentence: a client or a hire, for example. If a client is confidential, you can close their group to your AI: then no AI reads its recordings, not even the review, and no copy takes them along.</p>
+      <p class="meta"><a href="../guides/#claude">Give Claude access to your recordings</a><a href="../guides/#autre-assistant">Connect your recordings to another AI agent</a><a href="../guides/#groupes">Sort your recordings into groups</a></p>
+    </div>
+  </section>
+
+  <section class="feature recit" id="fichiers">
+    <div class="col">
+      <h2>Your conversations stay readable without Callrecorder</h2>
+      <p>This is a commitment: your conversations belong to you, and you should be able to use them without Callrecorder. Each recording is a folder on your Mac, with the text in Markdown and the audio in M4A, formats other tools can read; they would stay readable if Callrecorder went away. Your AI reaches them through MCP, an open protocol used by Claude, Codex, Cursor and many others: if you switch AIs, the new one reads the same conversations, with no export or conversion.</p>
+      <p>Once transcribed, the recording gets lighter, and its audio goes to the Trash after seven days, unless you choose to keep it. The text stays. Editing it erases nothing: every version is kept.</p><figure class="strip"><img class="decoupe extrait" src="/img/fenetre/conservation.webp?v=1" width="1408" height="516" loading="lazy" alt="Local, Audio retention: at the pace of the last 30 days, the space audio would take for 3, 7, 14, 30 or 90 days, with 7 days selected, and Forever."></figure>
+      <p class="meta"><a href="../guides/#garder-audio">Keep a recording’s audio</a><a href="../guides/#exporter">Copy or export a transcript</a></p>
+    </div>
+  </section>
+    </div>
+  </div>
+
+  </main>
+
+  <footer>
+    <div class="col">
+      <div class="links">
+        <a href="../fonctionnalites/">How it works</a>
+        <a href="../guides/">Guides</a>
+        <a href="../versions/">Releases</a>
+        <a href="../technique/">Under the hood</a>
+        <a href="../confidentialite/">Data and privacy</a>
+      </div>
+      <p>Audio is recorded and transcribed on your Mac. A connected agent can read your recordings, except those in groups closed to agents.</p>
+      <div class="author">
+        <img srcset="/img/gildas-340w.webp 340w, /img/gildas.webp 480w" sizes="(max-width: 640px) 112px, 168px" src="/img/gildas.webp" width="480" height="498" loading="lazy" alt="Ink and watercolor portrait of Gildas Frémont, arms crossed, in an Aran sweater.">
+        <div class="says">
+        <div class="bubble">
+          <p>Hi, thanks for your interest in Callrecorder. I first built it to keep track of my own calls; now I improve it based on your feedback.</p>
+          <button class="button open-message" type="button">Leave a message</button>
+          <form class="message" hidden>
+            <div class="rec-bar" hidden>
+              <p class="rec-state" role="status"></p>
+            </div>
+            <textarea name="text" rows="3" maxlength="3000" placeholder="Your message. Add your email if you’d like a reply." aria-label="Your message to Gildas" required></textarea>
+            <div class="message-actions"><button class="rec-toggle" type="button" hidden>Dictate</button><span class="rec-key" aria-hidden="true">Space to dictate</span><button class="button send" type="submit" disabled>Send</button></div>
+            <p class="sent-status" role="status"><span></span> <button class="another" type="button">Send another message</button></p>
+          </form>
+        </div>
+        <p class="contact"><a href="https://gildas.fyi">gildas.fyi</a> · <a href="https://linkedin.com/in/gildasfremont">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  // Le menu suit la lecture : la partie à l'écran est mise en avant.
+  (() => {
+    const links = new Map([...document.querySelectorAll(".toc a")].map(a => [a.hash.slice(1), a]));
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id));
+      const first = [...links.keys()].find(id => seen.has(id));
+      if (first) links.forEach((a, id) => id === first ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach((a, id) => io.observe(document.getElementById(id)));
+  })();
+</script>
+<script src="/nav.js?v=6"></script>
+<script src="/note.js?v=21"></script>
+<script src="/visite.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Under the hood · Callrecorder</title>
+<meta name="description" content="The models Callrecorder uses, the ones we watch, and our measurements. Nothing here announces a release.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Callrecorder">
+<meta property="og:title" content="Under the hood · Callrecorder">
+<meta property="og:description" content="The models Callrecorder uses, the ones we watch, and our measurements. Nothing here announces a release.">
+<link rel="canonical" href="https://callrecorder.gildas.fyi/technique/">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/technique/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/technique/partage-9a43fa06.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icone-tuile-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/icone-tuile-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-plein-192.png">
+<link rel="apple-touch-icon" href="/img/icone-plein-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=acdelor&display=swap">
+<link rel="stylesheet" href="/style.css?v=144">
+<link rel="stylesheet" href="/versions/version.css">
+</head>
+<body class="page-version">
+
+<div class="wrap">
+  <nav class="nav" aria-label="Site">
+    <a class="home" href="../" aria-label="Callrecorder, home"><span class="marque" aria-hidden="true">callrecorder</span></a>
+    <div class="links">
+      <a href="../fonctionnalites/">How it works</a>
+      <a href="../guides/">Guides</a>
+      <a class="button" href="../#installation">Install</a>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <h1>Under the hood</h1>
+    <p>The models Callrecorder uses, the ones we watch, and our measurements. Nothing here announces a release.</p>
+  </header>
+
+  <div class="with-toc">
+    <aside class="toc">
+      <nav aria-label="Under the hood">
+        <a href="#modeles-utilises">Models in use</a>
+        <a href="#veille">Watch list</a>
+        <a href="#mesures">Measurements</a>
+      </nav>
+    </aside>
+    <div class="contenu">
+<div class="partie" id="modeles-utilises">
+<h2>Models in use</h2>
+<p class="dz-sous">Almost everything runs on the device that records. Only the review by Claude goes elsewhere, if you use it.</p>
+<div class="dz-grille">
+<article class="dz-carte">
+  <h3>Mac</h3>
+  <ul class="dz-liste"><li><b>Transcription</b>SpeechTranscriber, Apple’s engine, since macOS 26. Before that, Whisper large-v3-turbo through whisper.cpp, with Silero VAD to keep only speech.</li><li><b>Who’s speaking</b>FluidAudio, which ports pyannote’s models to Core ML: speaker turns and voiceprints.</li><li><b>Echo without a headset</b>An adaptive filter removes the sound played by the Mac from the microphone. In testing: LocalVQE, a small 2.3 MB model.</li><li><b>Voices on playback</b>Apple’s voice isolation, judged track by track, and gain set line by line.</li><li><b>Noise and speech</b>Apple’s SoundAnalysis classifies sounds from background listening.</li><li><b>Text on screen</b>Apple’s Vision reads screenshots of the call window.</li><li><b>Search by meaning</b>In testing: EmbeddingGemma 300M through ONNX Runtime, on the Mac.</li><li><b>Review</b>Claude, through Claude Code if it’s signed in to your account: the transcript then goes to Anthropic, on your plan.</li></ul>
+</article>
+
+<article class="dz-carte">
+  <h3>Phone</h3>
+  <ul class="dz-liste"><li><b>Speech and silence</b>Silero VAD, in ONNX.</li><li><b>Who’s speaking</b>In testing: WeSpeaker ResNet34-LM, in ONNX, with your voiceprint sent over by the Mac.</li><li><b>Engine</b>ONNX Runtime for Android runs both models.</li><li><b>The rest</b>The Mac works out who’s speaking again over the whole recording, more accurately, and sends a lighter audio file back to the phone.</li></ul>
+</article>
+
+<article class="dz-carte">
+  <h3>Local data</h3>
+  <ul class="dz-liste"><li><b>Audio</b>Recorded, transcribed and analyzed on the Mac or the phone. It only leaves if you put your recordings in a synced folder.</li><li><b>Voices</b>Your voiceprint stays on your devices. Other people’s are used during transcription, and not kept.</li><li><b>Models</b>Downloaded once from Hugging Face, then used offline.</li></ul>
+</article>
+
+<article class="dz-carte">
+  <h3>Stack</h3>
+  <ul class="dz-liste"><li><b>Mac</b>Swift and SwiftUI, on macOS 15 and later, Apple silicon.</li><li><b>Phone</b>Kotlin and Jetpack Compose, Android 10 and later.</li><li><b>Agents</b>An MCP server on the Mac opens your memory to connected AI agents, except the recordings closed to them.</li><li><b>Memory</b>Open files, readable without the app: the audio, the transcript in Markdown, the metadata in JSON.</li></ul>
+</article>
+</div>
+</div>
+<div class="partie" id="veille">
+<h2>Watch list</h2>
+<p class="dz-sous">Each model, judged on four criteria: runs on the device, fast on an M1 or a Pixel, handles French, open license.</p>
+<div class="dz-grille dz-deux">
+<article class="dz-carte">
+  <h3>Apple transcription <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To transcribe on the Mac</p>
+  <p><a href="https://developer.apple.com/documentation/speech/speechtranscriber">developer.apple.com</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>Whisper large-v3-turbo <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To transcribe before macOS 26</p>
+  <p><a href="https://huggingface.co/ggerganov/whisper.cpp">huggingface.co</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>FluidAudio <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To tell who’s speaking on the Mac</p>
+  <p><a href="https://huggingface.co/FluidInference/speaker-diarization-coreml">huggingface.co</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>Apple voice isolation <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To bring voices forward on playback</p>
+</article>
+
+<article class="dz-carte">
+  <h3>Apple SoundAnalysis <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To classify noise and detect speech</p>
+  <p><a href="https://developer.apple.com/documentation/soundanalysis">developer.apple.com</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>Silero VAD <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To separate speech from silence</p>
+  <p><a href="https://github.com/snakers4/silero-vad">github.com</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>EmbeddingGemma 300M <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To search by meaning</p>
+  <p><a href="https://huggingface.co/onnx-community/embeddinggemma-300m-ONNX">huggingface.co</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>Claude <span class="dz-etat dz-etat-utilise">In use</span></h3>
+  <p class="dz-pour">To review a transcript</p>
+  <p><a href="https://www.anthropic.com/claude">anthropic.com</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>LocalVQE <span class="dz-etat dz-etat-essai">In testing</span></h3>
+  <p class="dz-pour">To remove echo without a headset</p>
+  <p><a href="https://huggingface.co/LocalAI-io/LocalVQE">huggingface.co</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>WeSpeaker ResNet34-LM <span class="dz-etat dz-etat-essai">In testing</span></h3>
+  <p class="dz-pour">To tell who’s speaking on the phone</p>
+  <p><a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM">huggingface.co</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>YAMNet <span class="dz-etat dz-etat-essai">In testing</span></h3>
+  <p class="dz-pour">To recognize a TV, a radio or a video by its sound, on the phone and on the Mac</p>
+  <p><a href="https://www.kaggle.com/models/google/yamnet">kaggle.com</a></p>
+</article>
+
+<article class="dz-carte">
+  <h3>Also looked at</h3>
+  <p>Google speech recognition · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · Nemotron, multilingual transcription · Nemotron 3 Diarization · WhisperKit · Qwen3-ASR · Cohere Transcribe · Canary 1B v2 · Voxtral Mini · Granite Speech 5 · sherpa-onnx · Google recognition with Gemini Nano · Core AI and Create ML · DeepFilterNet3 · bge-reranker-v2-m3 · Conv-TasNet · SepFormer, MossFormer2, FRCRN, MetricGAN+, noisereduce · DAC 16 kHz · SNAC 32 kHz · DPDFNet2 · GTCRN.</p>
+</article>
+</div>
+</div>
+<div class="partie" id="mesures">
+<h2>Measurements</h2>
+<p class="dz-sous">33 measurements, from October 27, 2026 to November 30, 2026, on real conversations and a fictional corpus. A model only goes into the app once it has been measured.</p>
+</div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="col">
+      <div class="links">
+        <a href="../fonctionnalites/">How it works</a>
+        <a href="../guides/">Guides</a>
+        <a href="../versions/">Releases</a>
+        <a href="../technique/">Under the hood</a>
+        <a href="../confidentialite/">Data and privacy</a>
+      </div>
+      <p>Audio is recorded and transcribed on your Mac. A connected agent can read your recordings, except those in groups closed to agents.</p>
+      <div class="author">
+        <img src="/img/gildas.webp" width="480" height="498" loading="lazy" alt="Ink and watercolor portrait of Gildas Frémont, arms crossed, in an Aran sweater.">
+        <div class="says">
+        <div class="bubble">
+          <p>Hi, thanks for your interest in Callrecorder. I first built it to keep track of my own calls; now I improve it based on your feedback.</p>
+          <button class="button open-message" type="button">Leave a message</button>
+          <form class="message" hidden>
+            <div class="rec-bar" hidden>
+              <p class="rec-state" role="status"></p>
+            </div>
+            <textarea name="text" rows="3" maxlength="3000" placeholder="Your message" aria-label="Your message to Gildas" required></textarea>
+            <div class="message-actions"><button class="rec-toggle" type="button" hidden>Dictate</button><span class="rec-key" aria-hidden="true">Space to dictate</span><button class="button send" type="submit" disabled>Send</button></div>
+            <p class="sent-status" role="status"><span></span> <button class="another" type="button">Send another message</button></p>
+          </form>
+        </div>
+        <p class="contact"><a href="https://gildas.fyi">gildas.fyi</a> · <a href="https://linkedin.com/in/gildasfremont">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  // Le menu suit la lecture, comme dans Fonctionnalités.
+  (() => {
+    const links = new Map([...document.querySelectorAll(".toc a")].map(a => [a.hash.slice(1), a]));
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id));
+      const first = [...links.keys()].find(id => seen.has(id));
+      if (first) links.forEach((a, id) => id === first ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach((a, id) => io.observe(document.getElementById(id)));
+  })();
+  // Les écrans en clair ou en sombre : toutes les bascules ensemble, gardées d'une visite à l'autre.
+  (() => {
+    const boutons = [...document.querySelectorAll(".bascule button")];
+    const applique = mode => {
+      boutons.forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
+      document.querySelectorAll("img[data-sombre]").forEach(img => {
+        img.dataset.clair ??= img.getAttribute("src");
+        img.src = mode === "sombre" ? img.dataset.sombre : img.dataset.clair;
+        const a = img.closest("a");
+        if (a) a.href = img.src;
+      });
+      try { localStorage.setItem("ecrans", mode); } catch (e) {}
+    };
+    boutons.forEach(b => b.addEventListener("click", () => applique(b.dataset.mode)));
+    try { if (localStorage.getItem("ecrans") === "sombre") applique("sombre"); } catch (e) {}
+  })();
+</script>
+<script src="/nav.js?v=6"></script>
+<script src="/note.js?v=20"></script>
+<script src="/visite.js?v=2"></script>
+</body>
+</html>
