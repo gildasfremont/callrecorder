@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Version 0.32.0 · Callrecorder</title>
+<meta name="description" content="Since 0.31.0, the whole window has been redrawn to respond right away: you move from page to page without waiting, and each page keeps itself up to date…">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Callrecorder">
+<meta property="og:title" content="Version 0.32.0 · Callrecorder">
+<meta property="og:description" content="Since 0.31.0, the whole window has been redrawn to respond right away: you move from page to page without waiting, and each page keeps itself up to date…">
+<link rel="canonical" href="https://callrecorder.gildas.fyi/versions/0.32.0/">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/versions/0.32.0/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/versions/0.32.0/partage-1fd53367.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icone-tuile-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/icone-tuile-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-plein-192.png">
+<link rel="apple-touch-icon" href="/img/icone-plein-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=acdelor&display=swap">
+<link rel="stylesheet" href="/style.css?v=144">
+<link rel="stylesheet" href="/versions/version.css">
+</head>
+<body class="page-version">
+
+<div class="wrap">
+  <nav class="nav" aria-label="Site">
+    <a class="home" href="../../" aria-label="Callrecorder, home"><span class="marque" aria-hidden="true">callrecorder</span></a>
+    <div class="links">
+      <a href="../../fonctionnalites/">How it works</a>
+      <a href="../../guides/">Guides</a>
+      <a class="button" href="../../#installation">Install</a>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <h1>Version 0.32.0</h1>
+    <p>Since 0.31.0, the whole window has been redrawn to respond right away: you move from page to page without waiting, and each page keeps itself up to date. The sidebar is organized around what matters (Mac, Integrations, Contacts), Preferences becomes a simple menu, and a recording’s card gets a clean design again, with its player and its screenshots as a small photo. With an Android phone, still in beta, calls are recorded in every mode, and the call sensor restarts on its own.</p>
+  </header>
+
+  <div class="with-toc">
+    <aside class="toc">
+      <nav aria-label="Version 0.32.0">
+        <a href="#pret">Ready for the next version</a>
+        <a href="#a-l-ecran">On screen</a>
+      </nav>
+    </aside>
+    <div class="contenu">
+<div class="partie" id="pret">
+<h2>Ready for the next version</h2>
+<div class="dz-grille">
+
+<article class="dz-carte">
+  <h3>A window that responds right away</h3>
+  <div class="dz-ab"><div><b>Before</b>Switching pages reloaded their content: Contacts or Groups could make the window wait, and going back to a page rebuilt it from scratch.</div><div><b>After</b>The feed, the Listening Journal, Contacts, Groups, Integrations and Mac are ready as soon as the window opens. A click switches pages instantly, without showing the old page under the new title, and each page updates in small pieces, even when you’re not looking at it.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>A recording’s card, redrawn</h3>
+  <div class="dz-ab"><div><b>Before</b>A large image on the right for a video call, the number of screenshots as a figure, and playback hidden in the menu.</div><div><b>After</b>Two lines: the title and what places it, with the time and the app’s symbol. The screenshots are a small photo laid on the card, which straightens up on hover. The play button plays or pauses, and its ring shows how much you’ve already heard.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>The sidebar, tidied up</h3>
+  <div class="dz-ab"><div><b>Before</b>Local, Permissions, Integrations and Settings: four entries for closely related things.</div><div><b>After</b>“Mac” brings together everything about this Mac, with tabs at the top: Locations, Retention, Space, Off the list and Permissions (microphone, app audio, screen, the Mac’s calendar and Contacts). “Integrations” brings together agents and Google accounts, one account per line, shown right away.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Preferences, a simple menu</h3>
+  <div class="dz-ab"><div><b>Before</b>A settings page, with a sentence of explanation under each option.</div><div><b>After</b>A discreet button at the bottom of the sidebar opens a menu of checkmarks, as in other apps: Notifications, Show in menu bar, Floating window while recording, Share usage statistics. If Callrecorder no longer opens at login, a line at the top of the menu says so, and fixes it.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>The ⋯ menus, one design</h3>
+  <div class="dz-ab"><div><b>Before</b>Each ⋯ menu had its own shape, and the legal notice stretched the Recordings one across the whole window.</div><div><b>After</b>The same ⋯ everywhere, clear sections (Recording, Transcript), choices that check off as in macOS, and anything that removes comes last. They also open with VoiceOver.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Objections, in Contacts, spotted by Claude</h3>
+  <div class="dz-ab"><div><b>Before</b>Objections (“don’t record me”, “keep this to yourself”) were filed in the settings, and spotted by a list of phrases that was often wrong.</div><div><b>After</b>They sit at the top of Contacts, next to the people they concern. Claude’s review spots them as it reads each conversation: if it’s sure, they’re noted; if it has doubts, they wait for your call.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Fewer options, ones that were no longer used</h3>
+  <div class="dz-ab"><div><b>Before</b>An option to transcribe after each recording, screen access to renew every week, and WhatsApp voice message import, which kept asking for access to WhatsApp’s data.</div><div><b>After</b>Everything is transcribed, always. Screen access no longer needs renewing. WhatsApp voice messages are no longer imported; those already imported stay.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>The Android phone (beta)</h3>
+  <div class="dz-ab"><div><b>Before</b>In Manual mode, the phone’s calls weren’t recorded, and the Mac and the phone could start a recording on each other even when far apart.</div><div><b>After</b>“Record calls” works in all three modes, Manual included. The Mac and the phone only start recording on each other when they’re close by, recognized over Bluetooth; when apart, each one only records what it started.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>The call sensor, visible and self-sufficient (beta)</h3>
+  <div class="dz-ab"><div><b>Before</b>After the phone restarted, the call sensor stopped without a word: calls only had your voice, and you had to plug the cable back in.</div><div><b>After</b>The phone restarts its sensor on its own, even without the Mac. When you add a phone, a QR code gives it its key, once and for all. If it stops anyway, the phone and the Mac say so, along with what to do. In the evening, a notification warns you if the battery won’t last the night.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Also</h3>
+  <ul>
+    <li>You can drag a card onto a group again.</li>
+    <li>A ⋯ menu next to “All” and “This Mac” in Recordings.</li>
+    <li>The device tabs sit in the same place in Recordings and the Journal.</li>
+    <li>No more gaps in the feed, and no more stretched cards.</li>
+  </ul>
+</article>
+
+</div>
+
+</div>
+<div class="partie" id="a-l-ecran">
+<h2>On screen</h2>
+<p class="dz-sous">On fictional conversations.</p>
+<div class="dz-ecrans dz-fenetres"><figure><a href="/versions/0.32.0/img/mac-fil.webp"><img src="/versions/0.32.0/img/mac-fil.webp" alt="The 0.32.0 window, on fictional conversations: the Recordings feed, one card per recording."></a><figcaption>A recording’s card, redrawn, with its player and its screenshots as a small photo</figcaption></figure><figure><a href="/versions/0.32.0/img/mac-mac.webp"><img src="/versions/0.32.0/img/mac-mac.webp" alt="The 0.32.0 window, on fictional conversations: the Mac page, with its tabs Locations, Retention, Space, Off the list and Permissions."></a><figcaption>The Mac page and its tabs at the top</figcaption></figure></div>
+</div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="col">
+      <div class="links">
+        <a href="../../fonctionnalites/">How it works</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../versions/">Releases</a>
+        <a href="../../technique/">Under the hood</a>
+        <a href="../../confidentialite/">Data and privacy</a>
+      </div>
+      <p>Audio is recorded and transcribed on your Mac. A connected agent can read your recordings, except those in groups closed to agents.</p>
+      <div class="author">
+        <img src="/img/gildas.webp" width="480" height="498" loading="lazy" alt="Ink and watercolor portrait of Gildas Frémont, arms crossed, in an Aran sweater.">
+        <div class="says">
+        <div class="bubble">
+          <p>Hi, thanks for your interest in Callrecorder. I first built it to keep track of my own calls; now I improve it based on your feedback.</p>
+          <button class="button open-message" type="button">Leave a message</button>
+          <form class="message" hidden>
+            <div class="rec-bar" hidden>
+              <p class="rec-state" role="status"></p>
+            </div>
+            <textarea name="text" rows="3" maxlength="3000" placeholder="Your message" aria-label="Your message to Gildas" required></textarea>
+            <div class="message-actions"><button class="rec-toggle" type="button" hidden>Dictate</button><span class="rec-key" aria-hidden="true">Space to dictate</span><button class="button send" type="submit" disabled>Send</button></div>
+            <p class="sent-status" role="status"><span></span> <button class="another" type="button">Send another message</button></p>
+          </form>
+        </div>
+        <p class="contact"><a href="https://gildas.fyi">gildas.fyi</a> · <a href="https://linkedin.com/in/gildasfremont">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  // Le menu suit la lecture, comme dans Fonctionnement.
+  (() => {
+    const links = new Map([...document.querySelectorAll(".toc a")].map(a => [a.hash.slice(1), a]));
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id));
+      const first = [...links.keys()].find(id => seen.has(id));
+      if (first) links.forEach((a, id) => id === first ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach((a, id) => io.observe(document.getElementById(id)));
+  })();
+  // Les écrans en clair ou en sombre : toutes les bascules ensemble, gardées d'une visite à l'autre.
+  (() => {
+    const boutons = [...document.querySelectorAll(".bascule button")];
+    const applique = mode => {
+      boutons.forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
+      document.querySelectorAll("img[data-sombre]").forEach(img => {
+        img.dataset.clair ??= img.getAttribute("src");
+        img.src = mode === "sombre" ? img.dataset.sombre : img.dataset.clair;
+        const a = img.closest("a");
+        if (a) a.href = img.src;
+      });
+      try { localStorage.setItem("ecrans", mode); } catch (e) {}
+    };
+    boutons.forEach(b => b.addEventListener("click", () => applique(b.dataset.mode)));
+    try { if (localStorage.getItem("ecrans") === "sombre") applique("sombre"); } catch (e) {}
+  })();
+</script>
+<script src="/nav.js?v=6"></script>
+<script src="/note.js?v=20"></script>
+<script src="/visite.js?v=2"></script>
+</body>
+</html>
