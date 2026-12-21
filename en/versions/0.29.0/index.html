@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Version 0.29.0 · Callrecorder</title>
+<meta name="description" content="Callrecorder gets a new window: Recordings and Listening at the top, Settings in the sidebar, and each recording opening over the…">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Callrecorder">
+<meta property="og:title" content="Version 0.29.0 · Callrecorder">
+<meta property="og:description" content="Callrecorder gets a new window: Recordings and Listening at the top, Settings in the sidebar, and each recording opening over the…">
+<link rel="canonical" href="https://callrecorder.gildas.fyi/versions/0.29.0/">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/versions/0.29.0/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/versions/0.29.0/partage-5cdf7d21.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icone-tuile-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/icone-tuile-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-plein-192.png">
+<link rel="apple-touch-icon" href="/img/icone-plein-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=acdelor&display=swap">
+<link rel="stylesheet" href="/style.css?v=144">
+<link rel="stylesheet" href="/versions/version.css">
+</head>
+<body class="page-version">
+
+<div class="wrap">
+  <nav class="nav" aria-label="Site">
+    <a class="home" href="../../" aria-label="Callrecorder, home"><span class="marque" aria-hidden="true">callrecorder</span></a>
+    <div class="links">
+      <a href="../../fonctionnalites/">How it works</a>
+      <a href="../../guides/">Guides</a>
+      <a class="button" href="../../#installation">Install</a>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <h1>Version 0.29.0</h1>
+    <p>Callrecorder gets a new window: Recordings and Listening at the top, Settings in the sidebar, and each recording opening over the list. Two recordings of the same conversation can be merged into one, and Details shows everything the app knows about a conversation. Updates will then arrive without asking you anything, and you can play a conversation back up to twice as fast.</p>
+  </header>
+
+  <div class="with-toc">
+    <aside class="toc">
+      <nav aria-label="Version 0.29.0">
+        <a href="#pret">Ready for the next version</a>
+        <a href="#ecrans">Every phone screen that changes</a>
+      </nav>
+    </aside>
+    <div class="contenu">
+<div class="partie" id="pret">
+<h2>Ready for the next version</h2>
+<div class="dz-grille">
+
+<article class="dz-carte">
+  <h3>A new window</h3>
+  <div class="dz-ab"><div><b>Before</b>The Calls window had List, Calendar and Speakers modes, and Settings opened separately.</div><div><b>After</b>A single window. At the top, Recordings and Listening (⌘1, ⌘2). The sidebar searches, and leads to contacts, groups and settings. A recording opens over the list, with its player, its voices and its search; ‹ or Esc takes you back to the list, right where you left it.</div></div>
+  <p>The old window is gone.</p>
+</article>
+
+<article class="dz-carte">
+  <h3>Merge two recordings into one</h3>
+  <div class="dz-ab"><div><b>Before</b>A conversation split in two, by a disconnection for example, stayed in two pieces.</div><div><b>After</b>Select the pieces, then Merge…: after you confirm, they become a single recording.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Conversation details</h3>
+  <div class="dz-ab"><div><b>Before</b>What the app knew about a conversation stayed in its files.</div><div><b>After</b>Details (⌘I) shows it: where the sound came from, the text and its versions, who’s speaking, what was on screen, what your agents read from it.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Faster playback</h3>
+  <div class="dz-ab"><div><b>Before</b>A conversation played back at normal speed.</div><div><b>After</b>At the end of the player, “1×” switches to 1.25×, 1.5×, then 2×, and back to normal. The voice keeps its pitch, and the speed you pick stays from one listen to the next. On the Mac, also under Conversation&nbsp;›&nbsp;Playback Speed.</div></div>
+  <figure><a href="/versions/0.29.0/img/android-nouveau-lecture-vitesse.webp"><img src="/versions/0.29.0/img/android-nouveau-lecture-vitesse.webp" alt="A fictional conversation on the phone, played at 1.5×."></a></figure>
+</article>
+
+<article class="dz-carte">
+  <h3>Updates, without an alert</h3>
+  <div class="dz-ab"><div><b>Before</b>An alert offered the new version, just once: “Later”, and it never came back.</div><div><b>After</b>The app downloads and checks the new version in the background, then installs it on its own when nothing is recording or transcribing and you’re not looking at the app, or at the next launch.</div></div>
+  <p>This version will still arrive through the alert; the next ones, without it.</p>
+</article>
+
+<article class="dz-carte">
+  <h3>Closing the Mac during a phone conversation</h3>
+  <div class="dz-ab"><div><b>Before</b>Closed right after you pressed the phone’s button, the Mac kept its conversation open, with no sound, until it woke up.</div><div><b>After</b>It stops when the Mac goes to sleep. The phone carries on alone, then its recording extends the conversation to the end. On wake, no second conversation.</div></div>
+  <p>Tested for real on November&nbsp;11, closing the Mac at two different moments: one conversation each time, complete.</p>
+</article>
+
+
+<article class="dz-carte">
+  <h3>The calendar, only when there are several of you</h3>
+  <div class="dz-ab"><div><b>Before</b>Set to “Calendar events”, the phone recorded every event: prep time, a to-do, a reminder.</div><div><b>After</b>It only records events where several people are likely to be talking: a guest, a video call, a title that says so, like a doctor’s appointment, a lunch or an interview. Your agent sees what will be recorded, and can change it.</div></div>
+  <p>Tuned on 80&nbsp;titles from a real calendar: 46 get recorded, down from 80.</p>
+</article>
+
+
+<article class="dz-carte">
+  <h3>And also</h3>
+  <ul>
+    <li>Listening that stays truer all the way to the text: the sound stays lossless until it’s transcribed, then gets lighter.</li>
+    <li>Long lines split at the end of a sentence, not in the middle.</li>
+    <li>A faster review by Claude, working straight from what was said.</li>
+    <li>A voice coming from the TV, a video or a podcast is labeled “Media”: it isn’t mistaken for a contact.</li>
+    <li>A Status page, in the version menu, that sums up the week and what’s waiting.</li>
+    <li>A screenshot is taken silently, and the recorder says whether it happened.</li>
+    <li>Transcribe Now moves a conversation ahead of the ones waiting.</li>
+    <li>Fewer freezes, at launch and during use.</li>
+  </ul>
+</article>
+</div>
+
+</div>
+<div class="partie" id="ecrans">
+<h2>Every phone screen that changes</h2>
+<p class="dz-sous">Before on the left, after on the right, then the new screens, with fictional conversations.</p>
+<div class="dz-ecrans"><figure><a href="/versions/0.29.0/img/android-accueil-ecoute.webp"><img src="/versions/0.29.0/img/android-accueil-ecoute.webp" loading="lazy" alt="Home, while listening: before on the left, after on the right"></a><figcaption>Home, while listening</figcaption></figure><figure><a href="/versions/0.29.0/img/android-accueil-enregistre.webp"><img src="/versions/0.29.0/img/android-accueil-enregistre.webp" loading="lazy" alt="Home, during a recording: before on the left, after on the right"></a><figcaption>Home, during a recording</figcaption></figure></div>
+<details class="dz-suite"><summary>See the other 45 screens</summary>
+<div class="dz-ecrans"><figure><a href="/versions/0.29.0/img/android-accueil-journal-par-jour.webp"><img src="/versions/0.29.0/img/android-accueil-journal-par-jour.webp" loading="lazy" alt="Home, one Journal per day: before on the left, after on the right"></a><figcaption>Home, one Journal per day</figcaption></figure><figure><a href="/versions/0.29.0/img/android-accueil-texte-double.webp"><img src="/versions/0.29.0/img/android-accueil-texte-double.webp" loading="lazy" alt="Home, at double text size: before on the left, after on the right"></a><figcaption>Home, at double text size</figcaption></figure><figure><a href="/versions/0.29.0/img/android-accueil-vide.webp"><img src="/versions/0.29.0/img/android-accueil-vide.webp" loading="lazy" alt="Home, with no conversations: before on the left, after on the right"></a><figcaption>Home, with no conversations</figcaption></figure><figure><a href="/versions/0.29.0/img/android-accueil.webp"><img src="/versions/0.29.0/img/android-accueil.webp" data-sombre="img/android-sombre-accueil.webp" loading="lazy" alt="Home: before on the left, after on the right"></a><figcaption>Home</figcaption><div class="tabs bascule" role="tablist" aria-label="Screen in light or dark mode"><button role="tab" aria-selected="true" data-mode="clair">Light</button><button role="tab" aria-selected="false" data-mode="sombre">Dark</button></div></figure><figure><a href="/versions/0.29.0/img/android-calendrier-texte-double.webp"><img src="/versions/0.29.0/img/android-calendrier-texte-double.webp" loading="lazy" alt="Calendar, at double text size: before on the left, after on the right"></a><figcaption>Calendar, at double text size</figcaption></figure><figure><a href="/versions/0.29.0/img/android-calendrier.webp"><img src="/versions/0.29.0/img/android-calendrier.webp" loading="lazy" alt="Calendar: before on the left, after on the right"></a><figcaption>Calendar</figcaption></figure><figure><a href="/versions/0.29.0/img/android-conversation-en-direct.webp"><img src="/versions/0.29.0/img/android-conversation-en-direct.webp" loading="lazy" alt="A conversation in progress: before on the left, after on the right"></a><figcaption>A conversation in progress</figcaption></figure><figure><a href="/versions/0.29.0/img/android-conversation-texte-double.webp"><img src="/versions/0.29.0/img/android-conversation-texte-double.webp" loading="lazy" alt="A conversation, at double text size: before on the left, after on the right"></a><figcaption>A conversation, at double text size</figcaption></figure><figure><a href="/versions/0.29.0/img/android-conversation.webp"><img src="/versions/0.29.0/img/android-conversation.webp" data-sombre="img/android-sombre-conversation.webp" loading="lazy" alt="A conversation: before on the left, after on the right"></a><figcaption>A conversation</figcaption><div class="tabs bascule" role="tablist" aria-label="Screen in light or dark mode"><button role="tab" aria-selected="true" data-mode="clair">Light</button><button role="tab" aria-selected="false" data-mode="sombre">Dark</button></div></figure><figure><a href="/versions/0.29.0/img/android-enregistre-accueil.webp"><img src="/versions/0.29.0/img/android-enregistre-accueil.webp" loading="lazy" alt="A recording in progress, on Home: before on the left, after on the right"></a><figcaption>A recording in progress, on Home</figcaption></figure><figure><a href="/versions/0.29.0/img/android-enregistre-conversation.webp"><img src="/versions/0.29.0/img/android-enregistre-conversation.webp" loading="lazy" alt="A recording in progress, in a conversation: before on the left, after on the right"></a><figcaption>A recording in progress, in a conversation</figcaption></figure><figure><a href="/versions/0.29.0/img/android-enregistre-et-lecture.webp"><img src="/versions/0.29.0/img/android-enregistre-et-lecture.webp" loading="lazy" alt="Recording and playback at the same time: before on the left, after on the right"></a><figcaption>Recording and playback at the same time</figcaption></figure><figure><a href="/versions/0.29.0/img/android-enregistre-journal-jour.webp"><img src="/versions/0.29.0/img/android-enregistre-journal-jour.webp" loading="lazy" alt="The Journal for a day, during a recording: before on the left, after on the right"></a><figcaption>The Journal for a day, during a recording</figcaption></figure><figure><a href="/versions/0.29.0/img/android-enregistre-journal.webp"><img src="/versions/0.29.0/img/android-enregistre-journal.webp" loading="lazy" alt="A recording in progress, in the Journal: before on the left, after on the right"></a><figcaption>A recording in progress, in the Journal</figcaption></figure><figure><a href="/versions/0.29.0/img/android-enregistre-reglages.webp"><img src="/versions/0.29.0/img/android-enregistre-reglages.webp" loading="lazy" alt="A recording in progress, in Settings: before on the left, after on the right"></a><figcaption>A recording in progress, in Settings</figcaption></figure><figure><a href="/versions/0.29.0/img/android-icones-entete-sans-texte.webp"><img src="/versions/0.29.0/img/android-icones-entete-sans-texte.webp" loading="lazy" alt="The header of a conversation not yet transcribed: before on the left, after on the right"></a><figcaption>The header of a conversation not yet transcribed</figcaption></figure><figure><a href="/versions/0.29.0/img/android-icones-entete.webp"><img src="/versions/0.29.0/img/android-icones-entete.webp" loading="lazy" alt="The header of a conversation: before on the left, after on the right"></a><figcaption>The header of a conversation</figcaption></figure><figure><a href="/versions/0.29.0/img/android-icones-recherche.webp"><img src="/versions/0.29.0/img/android-icones-recherche.webp" loading="lazy" alt="Search: before on the left, after on the right"></a><figcaption>Search</figcaption></figure><figure><a href="/versions/0.29.0/img/android-icones.webp"><img src="/versions/0.29.0/img/android-icones.webp" loading="lazy" alt="The list, with each conversation’s app: before on the left, after on the right"></a><figcaption>The list, with each conversation’s app</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-autour.webp"><img src="/versions/0.29.0/img/android-journal-autour.webp" loading="lazy" alt="Music around you, in the Journal: before on the left, after on the right"></a><figcaption>Music around you, in the Journal</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-enregistrement.webp"><img src="/versions/0.29.0/img/android-journal-enregistrement.webp" loading="lazy" alt="A recording from the Mac, opened from the Journal: before on the left, after on the right"></a><figcaption>A recording from the Mac, opened from the Journal</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-hier.webp"><img src="/versions/0.29.0/img/android-journal-hier.webp" loading="lazy" alt="Yesterday’s Journal: before on the left, after on the right"></a><figcaption>Yesterday’s Journal</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour-aujourd-hui-remonte.webp"><img src="/versions/0.29.0/img/android-journal-jour-aujourd-hui-remonte.webp" loading="lazy" alt="Today’s Journal, scrolled back to the morning: before on the left, after on the right"></a><figcaption>Today’s Journal, scrolled back to the morning</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour-aujourd-hui.webp"><img src="/versions/0.29.0/img/android-journal-jour-aujourd-hui.webp" loading="lazy" alt="Today’s Journal, opened at the bottom: before on the left, after on the right"></a><figcaption>Today’s Journal, opened at the bottom</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour-corpus.webp"><img src="/versions/0.29.0/img/android-journal-jour-corpus.webp" loading="lazy" alt="The Journal for a day, the Mac’s fictional day: before on the left, after on the right"></a><figcaption>The Journal for a day, the Mac’s fictional day</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour-hier-en-haut.webp"><img src="/versions/0.29.0/img/android-journal-jour-hier-en-haut.webp" loading="lazy" alt="Another day’s Journal, opened at the top: before on the left, after on the right"></a><figcaption>Another day’s Journal, opened at the top</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour-texte-double.webp"><img src="/versions/0.29.0/img/android-journal-jour-texte-double.webp" loading="lazy" alt="The Journal for a day, at double text size: before on the left, after on the right"></a><figcaption>The Journal for a day, at double text size</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-jour.webp"><img src="/versions/0.29.0/img/android-journal-jour.webp" loading="lazy" alt="The Journal for a day: before on the left, after on the right"></a><figcaption>The Journal for a day</figcaption></figure><figure><a href="/versions/0.29.0/img/android-journal-moment.webp"><img src="/versions/0.29.0/img/android-journal-moment.webp" loading="lazy" alt="A moment in the Journal: before on the left, after on the right"></a><figcaption>A moment in the Journal</figcaption></figure><figure><a href="/versions/0.29.0/img/android-lecture-accueil.webp"><img src="/versions/0.29.0/img/android-lecture-accueil.webp" loading="lazy" alt="Home, during playback: before on the left, after on the right"></a><figcaption>Home, during playback</figcaption></figure><figure><a href="/versions/0.29.0/img/android-mise-en-route.webp"><img src="/versions/0.29.0/img/android-mise-en-route.webp" loading="lazy" alt="Getting started: before on the left, after on the right"></a><figcaption>Getting started</figcaption></figure><figure><a href="/versions/0.29.0/img/android-recherche-sans-resultat.webp"><img src="/versions/0.29.0/img/android-recherche-sans-resultat.webp" loading="lazy" alt="A search with no results: before on the left, after on the right"></a><figcaption>A search with no results</figcaption></figure><figure><a href="/versions/0.29.0/img/android-reglages-faq.webp"><img src="/versions/0.29.0/img/android-reglages-faq.webp" loading="lazy" alt="FAQ, in Settings: before on the left, after on the right"></a><figcaption>FAQ, in Settings</figcaption></figure><figure><a href="/versions/0.29.0/img/android-reglages-mac-injoignable.webp"><img src="/versions/0.29.0/img/android-reglages-mac-injoignable.webp" loading="lazy" alt="Settings, when the Mac can’t be reached: before on the left, after on the right"></a><figcaption>Settings, when the Mac can’t be reached</figcaption></figure><figure><a href="/versions/0.29.0/img/android-reglages-texte-double.webp"><img src="/versions/0.29.0/img/android-reglages-texte-double.webp" loading="lazy" alt="Settings, at double text size: before on the left, after on the right"></a><figcaption>Settings, at double text size</figcaption></figure><figure><a href="/versions/0.29.0/img/android-reglages.webp"><img src="/versions/0.29.0/img/android-reglages.webp" data-sombre="img/android-sombre-reglages.webp" loading="lazy" alt="Settings: before on the left, after on the right"></a><figcaption>Settings</figcaption><div class="tabs bascule" role="tablist" aria-label="Screen in light or dark mode"><button role="tab" aria-selected="true" data-mode="clair">Light</button><button role="tab" aria-selected="false" data-mode="sombre">Dark</button></div></figure><figure><a href="/versions/0.29.0/img/android-site-accueil.webp"><img src="/versions/0.29.0/img/android-site-accueil.webp" loading="lazy" alt="Home (image from the site): before on the left, after on the right"></a><figcaption>Home (image from the site)</figcaption></figure><figure><a href="/versions/0.29.0/img/android-site-notes.webp"><img src="/versions/0.29.0/img/android-site-notes.webp" loading="lazy" alt="Notes (image from the site): before on the left, after on the right"></a><figcaption>Notes (image from the site)</figcaption></figure><figure><a href="/versions/0.29.0/img/android-site-reunion.webp"><img src="/versions/0.29.0/img/android-site-reunion.webp" loading="lazy" alt="A meeting (image from the site): before on the left, after on the right"></a><figcaption>A meeting (image from the site)</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-accueil-du-soir-au-matin.webp"><img src="/versions/0.29.0/img/android-nouveau-accueil-du-soir-au-matin.webp" loading="lazy" alt="Home from evening to morning"></a><figcaption>Home from evening to morning</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-accueil-en-lecture.webp"><img src="/versions/0.29.0/img/android-nouveau-accueil-en-lecture.webp" loading="lazy" alt="Home during playback"></a><figcaption>Home during playback</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-accueil-moments-courts-deplies.webp"><img src="/versions/0.29.0/img/android-nouveau-accueil-moments-courts-deplies.webp" loading="lazy" alt="Home, short moments expanded"></a><figcaption>Home, short moments expanded</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-accueil-moments-courts.webp"><img src="/versions/0.29.0/img/android-nouveau-accueil-moments-courts.webp" loading="lazy" alt="Home, short moments"></a><figcaption>Home, short moments</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-conversation-feuille.webp"><img src="/versions/0.29.0/img/android-nouveau-conversation-feuille.webp" loading="lazy" alt="Conversation sheet"></a><figcaption>Conversation sheet</figcaption></figure><figure><a href="/versions/0.29.0/img/android-nouveau-lecture-vitesse.webp"><img src="/versions/0.29.0/img/android-nouveau-lecture-vitesse.webp" loading="lazy" alt="Playback speed"></a><figcaption>Playback speed</figcaption></figure></div>
+</details>
+</div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="col">
+      <div class="links">
+        <a href="../../fonctionnalites/">How it works</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../versions/">Releases</a>
+        <a href="../../technique/">Under the hood</a>
+        <a href="../../confidentialite/">Data and privacy</a>
+      </div>
+      <p>Audio is recorded and transcribed on your Mac. A connected agent can read your recordings, except those in groups closed to agents.</p>
+      <div class="author">
+        <img src="/img/gildas.webp" width="480" height="498" loading="lazy" alt="Ink and watercolor portrait of Gildas Frémont, arms crossed, in an Aran sweater.">
+        <div class="says">
+        <div class="bubble">
+          <p>Hi, thanks for your interest in Callrecorder. I first built it to keep track of my own calls; now I improve it based on your feedback.</p>
+          <button class="button open-message" type="button">Leave a message</button>
+          <form class="message" hidden>
+            <div class="rec-bar" hidden>
+              <p class="rec-state" role="status"></p>
+            </div>
+            <textarea name="text" rows="3" maxlength="3000" placeholder="Your message" aria-label="Your message to Gildas" required></textarea>
+            <div class="message-actions"><button class="rec-toggle" type="button" hidden>Dictate</button><span class="rec-key" aria-hidden="true">Space to dictate</span><button class="button send" type="submit" disabled>Send</button></div>
+            <p class="sent-status" role="status"><span></span> <button class="another" type="button">Send another message</button></p>
+          </form>
+        </div>
+        <p class="contact"><a href="https://gildas.fyi">gildas.fyi</a> · <a href="https://linkedin.com/in/gildasfremont">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  // Le menu suit la lecture, comme dans Fonctionnement.
+  (() => {
+    const links = new Map([...document.querySelectorAll(".toc a")].map(a => [a.hash.slice(1), a]));
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id));
+      const first = [...links.keys()].find(id => seen.has(id));
+      if (first) links.forEach((a, id) => id === first ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach((a, id) => io.observe(document.getElementById(id)));
+  })();
+  // Les écrans en clair ou en sombre : toutes les bascules ensemble, gardées d'une visite à l'autre.
+  (() => {
+    const boutons = [...document.querySelectorAll(".bascule button")];
+    const applique = mode => {
+      boutons.forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
+      document.querySelectorAll("img[data-sombre]").forEach(img => {
+        img.dataset.clair ??= img.getAttribute("src");
+        img.src = mode === "sombre" ? img.dataset.sombre : img.dataset.clair;
+        const a = img.closest("a");
+        if (a) a.href = img.src;
+      });
+      try { localStorage.setItem("ecrans", mode); } catch (e) {}
+    };
+    boutons.forEach(b => b.addEventListener("click", () => applique(b.dataset.mode)));
+    try { if (localStorage.getItem("ecrans") === "sombre") applique("sombre"); } catch (e) {}
+  })();
+</script>
+<script src="/nav.js?v=6"></script>
+<script src="/note.js?v=20"></script>
+<script src="/visite.js?v=2"></script>
+</body>
+</html>
