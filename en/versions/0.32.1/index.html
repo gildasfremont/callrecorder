@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Version 0.32.1 · Callrecorder</title>
+<meta name="description" content="Version 0.32.1 fixes search: in 0.32.0, it counted its results without showing them. Results, filters and the first launch now use the new card, like…">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Callrecorder">
+<meta property="og:title" content="Version 0.32.1 · Callrecorder">
+<meta property="og:description" content="Version 0.32.1 fixes search: in 0.32.0, it counted its results without showing them. Results, filters and the first launch now use the new card, like…">
+<link rel="canonical" href="https://callrecorder.gildas.fyi/versions/0.32.1/">
+<meta property="og:url" content="https://callrecorder.gildas.fyi/versions/0.32.1/">
+<meta property="og:image" content="https://callrecorder.gildas.fyi/versions/0.32.1/partage-7f151546.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/icone-tuile-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/icone-tuile-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icone-plein-192.png">
+<link rel="apple-touch-icon" href="/img/icone-plein-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=acdelor&display=swap">
+<link rel="stylesheet" href="/style.css?v=144">
+<link rel="stylesheet" href="/versions/version.css">
+</head>
+<body class="page-version">
+
+<div class="wrap">
+  <nav class="nav" aria-label="Site">
+    <a class="home" href="../../" aria-label="Callrecorder, home"><span class="marque" aria-hidden="true">callrecorder</span></a>
+    <div class="links">
+      <a href="../../fonctionnalites/">How it works</a>
+      <a href="../../guides/">Guides</a>
+      <a class="button" href="../../#installation">Install</a>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <h1>Version 0.32.1</h1>
+    <p>Version 0.32.1 fixes search: in 0.32.0, it counted its results without showing them. Results, filters and the first launch now use the new card, like the rest of the feed.</p>
+  </header>
+
+  <div class="with-toc">
+    <aside class="toc">
+      <nav aria-label="Version 0.32.1">
+        <a href="#pret">Ready for the next release</a>
+        <a href="#a-l-ecran">On screen</a>
+      </nav>
+    </aside>
+    <div class="contenu">
+<div class="partie" id="pret">
+<h2>Ready for the next release</h2>
+<div class="dz-grille">
+
+<article class="dz-carte">
+  <h3>Search shows its results again</h3>
+  <div class="dz-ab"><div><b>Before</b>In 0.32.0, a search said how many recordings it had found, but the list stayed empty.</div><div><b>After</b>Matching recordings appear in one block, most relevant first, with the same card as the feed: the day under the title, and your search terms highlighted. Matching people and settings sit above; one click opens them.</div></div>
+</article>
+
+<article class="dz-carte">
+  <h3>Filters and the first launch, in the same design</h3>
+  <div class="dz-ab"><div><b>Before</b>A filter (calls, meetings, notes, a group) or a still-empty memory fell back to the old list design.</div><div><b>After</b>The filtered feed keeps its cards, and says “Nothing matches these filters” when nothing is left. On first launch, the setup test is in its place, or “Allow the microphone…” if access is missing.</div></div>
+</article>
+
+</div>
+
+</div>
+<div class="partie" id="a-l-ecran">
+<h2>On screen</h2>
+<p class="dz-sous">On made-up conversations.</p>
+<div class="dz-ecrans dz-fenetres"><figure><a href="/versions/0.32.1/img/mac-recherche.webp"><img src="/versions/0.32.1/img/mac-recherche.webp" alt="The 0.32.1 window, on made-up conversations: a search for “banque” (bank), the matching recordings, the word highlighted in each title."></a><figcaption>Search results, with the feed’s card and the words highlighted</figcaption></figure></div>
+</div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="col">
+      <div class="links">
+        <a href="../../fonctionnalites/">How it works</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../versions/">Releases</a>
+        <a href="../../technique/">Under the hood</a>
+        <a href="../../confidentialite/">Data and privacy</a>
+      </div>
+      <p>Audio is recorded and transcribed on your Mac. A connected agent can read your recordings, except those in groups closed to agents.</p>
+      <div class="author">
+        <img src="/img/gildas.webp" width="480" height="498" loading="lazy" alt="Ink and watercolor portrait of Gildas Frémont, arms crossed, in an Aran sweater.">
+        <div class="says">
+        <div class="bubble">
+          <p>Hi, thanks for your interest in Callrecorder. I first built it to keep track of my own calls; now I improve it based on your feedback.</p>
+          <button class="button open-message" type="button">Leave a message</button>
+          <form class="message" hidden>
+            <div class="rec-bar" hidden>
+              <p class="rec-state" role="status"></p>
+            </div>
+            <textarea name="text" rows="3" maxlength="3000" placeholder="Your message" aria-label="Your message to Gildas" required></textarea>
+            <div class="message-actions"><button class="rec-toggle" type="button" hidden>Dictate</button><span class="rec-key" aria-hidden="true">Space to dictate</span><button class="button send" type="submit" disabled>Send</button></div>
+            <p class="sent-status" role="status"><span></span> <button class="another" type="button">Send another message</button></p>
+          </form>
+        </div>
+        <p class="contact"><a href="https://gildas.fyi">gildas.fyi</a> · <a href="https://linkedin.com/in/gildasfremont">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  // Le menu suit la lecture, comme dans Fonctionnement.
+  (() => {
+    const links = new Map([...document.querySelectorAll(".toc a")].map(a => [a.hash.slice(1), a]));
+    const seen = new Set();
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id));
+      const first = [...links.keys()].find(id => seen.has(id));
+      if (first) links.forEach((a, id) => id === first ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    links.forEach((a, id) => io.observe(document.getElementById(id)));
+  })();
+  // Les écrans en clair ou en sombre : toutes les bascules ensemble, gardées d'une visite à l'autre.
+  (() => {
+    const boutons = [...document.querySelectorAll(".bascule button")];
+    const applique = mode => {
+      boutons.forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
+      document.querySelectorAll("img[data-sombre]").forEach(img => {
+        img.dataset.clair ??= img.getAttribute("src");
+        img.src = mode === "sombre" ? img.dataset.sombre : img.dataset.clair;
+        const a = img.closest("a");
+        if (a) a.href = img.src;
+      });
+      try { localStorage.setItem("ecrans", mode); } catch (e) {}
+    };
+    boutons.forEach(b => b.addEventListener("click", () => applique(b.dataset.mode)));
+    try { if (localStorage.getItem("ecrans") === "sombre") applique("sombre"); } catch (e) {}
+  })();
+</script>
+<script src="/nav.js?v=6"></script>
+<script src="/note.js?v=20"></script>
+<script src="/visite.js?v=2"></script>
+</body>
+</html>
