@@ -266,7 +266,7 @@ Un appel décroché sur l’iPhone lui-même ne passe pas par le Mac : il n’es
 
 Dans la barre latérale, ouvrez Écoute en continu, puis cliquez sur Ajouter un appareil. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : Manuel, Événements du calendrier ou Tout le temps.  Arrêter ou supprimer un enregistrement
 
-Pendant l’enregistrement, cliquez sur Arrêter l’enregistrement. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Pour effacer l’enregistrement en cours, faites un clic droit sur l’icône de la barre des menus, puis choisissez Supprimer cet appel.
+Pendant l’enregistrement, cliquez sur Arrêter l’enregistrement. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Un enregistrement en cours ne se supprime pas : arrêtez-le d’abord, puis supprimez-le comme ci-dessous.
 
 Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur ⌘⌫. Vous pouvez aussi ouvrir son menu ⋯, puis choisir Supprimer… L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur Annuler dans le message qui s’affiche, ou appuyez sur ⌘Z. Les derniers enregistrements supprimés restent aussi dans Local › Récemment supprimés.
 
@@ -2788,7 +2788,7 @@ A call answered on the iPhone itself doesn’t go through the Mac: it isn’t re
 
 In the sidebar, open Continuous Listening, then click Add a device. Earwall walks you through installing its app on the phone, with a code or a cable. The phone then records your calls and meetings, and sends them to the Mac. The phone decides for itself when it records: Manual, Calendar events or All the time.  Stop or delete a recording
 
-While recording, click Stop recording. The button is in the recorder, at the top right of the window (the square, ⌘N), in the floating pill and in the menu bar panel. To delete the recording in progress, right-click the menu bar icon, then choose Delete this call.
+While recording, click Stop recording. The button is in the recorder, at the top right of the window (the square, ⌘N), in the floating pill and in the menu bar panel. You can’t delete a recording while it’s still running: stop it first, then delete it as described below.
 
 Once the recording is finished, select it in the list and press ⌘⌫. You can also open its ⋯ menu, then choose Delete… The recording goes to the trash. To get it back, click Undo in the message that appears, or press ⌘Z. Recently deleted recordings also stay in Local › Recently deleted.
 
