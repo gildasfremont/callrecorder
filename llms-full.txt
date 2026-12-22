@@ -1,10 +1,10 @@
 # Earwall · tout le site
 
-Source : https://earwall.gildas.fyi/ ; chaque page est séparée par une ligne « --- ».
+Source : https://earwall.com/ ; chaque page est séparée par une ligne « --- ».
 
 ---
 
-URL : https://earwall.gildas.fyi/
+URL : https://earwall.com/
 
 Aller au contenu
 
@@ -128,7 +128,7 @@ Rien ne part de votre Mac, aucune IA n’est reliée. À la fin, Réglages › A
 
 ---
 
-URL : https://earwall.gildas.fyi/fonctionnalites/
+URL : https://earwall.com/fonctionnalites/
 
 Aller au contenu
 
@@ -190,7 +190,7 @@ Garder l’audio d’un enregistrementCopier ou exporter une transcription
 
 ---
 
-URL : https://earwall.gildas.fyi/guides/
+URL : https://earwall.com/guides/
 
 Aller au contenu
 
@@ -348,7 +348,7 @@ Earwall vous propose chaque nouvelle version. Mettre à jour apparaît alors dan
 
 ---
 
-URL : https://earwall.gildas.fyi/technique/
+URL : https://earwall.com/technique/
 
 # Technique
 
@@ -482,7 +482,7 @@ Reconnaissance vocale de Google · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · N
 
 ---
 
-URL : https://earwall.gildas.fyi/confidentialite/
+URL : https://earwall.com/confidentialite/
 
 Aller au contenu
 
@@ -540,7 +540,7 @@ Mise à jour le 20 novembre 2026.
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/
+URL : https://earwall.com/versions/
 
 # Versions
 
@@ -734,7 +734,7 @@ Première version publique : enregistrement automatique, transcription sur le Ma
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/a-venir/
+URL : https://earwall.com/versions/a-venir/
 
 Pas encore publié
 
@@ -1204,7 +1204,7 @@ Au 2 décembre 2026
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.33.0/
+URL : https://earwall.com/versions/0.33.0/
 
 # La 0.33.0
 
@@ -1246,7 +1246,7 @@ Une recherche, avec les passages trouvés sous chaque enregistrement
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.32.1/
+URL : https://earwall.com/versions/0.32.1/
 
 # La 0.32.1
 
@@ -1274,7 +1274,7 @@ Les résultats d’une recherche, avec la carte du fil et les mots surlignés
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.32.0/
+URL : https://earwall.com/versions/0.32.0/
 
 # La 0.32.0
 
@@ -1356,7 +1356,7 @@ La page Mac et ses onglets en haut
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.31.0/
+URL : https://earwall.com/versions/0.31.0/
 
 # La 0.31.0
 
@@ -1446,7 +1446,7 @@ AprèsUn réglage, coupé au départ, dans le menu ⋯ de chaque téléphone, et
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.30.0/
+URL : https://earwall.com/versions/0.30.0/
 
 # La 0.30.0
 
@@ -1644,7 +1644,7 @@ Notes (image du site)
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.29.0/
+URL : https://earwall.com/versions/0.29.0/
 
 # La 0.29.0
 
@@ -1820,7 +1820,7 @@ Lecture vitesse
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.28.0/
+URL : https://earwall.com/versions/0.28.0/
 
 # La 0.28.0
 
@@ -1984,7 +1984,7 @@ Réglages, au double de la taille du texte
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.27.0/
+URL : https://earwall.com/versions/0.27.0/
 
 # La 0.27.0
 
@@ -2102,7 +2102,7 @@ Accueil, pendant une lecture
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.26.0/
+URL : https://earwall.com/versions/0.26.0/
 
 # La 0.26.0
 
@@ -2192,7 +2192,7 @@ Les questions fréquentes, dans les Réglages
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.25.0/
+URL : https://earwall.com/versions/0.25.0/
 
 # La 0.25.0
 
@@ -2318,7 +2318,7 @@ Une réunion (image du site)
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.24.0/
+URL : https://earwall.com/versions/0.24.0/
 
 # La 0.24.0
 
@@ -2356,7 +2356,7 @@ Mise en route
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.23.0/
+URL : https://earwall.com/versions/0.23.0/
 
 # La 0.23.0
 
@@ -2402,7 +2402,7 @@ Une conversation en cours
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.22.0/
+URL : https://earwall.com/versions/0.22.0/
 
 # La 0.22.0
 
@@ -2456,7 +2456,7 @@ Réglages
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.21.0/
+URL : https://earwall.com/versions/0.21.0/
 
 # La 0.21.0
 
@@ -2490,7 +2490,7 @@ Dans un groupe, les conversations anciennes s’empilent par mois. Les vignettes
 
 ---
 
-URL : https://earwall.gildas.fyi/versions/0.20.0/
+URL : https://earwall.com/versions/0.20.0/
 
 # La 0.20.0
 
@@ -2526,7 +2526,7 @@ Si le fichier qui range vos conversations en groupes devenait illisible, les gro
 
 ---
 
-URL : https://earwall.gildas.fyi/en/
+URL : https://earwall.com/en/
 
 Skip to content
 
@@ -2650,7 +2650,7 @@ Nothing leaves your Mac, and no AI is connected. At the end, Settings › Agents
 
 ---
 
-URL : https://earwall.gildas.fyi/en/fonctionnalites/
+URL : https://earwall.com/en/fonctionnalites/
 
 Skip to content
 
@@ -2712,7 +2712,7 @@ Keep a recording’s audioCopy or export a transcript
 
 ---
 
-URL : https://earwall.gildas.fyi/en/guides/
+URL : https://earwall.com/en/guides/
 
 Skip to content
 
@@ -2870,7 +2870,7 @@ Earwall offers you each new release. Update then appears in the window’s toolb
 
 ---
 
-URL : https://earwall.gildas.fyi/en/technique/
+URL : https://earwall.com/en/technique/
 
 # Under the hood
 
@@ -3004,7 +3004,7 @@ Google speech recognition · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · Nemotro
 
 ---
 
-URL : https://earwall.gildas.fyi/en/confidentialite/
+URL : https://earwall.com/en/confidentialite/
 
 Skip to content
 
@@ -3062,7 +3062,7 @@ Updated November 20, 2026.
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/
+URL : https://earwall.com/en/versions/
 
 # Releases
 
@@ -3256,7 +3256,7 @@ First public version: automatic recording, transcription on the Mac, setup assis
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/a-venir/
+URL : https://earwall.com/en/versions/a-venir/
 
 Not released yet
 
@@ -3726,7 +3726,7 @@ As of December 2, 2026
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.33.0/
+URL : https://earwall.com/en/versions/0.33.0/
 
 # Version 0.33.0
 
@@ -3768,7 +3768,7 @@ A search, with the matching passages under each recording
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.32.1/
+URL : https://earwall.com/en/versions/0.32.1/
 
 # Version 0.32.1
 
@@ -3796,7 +3796,7 @@ Search results, with the feed’s card and the words highlighted
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.32.0/
+URL : https://earwall.com/en/versions/0.32.0/
 
 # Version 0.32.0
 
@@ -3878,7 +3878,7 @@ The Mac page and its tabs at the top
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.31.0/
+URL : https://earwall.com/en/versions/0.31.0/
 
 # Version 0.31.0
 
@@ -3968,7 +3968,7 @@ AfterA setting, off by default, in each phone’s ⋯ menu, that asks you to con
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.30.0/
+URL : https://earwall.com/en/versions/0.30.0/
 
 # Version 0.30.0
 
@@ -4166,7 +4166,7 @@ Notes (image from the site)
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.29.0/
+URL : https://earwall.com/en/versions/0.29.0/
 
 # Version 0.29.0
 
@@ -4342,7 +4342,7 @@ Playback speed
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.28.0/
+URL : https://earwall.com/en/versions/0.28.0/
 
 # Version 0.28.0
 
@@ -4506,7 +4506,7 @@ Settings, at double text size
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.27.0/
+URL : https://earwall.com/en/versions/0.27.0/
 
 # Version 0.27.0
 
@@ -4624,7 +4624,7 @@ Home, during playback
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.26.0/
+URL : https://earwall.com/en/versions/0.26.0/
 
 # Version 0.26.0
 
@@ -4714,7 +4714,7 @@ Frequently asked questions, in Settings
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.25.0/
+URL : https://earwall.com/en/versions/0.25.0/
 
 # Version 0.25.0
 
@@ -4840,7 +4840,7 @@ A meeting (image from the site)
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.24.0/
+URL : https://earwall.com/en/versions/0.24.0/
 
 # Version 0.24.0
 
@@ -4878,7 +4878,7 @@ Setup
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.23.0/
+URL : https://earwall.com/en/versions/0.23.0/
 
 # Version 0.23.0
 
@@ -4924,7 +4924,7 @@ A conversation in progress
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.22.0/
+URL : https://earwall.com/en/versions/0.22.0/
 
 # Version 0.22.0
 
@@ -4978,7 +4978,7 @@ Settings
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.21.0/
+URL : https://earwall.com/en/versions/0.21.0/
 
 # Version 0.21.0
 
@@ -5012,7 +5012,7 @@ In a group, older conversations stack by month. The thumbnails behind no longer 
 
 ---
 
-URL : https://earwall.gildas.fyi/en/versions/0.20.0/
+URL : https://earwall.com/en/versions/0.20.0/
 
 # Version 0.20.0
 
@@ -5048,7 +5048,7 @@ If the file that sorts your conversations into groups became unreadable, the gro
 
 ---
 
-URL : https://earwall.gildas.fyi/agents.md
+URL : https://earwall.com/agents.md
 
 # Installer Earwall, pour l'agent qui aide
 
@@ -5066,7 +5066,7 @@ Tu es l'agent dans lequel la personne a collé le message du site. Fais le moins
 
 ---
 
-URL : https://earwall.gildas.fyi/en/agents.md
+URL : https://earwall.com/en/agents.md
 
 # Installing Earwall, for the agent helping
 

@@ -21,7 +21,7 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-SITE = "https://earwall.gildas.fyi"
+SITE = "https://earwall.com"
 RACINE = Path(__file__).resolve().parent.parent
 # Les parties du site, dans l'ordre où un lecteur les découvre ; les versions viennent ensuite, de la plus récente.
 ORDRE = ["", "fonctionnalites/", "guides/", "technique/", "confidentialite/", "versions/", "versions/a-venir/"]

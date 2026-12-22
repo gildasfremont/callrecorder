@@ -11,12 +11,12 @@
 <meta property="og:site_name" content="Earwall">
 <meta property="og:title" content="Earwall · Souvenez-vous de tout">
 <meta property="og:description" content="Earwall se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, de vos réunions et de vos notes vocales&nbsp;: une mémoire que vos agents IA consultent.">
-<link rel="canonical" href="https://earwall.gildas.fyi/">
-<link rel="alternate" hreflang="fr" href="https://earwall.gildas.fyi/">
-<link rel="alternate" hreflang="en" href="https://earwall.gildas.fyi/en/">
-<link rel="alternate" hreflang="x-default" href="https://earwall.gildas.fyi/">
-<meta property="og:url" content="https://earwall.gildas.fyi/">
-<meta property="og:image" content="https://earwall.gildas.fyi/img/partage/accueil-2194568c.jpg">
+<link rel="canonical" href="https://earwall.com/">
+<link rel="alternate" hreflang="fr" href="https://earwall.com/">
+<link rel="alternate" hreflang="en" href="https://earwall.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://earwall.com/">
+<meta property="og:url" content="https://earwall.com/">
+<meta property="og:image" content="https://earwall.com/img/partage/accueil-2194568c.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Earwall, souvenez-vous de tout&nbsp;: un micro de radio dessiné à l’encre et à l’aquarelle.">
@@ -202,7 +202,7 @@
       </div>
 
       <div class="install">
-        <div class="ailleurs" hidden><p>Earwall s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.</p><a class="button default" href="mailto:?subject=Earwall&amp;body=https%3A%2F%2Fearwall.gildas.fyi%2F%23installation" data-partage>Envoyer le lien</a></div>
+        <div class="ailleurs" hidden><p>Earwall s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.</p><a class="button default" href="mailto:?subject=Earwall&amp;body=https%3A%2F%2Fearwall.com%2F%23installation" data-partage>Envoyer le lien</a></div>
 
         <div class="choix">
           <div class="volets">
@@ -224,7 +224,7 @@
             </ul>
             <p class="ajout" hidden></p>
             <div class="avec">
-              <button class="prompt" type="button" data-copy="msg" title="Copier le message"><span id="msg">Installe Earwall sur mon Mac&nbsp;: <br><span class="url">https://earwall.gildas.fyi/<wbr>agents.md</span></span><span class="hint" aria-hidden="true">Copier</span></button>
+              <button class="prompt" type="button" data-copy="msg" title="Copier le message"><span id="msg">Installe Earwall sur mon Mac&nbsp;: <br><span class="url">https://earwall.com/<wbr>agents.md</span></span><span class="hint" aria-hidden="true">Copier</span></button>
               <ol class="steps"></ol>
               <p class="help">Un souci en route&nbsp;? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations&nbsp;? Reliez-la dans Earwall, Réglages&nbsp;› Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac&nbsp;: passez par leur app, <a href="https://claude.ai/download">Claude pour Mac</a> par exemple.</p>
             </div>
@@ -351,7 +351,7 @@
     const link = box.querySelector("[data-partage]");
     if (navigator.share) link.addEventListener("click", e => {
       e.preventDefault();
-      navigator.share({ title: "Earwall", url: "https://earwall.gildas.fyi/#installation" }).catch(() => {});
+      navigator.share({ title: "Earwall", url: "https://earwall.com/#installation" }).catch(() => {});
     });
   })();
 </script>

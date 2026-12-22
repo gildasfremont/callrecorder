@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://earwall.gildas.fyi/sitemap.xml
+Sitemap: https://earwall.com/sitemap.xml
