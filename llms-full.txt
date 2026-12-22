@@ -1,10 +1,10 @@
-# Callrecorder · tout le site
+# Earwall · tout le site
 
-Source : https://callrecorder.gildas.fyi/ ; chaque page est séparée par une ligne « --- ».
+Source : https://earwall.gildas.fyi/ ; chaque page est séparée par une ligne « --- ».
 
 ---
 
-URL : https://callrecorder.gildas.fyi/
+URL : https://earwall.gildas.fyi/
 
 Aller au contenu
 
@@ -64,7 +64,7 @@ Range ce que je me suis dicté cette semaine.
 
 Je peux ajouter les deux premières à vos rappels.
 
-Installer Callrecorder
+Installer Earwall
 
 macOS 15 ou plus récent · Mac M1 ou plus récent
 
@@ -78,7 +78,7 @@ Votre agent la consulte quand vous lui posez une question.
 
 ### Une seule installation
 
-Votre IA l’installe avec vous, ou vous installez tout sur le Mac. Callrecorder demande lui-même ses autorisations, puis démarre avec votre Mac.
+Votre IA l’installe avec vous, ou vous installez tout sur le Mac. Earwall demande lui-même ses autorisations, puis démarre avec votre Mac.
 
 ### Une mémoire qui se constitue toute seule
 
@@ -90,7 +90,7 @@ Un rendez-vous dans une salle, sans visio : posez le Mac sur la table et cliquez
 
 ### Vos téléphones
 
-Les appels de l’iPhone, pris sur le Mac, s’ajoutent à votre mémoire, sans rien installer sur l’iPhone. Sur Android, l’app Callrecorder enregistre vos appels et vos réunions, puis les envoie au Mac. En bêta.
+Les appels de l’iPhone, pris sur le Mac, s’ajoutent à votre mémoire, sans rien installer sur l’iPhone. Sur Android, l’app Earwall enregistre vos appels et vos réunions, puis les envoie au Mac. En bêta.
 
 ### Raccrochez : votre agent est déjà au courant
 
@@ -106,7 +106,7 @@ Le fonctionnement en détail
 
 macOS 15 ou plus récent · Mac M1 ou plus récent
 
-Callrecorder s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.Envoyer le lien
+Earwall s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre Mac.Envoyer le lien
 
 - Installe avec vous
 
@@ -114,31 +114,31 @@ Callrecorder s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur v
 
 - Répond sur vos conversations
 
-Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations ? Reliez-la dans Callrecorder, Réglages › Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac : passez par leur app, Claude pour Mac par exemple.
+Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations ? Reliez-la dans Earwall, Réglages › Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac : passez par leur app, Claude pour Mac par exemple.
 
 ### Pas d’IA
 
 - CollerLa ligne dans le Terminal : ⌘ Espace, tapez « Terminal », puis Entrée.
 
-- AutoriserCallrecorder s’ouvre et demande le micro, le son des apps, puis l’écran, facultatif : cliquez sur Autoriser quand macOS le demande. Pour l’écran, macOS demande aussi Touch ID ou votre mot de passe.
+- AutoriserEarwall s’ouvre et demande le micro, le son des apps, puis l’écran, facultatif : cliquez sur Autoriser quand macOS le demande. Pour l’écran, macOS demande aussi Touch ID ou votre mot de passe.
 
-- LireLisez le texte affiché après le bip. Cette lecture devient votre premier enregistrement : il est dans Callrecorder, dans la barre des menus.
+- LireLisez le texte affiché après le bip. Cette lecture devient votre premier enregistrement : il est dans Earwall, dans la barre des menus.
 
 Rien ne part de votre Mac, aucune IA n’est reliée. À la fin, Réglages › Agents s’ouvre : vous y reliez la vôtre si vous le voulez. Des chiffres techniques aident à améliorer l’app : ils ne partent que si vous le cochez, dans Réglages › Général.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/fonctionnalites/
+URL : https://earwall.gildas.fyi/fonctionnalites/
 
 Aller au contenu
 
 # Fonctionnement
 
-Callrecorder garde les appels, les réunions et les notes de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
+Earwall garde les appels, les réunions et les notes de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
 
 ## Les appels s’enregistrent dès qu’ils commencent
 
-Callrecorder se met en route dès qu’une application d’appel utilise le micro du Mac, et s’arrête quand elle le libère. Une visio Zoom est enregistrée, comme l’appel du client qui vous rappelle sur WhatsApp sans prévenir ou la réunion ouverte dans un onglet de Chrome. Si vous avez un iPhone, les appels que vous passez ou prenez sur le Mac grâce à Continuité le sont aussi, sans rien installer sur le téléphone ; ceux que vous décrochez sur l’iPhone lui-même ne le sont pas. Siri et la dictée, qui se servent pourtant du micro, ne déclenchent rien, et une visio où personne ne parle en face ne laisse rien dans votre liste.
+Earwall se met en route dès qu’une application d’appel utilise le micro du Mac, et s’arrête quand elle le libère. Une visio Zoom est enregistrée, comme l’appel du client qui vous rappelle sur WhatsApp sans prévenir ou la réunion ouverte dans un onglet de Chrome. Si vous avez un iPhone, les appels que vous passez ou prenez sur le Mac grâce à Continuité le sont aussi, sans rien installer sur le téléphone ; ceux que vous décrochez sur l’iPhone lui-même ne le sont pas. Siri et la dictée, qui se servent pourtant du micro, ne déclenchent rien, et une visio où personne ne parle en face ne laisse rien dans votre liste.
 
 Ce matin, vous rejoignez la visio d’un client avec votre adresse personnelle plutôt qu’avec celle du travail : elle est enregistrée quand même, car l’enregistrement ne dépend d’aucun compte. Aucun robot n’y entre et personne n’est prévenu, c’est donc à vous de dire que vous enregistrez. Si vous coupez l’enregistrement en cours de route, il ne repart pas avant la fin de l’appel.
 
@@ -156,13 +156,13 @@ Enregistrer une réunion en face à facePrendre une note vocaleRelier un télép
 
 ## Chaque enregistrement garde le rendez-vous qui lui correspond
 
-Si vous lui donnez accès à votre agenda, Callrecorder le lit au moment de chaque conversation. Mardi à 10 h, vous avez « Point fournisseur », qui chevauche un autre créneau : l’enregistrement garde le rendez-vous pour lequel il a été lancé, et note l’autre comme ayant lieu en même temps. Un congé posé sur toute la journée n’est jamais pris pour une réunion. Si le point fournisseur revient chaque mardi, votre IA retrouve les autres fois de la série.
+Si vous lui donnez accès à votre agenda, Earwall le lit au moment de chaque conversation. Mardi à 10 h, vous avez « Point fournisseur », qui chevauche un autre créneau : l’enregistrement garde le rendez-vous pour lequel il a été lancé, et note l’autre comme ayant lieu en même temps. Un congé posé sur toute la journée n’est jamais pris pour une réunion. Si le point fournisseur revient chaque mardi, votre IA retrouve les autres fois de la série.
 
 Pour ce point fournisseur, Claude relit ensuite la transcription avec votre compte Claude. Il s’aide de l’agenda, des contacts et de ce qui était à l’écran pour écrire correctement les noms ; il dit aussi qui parle, trouve le vrai début et la vraie fin de la réunion, et repère les moments où quelqu’un demande à ne pas être enregistré, ou dit « garde ça pour toi ». Cette relecture se coupe si vous préférez.
 
 ## La transcription se fait sur le Mac
 
-Prenons un appel passé du bureau, sans casque, avec un fournisseur qui passe de l’anglais au français. La voix de votre interlocuteur sort du haut-parleur et revient dans votre micro : Callrecorder la retire avant de transcrire, et chaque passage est transcrit dans sa langue (sur macOS 26). Il reconnaît aussi votre voix, qu’il apprend en écoutant vos notes et vos appels passés au casque, et l’inscrit sous le nom « Moi ». La transcription ne passe par aucun compte ni aucun serveur.
+Prenons un appel passé du bureau, sans casque, avec un fournisseur qui passe de l’anglais au français. La voix de votre interlocuteur sort du haut-parleur et revient dans votre micro : Earwall la retire avant de transcrire, et chaque passage est transcrit dans sa langue (sur macOS 26). Il reconnaît aussi votre voix, qu’il apprend en écoutant vos notes et vos appels passés au casque, et l’inscrit sous le nom « Moi ». La transcription ne passe par aucun compte ni aucun serveur.
 
 Si le Mac est déjà très occupé à ce moment-là, la transcription avance par morceaux, que vous pouvez lire au fur et à mesure. S’il se met en veille, elle reprend à son réveil, et aucune mise à jour ne vient l’interrompre.
 
@@ -170,7 +170,7 @@ Si le Mac est déjà très occupé à ce moment-là, la transcription avance par
 
 ## Votre IA lit toute la conversation
 
-Callrecorder ne rédige pas de compte rendu. Il garde la transcription complète et la met à la disposition de l’IA dont vous vous servez : Claude Code et Claude Desktop y sont reliés dès l’installation, Codex aussi bêta ; Cursor, VS Code ou Gemini CLI demandent trois lignes de configuration. C’est votre IA qui rédige un résumé ou un message de relance, quand vous le lui demandez.
+Earwall ne rédige pas de compte rendu. Il garde la transcription complète et la met à la disposition de l’IA dont vous vous servez : Claude Code et Claude Desktop y sont reliés dès l’installation, Codex aussi bêta ; Cursor, VS Code ou Gemini CLI demandent trois lignes de configuration. C’est votre IA qui rédige un résumé ou un message de relance, quand vous le lui demandez.
 
 Vous pouvez par exemple demander à Claude ce que vous avez promis à Paul jeudi : il retrouve l’appel et cite la phrase, avec l’heure. Comme la recherche porte sur le sens, il trouve le passage même si vous ne vous rappelez plus les mots exacts.
 
@@ -180,9 +180,9 @@ Claude range les nouveaux appels dans des groupes décrits chacun d’une phrase
 
 Donner à Claude l’accès à vos enregistrementsRelier vos enregistrements à un autre agent IARanger vos enregistrements en groupes
 
-## Vos conversations restent lisibles sans Callrecorder
+## Vos conversations restent lisibles sans Earwall
 
-C’est un engagement : vos conversations vous appartiennent, et vous devez pouvoir vous en servir sans Callrecorder. Chaque enregistrement est un dossier sur votre Mac, avec le texte en Markdown et le son en M4A, des formats que d’autres outils savent lire ; ils resteraient lisibles si Callrecorder disparaissait. Votre IA y accède par MCP, un protocole ouvert que suivent Claude, Codex, Cursor et beaucoup d’autres : si vous en changez, la nouvelle lit les mêmes conversations, sans export ni conversion.
+C’est un engagement : vos conversations vous appartiennent, et vous devez pouvoir vous en servir sans Earwall. Chaque enregistrement est un dossier sur votre Mac, avec le texte en Markdown et le son en M4A, des formats que d’autres outils savent lire ; ils resteraient lisibles si Earwall disparaissait. Votre IA y accède par MCP, un protocole ouvert que suivent Claude, Codex, Cursor et beaucoup d’autres : si vous en changez, la nouvelle lit les mêmes conversations, sans export ni conversion.
 
 Une fois transcrit, l’enregistrement s’allège, et son audio part à la corbeille au bout de sept jours, à moins que vous ne choisissiez de le garder. Le texte reste. Le corriger n’efface rien : chaque version est conservée.
 
@@ -190,7 +190,7 @@ Garder l’audio d’un enregistrementCopier ou exporter une transcription
 
 ---
 
-URL : https://callrecorder.gildas.fyi/guides/
+URL : https://earwall.gildas.fyi/guides/
 
 Aller au contenu
 
@@ -198,19 +198,19 @@ Aller au contenu
 
 Démarrer
 
-Ouvrir la fenêtre de Callrecorder
+Ouvrir la fenêtre d’Earwall
 
-Cliquez sur l’icône de Callrecorder dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Conversations (⌘0) l’ouvre aussi.
+Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Conversations (⌘0) l’ouvre aussi.
 
 En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Écoute en continu (⌘2), Contacts, Agents et Local. En bas, Intégrations et Autorisations. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
 
-- Si Claude était installé avant Callrecorder, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Accès des agents à vos enregistrements : Claude Code, Claude Desktop et Codex (en bêta) sont reliés.
+- Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Accès des agents à vos enregistrements : Claude Code, Claude Desktop et Codex (en bêta) sont reliés.
 
 - Quittez Claude, puis relancez-le.
 
 - Demandez-lui par exemple : « Qu’est-ce que j’ai promis à Paul jeudi ? »    Relier vos enregistrements à un autre agent IA
 
-Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Callrecorder est un serveur MCP local : Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.
+Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Earwall est un serveur MCP local : Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.
 
 - Dans la barre latérale de la fenêtre, ouvrez Agents, puis Autre agent.
 
@@ -226,35 +226,35 @@ Les réglages sont dans la barre latérale de la fenêtre (⌘,) : Agents et Loc
 
 Autorisations donne chaque accès d’un clic. Les accès y sont rangés par usage : Enregistrement, Transcription, Pendant l’appel, Notifications et Protection des données. Vous y réglez aussi les apps et les sites enregistrés, la reconnaissance de votre voix, les captures d’écran, la pastille et l’icône de la barre des menus. Local règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent.  Choisir les apps et les sites enregistrés
 
-Dans la barre latérale, ouvrez Autorisations › Apps et sites. Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien : Google Meet, Zoom, Teams, WhatsApp Web, Slack… Callrecorder reconnaît le site au titre de la fenêtre. Autres sites couvre les appels qu’il ne reconnaît pas.  Vérifier que tout s’enregistre : la page État
+Dans la barre latérale, ouvrez Autorisations › Apps et sites. Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien : Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall reconnaît le site au titre de la fenêtre. Autres sites couvre les appels qu’il ne reconnaît pas.  Vérifier que tout s’enregistre : la page État
 
-En bas à droite de la fenêtre, cliquez sur la version, puis sur État. La page montre ce que Callrecorder a enregistré et transcrit ces 7 derniers jours, ce que les agents ont lu, les appels où le micro ou le son des apps n’a rien capté, ce qui attend et ce qui a échoué. Échap ramène aux enregistrements.
+En bas à droite de la fenêtre, cliquez sur la version, puis sur État. La page montre ce qu’Earwall a enregistré et transcrit ces 7 derniers jours, ce que les agents ont lu, les appels où le micro ou le son des apps n’a rien capté, ce qui attend et ce qui a échoué. Échap ramène aux enregistrements.
 
 Enregistrer
 
 Enregistrer une réunion en face à face
 
-Posez le Mac sur la table, entre vous. Cliquez sur Enregistrer, en haut à droite de la fenêtre (⌘N), ou sur l’icône de Callrecorder dans la barre des menus, puis sur Enregistrer une réunion. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur Arrêter l’enregistrement (⌘N). La transcription suit.
+Posez le Mac sur la table, entre vous. Cliquez sur Enregistrer, en haut à droite de la fenêtre (⌘N), ou sur l’icône d’Earwall dans la barre des menus, puis sur Enregistrer une réunion. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur Arrêter l’enregistrement (⌘N). La transcription suit.
 
-Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois que Callrecorder l’a apprise à partir de vos notes et de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Prendre une note vocale
+Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois qu’Earwall l’a apprise à partir de vos notes et de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Prendre une note vocale
 
 - Dans Autorisations, activez Prise de note rapide.
 
-- Autorisez Callrecorder dans Réglages Système › Confidentialité et sécurité › Accessibilité, pour que fn + D fonctionne. Le bouton Ouvrir Réglages Système y mène.
+- Autorisez Earwall dans Réglages Système › Confidentialité et sécurité › Accessibilité, pour que fn + D fonctionne. Le bouton Ouvrir Réglages Système y mène.
 
-- Dans n’importe quelle app, appuyez sur fn + D : Callrecorder enregistre une note. Parlez, puis appuyez sur Entrée.
+- Dans n’importe quelle app, appuyez sur fn + D : Earwall enregistre une note. Parlez, puis appuyez sur Entrée.
 
 Sans fn + D, choisissez Prendre une note (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur Enregistrer. La note est transcrite aussitôt et rangée dans le groupe Notes. Le filtre Notes de la recherche rassemble les notes. Claude et les autres agents la lisent comme un appel.  Capturer l’écran pendant un appel
 
-Callrecorder capture déjà la fenêtre de l’appel quand l’affichage change. Pour garder une diapositive ou un document tout de suite :
+Earwall capture déjà la fenêtre de l’appel quand l’affichage change. Pour garder une diapositive ou un document tout de suite :
 
 - Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur Capturer dans la pastille. Dans le panneau de la barre des menus, cliquez sur Capturer l’appel.
 
-- Ou, depuis n’importe quel bureau, appuyez sur fn + S : un son confirme la capture, sans ouvrir Callrecorder. Ce raccourci demande l’accès Accessibilité, le même que fn + D.
+- Ou, depuis n’importe quel bureau, appuyez sur fn + S : un son confirme la capture, sans ouvrir Earwall. Ce raccourci demande l’accès Accessibilité, le même que fn + D.
 
 En réunion, la capture prend la fenêtre au premier plan, une présentation ou un document par exemple. Dans l’enregistrement, chaque capture se place sous la réplique qu’elle accompagne. Cliquez sur une capture pour l’afficher en grand. Les flèches du clavier passent d’une capture à l’autre.  Enregistrer les appels de votre iPhone
 
-Grâce à Continuité, le Mac sert de combiné à votre iPhone : la voix passe par le micro et les haut-parleurs du Mac, et Callrecorder l’enregistre.
+Grâce à Continuité, le Mac sert de combiné à votre iPhone : la voix passe par le micro et les haut-parleurs du Mac, et Earwall l’enregistre.
 
 - Sur l’iPhone, ouvrez Réglages › Téléphone › Appels sur d’autres appareils, puis activez votre Mac.
 
@@ -264,7 +264,7 @@ Grâce à Continuité, le Mac sert de combiné à votre iPhone : la voix passe p
 
 Un appel décroché sur l’iPhone lui-même ne passe pas par le Mac : il n’est pas enregistré.  Relier un téléphone Android (bêta)
 
-Dans la barre latérale, ouvrez Écoute en continu, puis cliquez sur Ajouter un appareil. Callrecorder vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : Manuel, Événements du calendrier ou Tout le temps.  Arrêter ou supprimer un enregistrement
+Dans la barre latérale, ouvrez Écoute en continu, puis cliquez sur Ajouter un appareil. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : Manuel, Événements du calendrier ou Tout le temps.  Arrêter ou supprimer un enregistrement
 
 Pendant l’enregistrement, cliquez sur Arrêter l’enregistrement. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Pour effacer l’enregistrement en cours, faites un clic droit sur l’icône de la barre des menus, puis choisissez Supprimer cet appel.
 
@@ -292,9 +292,9 @@ Dans la transcription, survolez une réplique : son menu ⋯ propose de l’éco
 
 - Envoyer à Claude ouvre une conversation avec le passage et ce qui l’entoure : les répliques d’avant et d’après, ce qui était à l’écran. Le même menu propose aussi de l’envoyer à Cowork ou à ChatGPT, ou de copier le tout avec son contexte.
 
-- Modifier… corrige la réplique sur place : Entrée valide, Échap annule. La correction crée une nouvelle transcription, et la précédente reste dans les versions. Attribuer à donne la réplique à une autre voix. Autres transcriptions du passage… montre ce que chaque transcription avait entendu.   Tout ce que Callrecorder sait d’un enregistrement : Détail
+- Modifier… corrige la réplique sur place : Entrée valide, Échap annule. La correction crée une nouvelle transcription, et la précédente reste dans les versions. Attribuer à donne la réplique à une autre voix. Autres transcriptions du passage… montre ce que chaque transcription avait entendu.   Tout ce qu’Earwall sait d’un enregistrement : Détail
 
-Dans un enregistrement ouvert, appuyez sur ⌘I, ou choisissez Détail dans son menu ⋯. Une feuille rassemble tout ce que Callrecorder en sait : l’enregistrement (titre, groupe, lieu), les réserves, le texte, le son, les voix, ce qui était montré à l’écran, ce qui était ouvert sur le Mac pendant ce temps, les agents qui l’ont lu, et ce qui s’est enregistré au même moment. Échap la referme.  Retranscrire, ou relire avec Claude
+Dans un enregistrement ouvert, appuyez sur ⌘I, ou choisissez Détail dans son menu ⋯. Une feuille rassemble tout ce qu’Earwall en sait : l’enregistrement (titre, groupe, lieu), les réserves, le texte, le son, les voix, ce qui était montré à l’écran, ce qui était ouvert sur le Mac pendant ce temps, les agents qui l’ont lu, et ce qui s’est enregistré au même moment. Échap la referme.  Retranscrire, ou relire avec Claude
 
 Ouvrez le menu ⋯ de l’enregistrement, en haut. Nouvelle transcription retranscrit l’enregistrement. Relire avec Claude fait relire la dernière transcription par Claude, qui s’aide de ce qui était à l’écran pendant l’appel. Chaque relecture crée une nouvelle version. Versions, dans le même menu, les liste toutes et coche celle que vous lisez.  Copier ou exporter une transcription
 
@@ -318,15 +318,15 @@ Pour gérer les groupes, cliquez dans Rechercher, puis sur Gérer les groupes…
 
 Pour fermer un groupe aux agents, éteignez Accessible aux agents. Aucun agent ne lit alors ses enregistrements, Claude compris, et aucune copie ne les emporte.  Héberger vos enregistrements en ligne (Google Drive, iCloud, Dropbox)
 
-Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de votre Mac. Si vous placez ce dossier dans Google Drive, iCloud Drive ou Dropbox, il est hébergé en ligne et sauvegardé si votre Mac se perd. Vous retrouvez alors vos transcriptions sur votre téléphone et vos autres ordinateurs. Aucun compte Callrecorder n’est nécessaire : c’est votre propre espace en ligne.
+Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de votre Mac. Si vous placez ce dossier dans Google Drive, iCloud Drive ou Dropbox, il est hébergé en ligne et sauvegardé si votre Mac se perd. Vous retrouvez alors vos transcriptions sur votre téléphone et vos autres ordinateurs. Aucun compte Earwall n’est nécessaire : c’est votre propre espace en ligne.
 
 - Installez l’app du service sur votre Mac, par exemple Google Drive pour ordinateur, puis connectez-vous. iCloud Drive est déjà là si vous l’avez activé dans Réglages Système.
 
-- Dans la barre latérale de Callrecorder, ouvrez Local. Sous Emplacements, cliquez sur Changer de dossier.
+- Dans la barre latérale d’Earwall, ouvrez Local. Sous Emplacements, cliquez sur Changer de dossier.
 
 - Dans la barre latérale de la fenêtre qui s’ouvre, cliquez sur Google Drive (ou iCloud Drive, Dropbox). Ouvrez Mon Drive ou un dossier à l’intérieur, puis cliquez sur Déplacer ici.
 
-Callrecorder y déplace le dossier CallRecordings avec tous vos enregistrements, puis redémarre. La ligne indique alors où ils sont.
+Earwall y déplace le dossier CallRecordings avec tous vos enregistrements, puis redémarre. La ligne indique alors où ils sont.
 
 Les nouveaux enregistrements partent en ligne au fur et à mesure. Quand la durée de conservation de l’audio est passée, il part dans la corbeille du service. Le changement de dossier attend la fin de l’enregistrement ou de la transcription en cours. Pour revenir en arrière, choisissez à nouveau votre dossier personnel.
 
@@ -340,19 +340,19 @@ Si ça coince
 
 Claude ne voit pas vos appels
 
-Quittez complètement Claude (⌘Q), puis relancez-le : il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez Agents › Claude dans Callrecorder et vérifiez que Accès des agents à vos enregistrements est activé.  Une erreur pendant l’installation
+Quittez complètement Claude (⌘Q), puis relancez-le : il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez Agents › Claude dans Earwall et vérifiez que Accès des agents à vos enregistrements est activé.  Une erreur pendant l’installation
 
-Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent : l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.  Mettre Callrecorder à jour
+Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent : l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.  Mettre Earwall à jour
 
-Callrecorder vous propose chaque nouvelle version. Mettre à jour apparaît alors dans la barre d’outils de la fenêtre, et Réglages porte l’étiquette « Mise à jour » dans le panneau de la barre des menus. Pour vérifier vous-même, cliquez sur la version en bas à droite de la fenêtre, puis sur Rechercher les mises à jour. Les changements de chaque version sont dans le journal des versions.
+Earwall vous propose chaque nouvelle version. Mettre à jour apparaît alors dans la barre d’outils de la fenêtre, et Réglages porte l’étiquette « Mise à jour » dans le panneau de la barre des menus. Pour vérifier vous-même, cliquez sur la version en bas à droite de la fenêtre, puis sur Rechercher les mises à jour. Les changements de chaque version sont dans le journal des versions.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/technique/
+URL : https://earwall.gildas.fyi/technique/
 
 # Technique
 
-Modèles utilisés, veille et mesures de Callrecorder. Rien ici n’annonce une version.
+Modèles utilisés, veille et mesures d’Earwall. Rien ici n’annonce une version.
 
 ## Modèles utilisés
 
@@ -482,7 +482,7 @@ Reconnaissance vocale de Google · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · N
 
 ---
 
-URL : https://callrecorder.gildas.fyi/confidentialite/
+URL : https://earwall.gildas.fyi/confidentialite/
 
 Aller au contenu
 
@@ -492,11 +492,11 @@ Pensez à informer vos interlocuteurs de l’enregistrement et à respecter la l
 
 ## Sur votre Mac
 
-L’audio est enregistré et transcrit sur votre Mac. Callrecorder y garde la transcription, des captures de la fenêtre d’appel et le texte qu’elles montrent. Une fois l’enregistrement transcrit et relu, le son d’origine est effacé et une version plus légère reste pour l’écoute, sauf pour les enregistrements dont vous gardez l’audio. L’audio part ensuite à la corbeille au bout de 7 jours, une durée réglable dans Local. Si elle est réglée sur « Pour toujours », la version légère reste jusqu’à ce que vous la supprimiez. Le reste est gardé jusqu’à ce que vous le supprimiez.
+L’audio est enregistré et transcrit sur votre Mac. Earwall y garde la transcription, des captures de la fenêtre d’appel et le texte qu’elles montrent. Une fois l’enregistrement transcrit et relu, le son d’origine est effacé et une version plus légère reste pour l’écoute, sauf pour les enregistrements dont vous gardez l’audio. L’audio part ensuite à la corbeille au bout de 7 jours, une durée réglable dans Local. Si elle est réglée sur « Pour toujours », la version légère reste jusqu’à ce que vous la supprimiez. Le reste est gardé jusqu’à ce que vous le supprimiez.
 
-Votre empreinte de voix, apprise sur vos notes et vos appels au casque, sert à reconnaître vos phrases. Dans la fenêtre de Callrecorder, Autorisations › Reconnaître ma voix la coupe et l’efface, sauf les copies gardées dans le dossier de chaque enregistrement où elle vous a reconnu. Les voix des autres servent à les distinguer le temps de la transcription : aucune empreinte n’en est gardée.
+Votre empreinte de voix, apprise sur vos notes et vos appels au casque, sert à reconnaître vos phrases. Dans la fenêtre d’Earwall, Autorisations › Reconnaître ma voix la coupe et l’efface, sauf les copies gardées dans le dossier de chaque enregistrement où elle vous a reconnu. Les voix des autres servent à les distinguer le temps de la transcription : aucune empreinte n’en est gardée.
 
-Callrecorder ne lit les messages de WhatsApp que si vous activez Intégrations › Vocaux WhatsApp. Il n’y prend que les vocaux que vous vous envoyez à vous-même. macOS vous demande alors d’autoriser l’accès aux données de WhatsApp.
+Earwall ne lit les messages de WhatsApp que si vous activez Intégrations › Vocaux WhatsApp. Il n’y prend que les vocaux que vous vous envoyez à vous-même. macOS vous demande alors d’autoriser l’accès aux données de WhatsApp.
 
 ## Sur votre téléphone Android
 
@@ -516,23 +516,23 @@ Envoyer à Claude ouvre Claude, Cowork ou ChatGPT avec le passage choisi, les r�
 
 ## Les données envoyées à Gildas
 
-Pendant l’installation, trois jours au plus, Callrecorder envoie d’office son journal de fonctionnement à Gildas Frémont pour l’aider à corriger les problèmes : votre nom et vos dossiers y sont masqués, l’audio et les transcriptions n’en font jamais partie. Cet envoi s’arrête de lui-même après votre premier appel transcrit. Ensuite, Callrecorder envoie chaque jour la version de l’app et de macOS, un identifiant tiré au hasard et des chiffres : appels enregistrés, ratés, transcrits et lus, leur durée, leur nombre par app. Jamais leur contenu ni leur nom. Ces envois sont gardés 90 jours. Vous pouvez les couper dans Autorisations, à la ligne « Envoyer des informations à Gildas ».
+Pendant l’installation, trois jours au plus, Earwall envoie d’office son journal de fonctionnement à Gildas Frémont pour l’aider à corriger les problèmes : votre nom et vos dossiers y sont masqués, l’audio et les transcriptions n’en font jamais partie. Cet envoi s’arrête de lui-même après votre premier appel transcrit. Ensuite, Earwall envoie chaque jour la version de l’app et de macOS, un identifiant tiré au hasard et des chiffres : appels enregistrés, ratés, transcrits et lus, leur durée, leur nombre par app. Jamais leur contenu ni leur nom. Ces envois sont gardés 90 jours. Vous pouvez les couper dans Autorisations, à la ligne « Envoyer des informations à Gildas ».
 
-Si vous laissez un message depuis ce site, il est envoyé à Gildas Frémont et conservé en privé sur un serveur (Vercel, à Paris) jusqu’à ce que son Callrecorder le récupère, puis effacé du serveur. Seuls sont gardés le texte, sa date et une empreinte de votre adresse IP, qui sert à limiter les envois abusifs. Si vous dictez votre message, votre navigateur fait transcrire votre voix par son propre service (Google pour Chrome, Microsoft pour Edge, Apple pour Safari) : seul le texte est envoyé.
+Si vous laissez un message depuis ce site, il est envoyé à Gildas Frémont et conservé en privé sur un serveur (Vercel, à Paris) jusqu’à ce que son Earwall le récupère, puis effacé du serveur. Seuls sont gardés le texte, sa date et une empreinte de votre adresse IP, qui sert à limiter les envois abusifs. Si vous dictez votre message, votre navigateur fait transcrire votre voix par son propre service (Google pour Chrome, Microsoft pour Edge, Apple pour Safari) : seul le texte est envoyé.
 
 ## Ce site
 
 Pour savoir combien de personnes le visitent et d’où elles viennent, ce site compte ses pages vues, sans cookie : la page, le site d’où vous venez, et si vous copiez la ligne d’installation ou ouvrez le message. Vos visites du jour sont reconnues par une empreinte de votre adresse IP et de votre navigateur, qui change chaque jour et n’est jamais gardée : seuls les totaux du jour le sont, pendant 13 mois.
 
-GitHub héberge ce site et les versions de l’app : il voit votre adresse IP quand vous visitez le site ou que Callrecorder cherche une mise à jour. Ce site charge ses polices depuis Google Fonts : Google reçoit aussi votre adresse IP. Au besoin, Callrecorder télécharge ses modèles de voix et de transcription depuis Hugging Face, qui voit alors votre adresse IP.
+GitHub héberge ce site et les versions de l’app : il voit votre adresse IP quand vous visitez le site ou qu’Earwall cherche une mise à jour. Ce site charge ses polices depuis Google Fonts : Google reçoit aussi votre adresse IP. Au besoin, Earwall télécharge ses modèles de voix et de transcription depuis Hugging Face, qui voit alors votre adresse IP.
 
 ## Éditeur et conditions d’utilisation
 
-Gildas Frémont édite ce site et Callrecorder, à titre personnel. Pour le joindre, laissez-lui un message en bas de cette page. Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, +1 877 448 4820.
+Gildas Frémont édite ce site et Earwall, à titre personnel. Pour le joindre, laissez-lui un message en bas de cette page. Le site est hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, +1 877 448 4820.
 
-Callrecorder est gratuit. Vous pouvez l’installer et vous en servir, pour vous comme pour votre travail. L’app, son code, ses textes et ses images restent la propriété de Gildas Frémont : il est interdit de les copier, de les revendre ou de les décompiler, hors des cas prévus par la loi.
+Earwall est gratuit. Vous pouvez l’installer et vous en servir, pour vous comme pour votre travail. L’app, son code, ses textes et ses images restent la propriété de Gildas Frémont : il est interdit de les copier, de les revendre ou de les décompiler, hors des cas prévus par la loi.
 
-Callrecorder est fourni tel quel, sans garantie. Dans les limites prévues par la loi, Gildas Frémont ne répond ni d’un enregistrement perdu ou mal transcrit, ni de l’usage qui en est fait. Vous décidez de ce que vous enregistrez et en restez responsable.
+Earwall est fourni tel quel, sans garantie. Dans les limites prévues par la loi, Gildas Frémont ne répond ni d’un enregistrement perdu ou mal transcrit, ni de l’usage qui en est fait. Vous décidez de ce que vous enregistrez et en restez responsable.
 
 © 2026 Gildas Frémont.
 
@@ -540,11 +540,11 @@ Mise à jour le 20 novembre 2026.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/
+URL : https://earwall.gildas.fyi/versions/
 
 # Versions
 
-Callrecorder vous propose chaque nouvelle version. Pour vérifier vous-même : la version, en bas à droite de la fenêtre › Rechercher les mises à jour.
+Earwall vous propose chaque nouvelle version. Pour vérifier vous-même : la version, en bas à droite de la fenêtre › Rechercher les mises à jour.
 
 À venir : ce que la prochaine version apporte
 
@@ -566,7 +566,7 @@ Le Journal d’un jour se lit en lignes, l’Écoute se parcourt plus vite et ch
 
 0.30.021 novembre 2026Détails
 
-Callrecorder s’installe depuis votre IA, Claude, Claude Code ou Codex, qui le fait avec vous, ou tout sur le Mac, sans que rien n’en parte. Ce qui s’enregistre se voit partout : dans la liste, dans la barre d’outils et dans la barre des menus, qui passe au rouge. Les Réglages se rangent en Agents, Local et Intégrations, et Local dit la place que prendrait chaque durée de conservation. Vos agents retrouvent un passage dit avec d’autres mots, et le Mac reconnaît au son une télévision ou une radio. La fenêtre ne se fige plus, et l’app fait travailler le Mac quatre fois moins. Avec un téléphone Android, en bêta, l’Écoute en continu prend sa place dans la barre latérale.
+Earwall s’installe depuis votre IA, Claude, Claude Code ou Codex, qui le fait avec vous, ou tout sur le Mac, sans que rien n’en parte. Ce qui s’enregistre se voit partout : dans la liste, dans la barre d’outils et dans la barre des menus, qui passe au rouge. Les Réglages se rangent en Agents, Local et Intégrations, et Local dit la place que prendrait chaque durée de conservation. Vos agents retrouvent un passage dit avec d’autres mots, et le Mac reconnaît au son une télévision ou une radio. La fenêtre ne se fige plus, et l’app fait travailler le Mac quatre fois moins. Avec un téléphone Android, en bêta, l’Écoute en continu prend sa place dans la barre latérale.
 
 0.29.116 novembre 2026
 
@@ -574,11 +574,11 @@ Avec « Suppression manuelle », chaque enregistrement disait que son audio part
 
 0.29.016 novembre 2026Détails
 
-Callrecorder change de fenêtre : Enregistrements et Écoute en tête (⌘1, ⌘2), les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste, avec son lecteur, ses voix et sa recherche. Deux enregistrements d’une même conversation se réunissent en un, et Détail (⌘I) montre tout ce que l’app sait d’un enregistrement. Un enregistrement se réécoute jusqu’à deux fois plus vite, et les mises à jour suivantes s’installeront sans rien vous demander. Moins de gels, au lancement comme pendant l’usage.
+Earwall change de fenêtre : Enregistrements et Écoute en tête (⌘1, ⌘2), les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste, avec son lecteur, ses voix et sa recherche. Deux enregistrements d’une même conversation se réunissent en un, et Détail (⌘I) montre tout ce que l’app sait d’un enregistrement. Un enregistrement se réécoute jusqu’à deux fois plus vite, et les mises à jour suivantes s’installeront sans rien vous demander. Moins de gels, au lancement comme pendant l’usage.
 
 0.28.010 novembre 2026Détails
 
-Quand quelqu’un demande à ne pas être enregistré, Callrecorder le repère : vous le voyez dans la liste et en tête de la conversation, puis vous le confirmez ou l’écartez dans Réglages › Réserves. Une transcription s’exporte en PDF. Le Mac prévient quand son disque se remplit, et Réglages › Espace occupé montre où va la place et ce que chaque geste libérerait. Les voix faibles sont mieux transcrites, et le Mac ne transcrit plus rien pendant un enregistrement. Sur le Mac comme sur le téléphone, l’interface a été revue écran par écran. Sur le téléphone, Reprendre continue la même conversation.
+Quand quelqu’un demande à ne pas être enregistré, Earwall le repère : vous le voyez dans la liste et en tête de la conversation, puis vous le confirmez ou l’écartez dans Réglages › Réserves. Une transcription s’exporte en PDF. Le Mac prévient quand son disque se remplit, et Réglages › Espace occupé montre où va la place et ce que chaque geste libérerait. Les voix faibles sont mieux transcrites, et le Mac ne transcrit plus rien pendant un enregistrement. Sur le Mac comme sur le téléphone, l’interface a été revue écran par écran. Sur le téléphone, Reprendre continue la même conversation.
 
 0.27.010 novembre 2026Détails
 
@@ -610,7 +610,7 @@ La relecture de Claude ne s’arrête plus en route sur les noms accentués. L�
 
 0.20.05 novembre 2026Détails
 
-Callrecorder n’enregistre plus les appels Android : il fallait garder le téléphone branché au Mac, ce qui ne tient pas dans une journée normale. Une app Android se prépare en bêta. Les appels Android déjà enregistrés restent dans votre mémoire, et les appels de l’iPhone ne changent pas.
+Earwall n’enregistre plus les appels Android : il fallait garder le téléphone branché au Mac, ce qui ne tient pas dans une journée normale. Une app Android se prépare en bêta. Les appels Android déjà enregistrés restent dans votre mémoire, et les appels de l’iPhone ne changent pas.
 
 0.19.04 novembre 2026
 
@@ -654,7 +654,7 @@ Les mises à jour se trouvent maintenant dans Réglages › Général : la versi
 
 0.10.030 octobre 2026
 
-En réunion, chaque voix a désormais son nom et sa couleur : « Voix 1 », « Voix 2 »… Callrecorder les distingue selon l’endroit d’où vient le son. Vos appels peuvent aussi être rangés dans le dossier de votre choix, Google Drive ou iCloud par exemple : Réglages › Général › Dossier des appels › Changer…
+En réunion, chaque voix a désormais son nom et sa couleur : « Voix 1 », « Voix 2 »… Earwall les distingue selon l’endroit d’où vient le son. Vos appels peuvent aussi être rangés dans le dossier de votre choix, Google Drive ou iCloud par exemple : Réglages › Général › Dossier des appels › Changer…
 
 0.9.029 octobre 2026
 
@@ -702,7 +702,7 @@ Appels Android : le numéro et le nom de l’interlocuteur, retrouvés même qua
 
 0.5.026 octobre 2026
 
-Callrecorder enregistre les appels de l’iPhone (app Téléphone du Mac) et des Pixel branchés en USB. Transcription rapide par la reconnaissance vocale d’Apple sur macOS 26, ou qualité max par Whisper, nourrie des mots lus à l’écran.
+Earwall enregistre les appels de l’iPhone (app Téléphone du Mac) et des Pixel branchés en USB. Transcription rapide par la reconnaissance vocale d’Apple sur macOS 26, ou qualité max par Whisper, nourrie des mots lus à l’écran.
 
 0.4.025 octobre 2026
 
@@ -726,7 +726,7 @@ Relance fiable après l’autorisation de l’écran.
 
 0.3.124 octobre 2026
 
-Callrecorder enregistre aussi les appels Slack, Webex et Loom.
+Earwall enregistre aussi les appels Slack, Webex et Loom.
 
 0.3.024 octobre 2026
 
@@ -734,7 +734,7 @@ Première version publique : enregistrement automatique, transcription sur le Ma
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/a-venir/
+URL : https://earwall.gildas.fyi/versions/a-venir/
 
 Pas encore publié
 
@@ -1204,7 +1204,7 @@ Au 2 décembre 2026
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.33.0/
+URL : https://earwall.gildas.fyi/versions/0.33.0/
 
 # La 0.33.0
 
@@ -1246,7 +1246,7 @@ Une recherche, avec les passages trouvés sous chaque enregistrement
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.32.1/
+URL : https://earwall.gildas.fyi/versions/0.32.1/
 
 # La 0.32.1
 
@@ -1274,7 +1274,7 @@ Les résultats d’une recherche, avec la carte du fil et les mots surlignés
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.32.0/
+URL : https://earwall.gildas.fyi/versions/0.32.0/
 
 # La 0.32.0
 
@@ -1304,7 +1304,7 @@ Après« Mac » réunit tout ce qui touche à ce Mac, avec des onglets en haut :
 
 AvantUne page de réglages, avec une phrase d’explication sous chaque option.
 
-AprèsUn bouton discret en bas de la barre latérale ouvre un menu de coches, comme dans les autres apps : Notifications, Afficher dans la barre des menus, Fenêtre flottante pendant l’enregistrement, Partager les statistiques d’utilisation. Si Callrecorder ne s’ouvre plus à la connexion, une ligne en tête du menu le dit, et y remédie.
+AprèsUn bouton discret en bas de la barre latérale ouvre un menu de coches, comme dans les autres apps : Notifications, Afficher dans la barre des menus, Fenêtre flottante pendant l’enregistrement, Partager les statistiques d’utilisation. Si Earwall ne s’ouvre plus à la connexion, une ligne en tête du menu le dit, et y remédie.
 
 ### Les menus ⋯, un seul dessin
 
@@ -1356,7 +1356,7 @@ La page Mac et ses onglets en haut
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.31.0/
+URL : https://earwall.gildas.fyi/versions/0.31.0/
 
 # La 0.31.0
 
@@ -1446,11 +1446,11 @@ AprèsUn réglage, coupé au départ, dans le menu ⋯ de chaque téléphone, et
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.30.0/
+URL : https://earwall.gildas.fyi/versions/0.30.0/
 
 # La 0.30.0
 
-Callrecorder s’installe depuis votre IA, ou tout sur le Mac. Ce qui s’enregistre se voit partout, dans la liste, la barre d’outils et la barre des menus. Les réglages se rangent en trois pages, Agents, Local et Intégrations, la fenêtre ne se fige plus, et vos agents retrouvent un passage dit avec d’autres mots. Avec un téléphone Android, encore en bêta, l’Écoute en continu prend sa place dans la barre latérale : un aperçu de ce que Callrecorder veut devenir, la mémoire de toute la journée.
+Earwall s’installe depuis votre IA, ou tout sur le Mac. Ce qui s’enregistre se voit partout, dans la liste, la barre d’outils et la barre des menus. Les réglages se rangent en trois pages, Agents, Local et Intégrations, la fenêtre ne se fige plus, et vos agents retrouvent un passage dit avec d’autres mots. Avec un téléphone Android, encore en bêta, l’Écoute en continu prend sa place dans la barre latérale : un aperçu de ce qu’Earwall veut devenir, la mémoire de toute la journée.
 
 ## Prêt pour la prochaine version
 
@@ -1458,7 +1458,7 @@ Callrecorder s’installe depuis votre IA, ou tout sur le Mac. Ce qui s’enregi
 
 AvantUne ligne à coller dans le Terminal, qui demandait les autorisations une à une. Claude ne se reliait pas quand son app était ouverte.
 
-AprèsVous collez une phrase dans votre IA, Claude, Claude Code ou Codex, et elle installe Callrecorder avec vous. L’app s’ouvre et demande elle-même le micro, le son des apps puis l’écran. Les agents sont reliés tout de suite, et l’app Claude se ferme et se rouvre seule. Avec « Tout sur mon Mac », rien ne part de votre Mac dès le premier lancement : aucune IA n’est reliée, et les chiffres techniques ne partent que si vous le cochez.
+AprèsVous collez une phrase dans votre IA, Claude, Claude Code ou Codex, et elle installe Earwall avec vous. L’app s’ouvre et demande elle-même le micro, le son des apps puis l’écran. Les agents sont reliés tout de suite, et l’app Claude se ferme et se rouvre seule. Avec « Tout sur mon Mac », rien ne part de votre Mac dès le premier lancement : aucune IA n’est reliée, et les chiffres techniques ne partent que si vous le cochez.
 
 ### Une barre latérale plus courte
 
@@ -1504,7 +1504,7 @@ AvantEnregistrements et Écoute se choisissaient en tête de la fenêtre, et les
 
 AprèsÉcoute en continu est une entrée de la barre latérale, sous Enregistrements (⌘2). En tête, un onglet par appareil : Tous, ce Mac, puis chaque téléphone. Pour un téléphone, Écouter l’allume ou le coupe, et une phrase sous les onglets ne paraît qu’en cas de souci.
 
-L’écoute vient aujourd’hui d’un téléphone Android, essayé sur un Pixel 7 : c’est une bêta, qui montre où va Callrecorder. Sans téléphone, la page dit que rien n’écoute et propose d’en ajouter un. L’écoute par le micro du Mac viendra plus tard.
+L’écoute vient aujourd’hui d’un téléphone Android, essayé sur un Pixel 7 : c’est une bêta, qui montre où va Earwall. Sans téléphone, la page dit que rien n’écoute et propose d’en ajouter un. L’écoute par le micro du Mac viendra plus tard.
 
 ### Un appel du téléphone Android, un enregistrement
 
@@ -1644,11 +1644,11 @@ Notes (image du site)
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.29.0/
+URL : https://earwall.gildas.fyi/versions/0.29.0/
 
 # La 0.29.0
 
-Callrecorder change de fenêtre : Enregistrements et Écoute en tête, les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste. Deux enregistrements d’une même conversation se réunissent en un, et le Détail dit tout ce que l’app sait d’une conversation. Les mises à jour arriveront ensuite sans rien vous demander, et une conversation se réécoute jusqu’à deux fois plus vite.
+Earwall change de fenêtre : Enregistrements et Écoute en tête, les Réglages dans la barre latérale, et chaque enregistrement qui s’ouvre par-dessus la liste. Deux enregistrements d’une même conversation se réunissent en un, et le Détail dit tout ce que l’app sait d’une conversation. Les mises à jour arriveront ensuite sans rien vous demander, et une conversation se réécoute jusqu’à deux fois plus vite.
 
 ## Prêt pour la prochaine version
 
@@ -1820,7 +1820,7 @@ Lecture vitesse
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.28.0/
+URL : https://earwall.gildas.fyi/versions/0.28.0/
 
 # La 0.28.0
 
@@ -1864,7 +1864,7 @@ AprèsPendant un enregistrement, rien ne se transcrit. Le reste du temps, le tra
 
 ### Les fenêtres à leur place
 
-La fenêtre de Callrecorder s’ouvre avec son menu et sa place dans le Dock et ⌘Tab, au lieu de sembler posée sur l’app d’avant. Le système l’appelle partout Callrecorder.
+La fenêtre d’Earwall s’ouvre avec son menu et sa place dans le Dock et ⌘Tab, au lieu de sembler posée sur l’app d’avant. Le système l’appelle partout Earwall.
 
 ### Une interface revue écran par écran
 
@@ -1984,7 +1984,7 @@ Réglages, au double de la taille du texte
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.27.0/
+URL : https://earwall.gildas.fyi/versions/0.27.0/
 
 # La 0.27.0
 
@@ -2102,7 +2102,7 @@ Accueil, pendant une lecture
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.26.0/
+URL : https://earwall.gildas.fyi/versions/0.26.0/
 
 # La 0.26.0
 
@@ -2192,7 +2192,7 @@ Les questions fréquentes, dans les Réglages
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.25.0/
+URL : https://earwall.gildas.fyi/versions/0.25.0/
 
 # La 0.25.0
 
@@ -2246,13 +2246,13 @@ Rien de tout cela ne se voit à l’écran. Voici ce que ça change, sur des exe
 
 ### Un autre Mac ne prend plus votre téléphone sans vous le demander
 
-Un code Callrecorder relie votre téléphone à un Mac. Jusqu’ici, un code venu d’ailleurs, montré sur un écran pendant une réunion ou reçu dans un lien, suffisait à faire partir vos prochains enregistrements vers ce Mac-là, sans un mot. Désormais, le téléphone vous demande d’abord, en nommant les deux Mac ; tant que vous n’avez pas répondu, il reste relié au vôtre. Le premier code de votre propre Mac, sur votre réseau, relie toujours sans question.
+Un code Earwall relie votre téléphone à un Mac. Jusqu’ici, un code venu d’ailleurs, montré sur un écran pendant une réunion ou reçu dans un lien, suffisait à faire partir vos prochains enregistrements vers ce Mac-là, sans un mot. Désormais, le téléphone vous demande d’abord, en nommant les deux Mac ; tant que vous n’avez pas répondu, il reste relié au vôtre. Le premier code de votre propre Mac, sur votre réseau, relie toujours sans question.
 
 Et un appareil qui se ferait passer pour votre Mac, sur le Wi-Fi d’un café par exemple, ne peut plus rien demander au téléphone : ni lancer un enregistrement, ni changer un réglage, ni lire une conversation. Le téléphone attend d’abord la preuve que c’est bien votre Mac. Un tel appareil ne peut pas non plus le couper de votre Mac en prétendant ne pas le connaître : le téléphone garde son lien et retrouve votre Mac dès qu’il est là.
 
 ### Changer de téléphone sans emporter la clé
 
-Quand vous passez à un nouveau téléphone, Android y recopie vos apps et leurs données. Callrecorder laisse désormais derrière lui la clé qui relie le téléphone à votre Mac, et les empreintes des voix. Le nouveau téléphone se relie une fois avec le code du Mac ; ce qui n’était pas encore parti vers le Mac le suit. La sauvegarde Google ne garde plus que la place de la pastille à l’écran : ni vos conversations, ni votre agenda, ni les voix de ceux qui vous parlent.
+Quand vous passez à un nouveau téléphone, Android y recopie vos apps et leurs données. Earwall laisse désormais derrière lui la clé qui relie le téléphone à votre Mac, et les empreintes des voix. Le nouveau téléphone se relie une fois avec le code du Mac ; ce qui n’était pas encore parti vers le Mac le suit. La sauvegarde Google ne garde plus que la place de la pastille à l’écran : ni vos conversations, ni votre agenda, ni les voix de ceux qui vous parlent.
 
 ### Claude ne lit plus que la conversation qu’il relit
 
@@ -2318,11 +2318,11 @@ Une réunion (image du site)
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.24.0/
+URL : https://earwall.gildas.fyi/versions/0.24.0/
 
 # La 0.24.0
 
-Avec la 0.24.0, le téléphone Android arrive pour tous, en bêta : son app enregistre vos réunions et vos appels, puis les envoie au Mac. Callrecorder change aussi d’icône, et un plantage ne fait plus perdre un enregistrement.
+Avec la 0.24.0, le téléphone Android arrive pour tous, en bêta : son app enregistre vos réunions et vos appels, puis les envoie au Mac. Earwall change aussi d’icône, et un plantage ne fait plus perdre un enregistrement.
 
 ## Le téléphone Android
 
@@ -2356,7 +2356,7 @@ Mise en route
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.23.0/
+URL : https://earwall.gildas.fyi/versions/0.23.0/
 
 # La 0.23.0
 
@@ -2402,7 +2402,7 @@ Une conversation en cours
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.22.0/
+URL : https://earwall.gildas.fyi/versions/0.22.0/
 
 # La 0.22.0
 
@@ -2456,7 +2456,7 @@ Réglages
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.21.0/
+URL : https://earwall.gildas.fyi/versions/0.21.0/
 
 # La 0.21.0
 
@@ -2490,7 +2490,7 @@ Dans un groupe, les conversations anciennes s’empilent par mois. Les vignettes
 
 ---
 
-URL : https://callrecorder.gildas.fyi/versions/0.20.0/
+URL : https://earwall.gildas.fyi/versions/0.20.0/
 
 # La 0.20.0
 
@@ -2526,7 +2526,7 @@ Si le fichier qui range vos conversations en groupes devenait illisible, les gro
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/
+URL : https://earwall.gildas.fyi/en/
 
 Skip to content
 
@@ -2586,7 +2586,7 @@ To do
 
 I can add the first two to your reminders.
 
-Install Callrecorder
+Install Earwall
 
 macOS 15 or later · M1 Mac or later
 
@@ -2600,7 +2600,7 @@ Your agent looks it up when you ask it a question.
 
 ### Install once
 
-Your AI installs it with you, or you install it all yourself on the Mac. Callrecorder asks for its own permissions, then starts with your Mac.
+Your AI installs it with you, or you install it all yourself on the Mac. Earwall asks for its own permissions, then starts with your Mac.
 
 ### A memory that builds itself
 
@@ -2612,7 +2612,7 @@ An in-room meeting, no video call: put the Mac on the table and click Record a m
 
 ### Your phones
 
-iPhone calls taken on the Mac go into your memory, with nothing to install on the iPhone. On Android, the Callrecorder app records your calls and meetings, then sends them to the Mac. In beta.
+iPhone calls taken on the Mac go into your memory, with nothing to install on the iPhone. On Android, the Earwall app records your calls and meetings, then sends them to the Mac. In beta.
 
 ### Hang up: your agent already knows
 
@@ -2628,7 +2628,7 @@ How it works, in detail
 
 macOS 15 ou plus récent · Mac M1 ou plus récent
 
-Callrecorder installs on a Mac. Send yourself the link to open it on your Mac.Send the link
+Earwall installs on a Mac. Send yourself the link to open it on your Mac.Send the link
 
 - Installs with you
 
@@ -2636,31 +2636,31 @@ Callrecorder installs on a Mac. Send yourself the link to open it on your Mac.Se
 
 - Answers about your conversations
 
-Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Callrecorder, Settings › Agents. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, Claude for Mac for example.
+Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Earwall, Settings › Agents. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, Claude for Mac for example.
 
 ### No AI
 
 - PasteThe line into Terminal: ⌘ Space, type “Terminal”, then Return.
 
-- AllowCallrecorder opens and asks for the microphone, app audio, then the screen, which is optional: click Allow when macOS asks. For the screen, macOS also asks for Touch ID or your password.
+- AllowEarwall opens and asks for the microphone, app audio, then the screen, which is optional: click Allow when macOS asks. For the screen, macOS also asks for Touch ID or your password.
 
-- ReadRead the text shown after the beep. That reading becomes your first recording: it’s in Callrecorder, in the menu bar.
+- ReadRead the text shown after the beep. That reading becomes your first recording: it’s in Earwall, in the menu bar.
 
 Nothing leaves your Mac, and no AI is connected. At the end, Settings › Agents opens: connect yours there if you want. Technical figures help improve the app: they’re only sent if you tick the box, in Settings › General.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/fonctionnalites/
+URL : https://earwall.gildas.fyi/en/fonctionnalites/
 
 Skip to content
 
 # How it works
 
-Callrecorder keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
+Earwall keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
 
 ## Calls are recorded as soon as they start
 
-Callrecorder starts as soon as a calling app uses the Mac’s microphone, and stops when it lets go. A Zoom call gets recorded, and so does the client who calls you back on WhatsApp out of the blue, or the meeting open in a Chrome tab. If you have an iPhone, calls you make or take on the Mac through Continuity are recorded too, with nothing to install on the phone; calls you pick up on the iPhone itself are not. Siri and dictation use the microphone but don’t trigger anything, and a video call where nobody on the other end speaks leaves nothing in your list.
+Earwall starts as soon as a calling app uses the Mac’s microphone, and stops when it lets go. A Zoom call gets recorded, and so does the client who calls you back on WhatsApp out of the blue, or the meeting open in a Chrome tab. If you have an iPhone, calls you make or take on the Mac through Continuity are recorded too, with nothing to install on the phone; calls you pick up on the iPhone itself are not. Siri and dictation use the microphone but don’t trigger anything, and a video call where nobody on the other end speaks leaves nothing in your list.
 
 This morning, you join a client’s video call with your personal address instead of your work one: it’s recorded anyway, because recording doesn’t depend on any account. No bot joins and nobody is notified, so it’s up to you to say you’re recording. If you stop the recording partway through, it doesn’t start again until the call ends.
 
@@ -2678,13 +2678,13 @@ Record an in-person meetingTake a voice noteConnect an Android phoneMerge two re
 
 ## Each recording keeps its calendar event
 
-If you give it access to your calendar, Callrecorder reads it at the time of each conversation. On Tuesday at 10 am, you have “Supplier check-in”, which overlaps another slot: the recording keeps the event it was started for, and notes the other one as happening at the same time. A full-day time-off entry is never taken for a meeting. If the supplier check-in comes back every Tuesday, your AI finds the other times in the series.
+If you give it access to your calendar, Earwall reads it at the time of each conversation. On Tuesday at 10 am, you have “Supplier check-in”, which overlaps another slot: the recording keeps the event it was started for, and notes the other one as happening at the same time. A full-day time-off entry is never taken for a meeting. If the supplier check-in comes back every Tuesday, your AI finds the other times in the series.
 
 For that supplier check-in, Claude then reviews the transcript with your Claude account. It uses the calendar, your contacts and what was on screen to spell names correctly; it also says who’s speaking, finds the real start and end of the meeting, and spots the moments when someone asks not to be recorded, or says “keep that to yourself”. You can turn this review off if you prefer.
 
 ## Transcription happens on the Mac
 
-Take a call from the office, without a headset, with a supplier who switches between English and French. The other person’s voice comes out of the speaker and back into your microphone: Callrecorder removes it before transcribing, and each passage is transcribed in its own language (on macOS 26). It also recognizes your voice, which it learns from your notes and the calls you take with a headset, and labels it “Me”. Transcription goes through no account and no server.
+Take a call from the office, without a headset, with a supplier who switches between English and French. The other person’s voice comes out of the speaker and back into your microphone: Earwall removes it before transcribing, and each passage is transcribed in its own language (on macOS 26). It also recognizes your voice, which it learns from your notes and the calls you take with a headset, and labels it “Me”. Transcription goes through no account and no server.
 
 If the Mac is already very busy at that moment, transcription moves forward in chunks, which you can read as they come. If it goes to sleep, transcription picks up when it wakes, and no update interrupts it.
 
@@ -2692,7 +2692,7 @@ Listen to a single voice, name a voiceTranscribe again, or review with Claude
 
 ## Your AI reads the whole conversation
 
-Callrecorder doesn’t write minutes. It keeps the full transcript and makes it available to the AI you use: Claude Code and Claude Desktop are connected from install, and so is Codex beta; Cursor, VS Code or Gemini CLI take three lines of configuration. Your AI writes a summary or a follow-up message when you ask it to.
+Earwall doesn’t write minutes. It keeps the full transcript and makes it available to the AI you use: Claude Code and Claude Desktop are connected from install, and so is Codex beta; Cursor, VS Code or Gemini CLI take three lines of configuration. Your AI writes a summary or a follow-up message when you ask it to.
 
 You can ask Claude, for example, what you promised Paul on Thursday: it finds the call and quotes the sentence, with the time. Since search works on meaning, it finds the passage even if you don’t remember the exact words.
 
@@ -2702,9 +2702,9 @@ Claude sorts new calls into groups, each described in one sentence: a client or 
 
 Give Claude access to your recordingsConnect your recordings to another AI agentSort your recordings into groups
 
-## Your conversations stay readable without Callrecorder
+## Your conversations stay readable without Earwall
 
-This is a commitment: your conversations belong to you, and you should be able to use them without Callrecorder. Each recording is a folder on your Mac, with the text in Markdown and the audio in M4A, formats other tools can read; they would stay readable if Callrecorder went away. Your AI reaches them through MCP, an open protocol used by Claude, Codex, Cursor and many others: if you switch AIs, the new one reads the same conversations, with no export or conversion.
+This is a commitment: your conversations belong to you, and you should be able to use them without Earwall. Each recording is a folder on your Mac, with the text in Markdown and the audio in M4A, formats other tools can read; they would stay readable if Earwall went away. Your AI reaches them through MCP, an open protocol used by Claude, Codex, Cursor and many others: if you switch AIs, the new one reads the same conversations, with no export or conversion.
 
 Once transcribed, the recording gets lighter, and its audio goes to the Trash after seven days, unless you choose to keep it. The text stays. Editing it erases nothing: every version is kept.
 
@@ -2712,7 +2712,7 @@ Keep a recording’s audioCopy or export a transcript
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/guides/
+URL : https://earwall.gildas.fyi/en/guides/
 
 Skip to content
 
@@ -2720,19 +2720,19 @@ Skip to content
 
 Getting started
 
-Open the Callrecorder window
+Open the Earwall window
 
-Click the Callrecorder icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window › Conversations (⌘0) opens it too.
+Click the Earwall icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window › Conversations (⌘0) opens it too.
 
 At the top of the sidebar are Search, Recordings (⌘1), Continuous Listening (⌘2), Contacts, Agents and Local. At the bottom, Integrations and Permissions. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
 
-- If Claude was installed before Callrecorder, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Agent access to your recordings: Claude Code, Claude Desktop and Codex (in beta) are connected.
+- If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Agent access to your recordings: Claude Code, Claude Desktop and Codex (in beta) are connected.
 
 - Quit Claude, then open it again.
 
 - Ask it, for example: “What did I promise Paul on Thursday?”    Connect your recordings to another AI agent
 
-Codex is connected like Claude, with nothing to do, but it is still in beta. Callrecorder is a local MCP server: Cursor, VS Code, Gemini CLI, LM Studio and other MCP-compatible agents can read your recordings the same way.
+Codex is connected like Claude, with nothing to do, but it is still in beta. Earwall is a local MCP server: Cursor, VS Code, Gemini CLI, LM Studio and other MCP-compatible agents can read your recordings the same way.
 
 - In the window’s sidebar, open Agents, then Other agent.
 
@@ -2748,35 +2748,35 @@ Settings are in the window’s sidebar (⌘,): Agents and Local at the top, Inte
 
 Permissions grants each access in one click. Access is grouped by use: Recording, Transcription, During the call, Notifications and Data protection. This is also where you set which apps and sites are recorded, recognition of your voice, screenshots, the floating pill and the menu bar icon. Local sets audio retention and the recordings folder, and shows how much space they take up.  Choose which apps and sites are recorded
 
-In the sidebar, open Permissions › Apps and sites. Each app has its own switch. In a browser, each site has its own: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Callrecorder recognizes the site from the window title. Other sites covers calls it doesn’t recognize.  Check that everything is being recorded: the Status page
+In the sidebar, open Permissions › Apps and sites. Each app has its own switch. In a browser, each site has its own: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall recognizes the site from the window title. Other sites covers calls it doesn’t recognize.  Check that everything is being recorded: the Status page
 
-At the bottom right of the window, click the version, then Status. The page shows what Callrecorder has recorded and transcribed over the last 7 days, what agents have read, calls where the microphone or app audio picked up nothing, what is waiting and what has failed. Esc takes you back to your recordings.
+At the bottom right of the window, click the version, then Status. The page shows what Earwall has recorded and transcribed over the last 7 days, what agents have read, calls where the microphone or app audio picked up nothing, what is waiting and what has failed. Esc takes you back to your recordings.
 
 Recording
 
 Record an in-person meeting
 
-Put the Mac on the table, between you. Click Record, at the top right of the window (⌘N), or click the Callrecorder icon in the menu bar, then Record a meeting. During the meeting, the recorder takes the button’s place, with the elapsed time, the sound level, capture, pause and stop. To finish, click Stop recording (⌘N). The transcript follows.
+Put the Mac on the table, between you. Click Record, at the top right of the window (⌘N), or click the Earwall icon in the menu bar, then Record a meeting. During the meeting, the recorder takes the button’s place, with the elapsed time, the sound level, capture, pause and stop. To finish, click Stop recording (⌘N). The transcript follows.
 
-Each voice gets a number and a color: “Voice 1”, “Voice 2”… Yours becomes “Me” once Callrecorder has learned it from your notes and your headset calls. To give a voice its real name, click its name in the transcript.   Take a voice note
+Each voice gets a number and a color: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your notes and your headset calls. To give a voice its real name, click its name in the transcript.   Take a voice note
 
 - In Permissions, turn on Quick note.
 
-- Allow Callrecorder in System Settings › Privacy & Security › Accessibility, so that fn + D works. The Open System Settings button takes you there.
+- Allow Earwall in System Settings › Privacy & Security › Accessibility, so that fn + D works. The Open System Settings button takes you there.
 
-- In any app, press fn + D: Callrecorder records a note. Speak, then press Return.
+- In any app, press fn + D: Earwall records a note. Speak, then press Return.
 
 Without fn + D, choose Take a note (⇧⌘N) from the File menu, or right-click Record. The note is transcribed right away and filed in the Notes group. The Notes filter in search gathers all your notes. Claude and other agents read a note just like a call.  Capture the screen during a call
 
-Callrecorder already captures the call window when the display changes. To keep a slide or a document right now:
+Earwall already captures the call window when the display changes. To keep a slide or a document right now:
 
 - Click the capture button in the recorder, at the top right of the window, or Capture in the floating pill. In the menu bar panel, click Capture the call.
 
-- Or, from any desktop, press fn + S: a sound confirms the capture, without opening Callrecorder. This shortcut needs Accessibility access, the same as fn + D.
+- Or, from any desktop, press fn + S: a sound confirms the capture, without opening Earwall. This shortcut needs Accessibility access, the same as fn + D.
 
 In a meeting, the capture takes the window in front, a presentation or a document for example. In the recording, each capture sits under the line it goes with. Click a capture to see it full size. The arrow keys move from one capture to the next.  Record your iPhone calls
 
-With Continuity, your Mac works as a handset for your iPhone: the voice goes through the Mac’s microphone and speakers, and Callrecorder records it.
+With Continuity, your Mac works as a handset for your iPhone: the voice goes through the Mac’s microphone and speakers, and Earwall records it.
 
 - On the iPhone, open Settings › Phone › Calls on Other Devices, then turn on your Mac.
 
@@ -2786,7 +2786,7 @@ With Continuity, your Mac works as a handset for your iPhone: the voice goes thr
 
 A call answered on the iPhone itself doesn’t go through the Mac: it isn’t recorded.  Connect an Android phone (beta)
 
-In the sidebar, open Continuous Listening, then click Add a device. Callrecorder walks you through installing its app on the phone, with a code or a cable. The phone then records your calls and meetings, and sends them to the Mac. The phone decides for itself when it records: Manual, Calendar events or All the time.  Stop or delete a recording
+In the sidebar, open Continuous Listening, then click Add a device. Earwall walks you through installing its app on the phone, with a code or a cable. The phone then records your calls and meetings, and sends them to the Mac. The phone decides for itself when it records: Manual, Calendar events or All the time.  Stop or delete a recording
 
 While recording, click Stop recording. The button is in the recorder, at the top right of the window (the square, ⌘N), in the floating pill and in the menu bar panel. To delete the recording in progress, right-click the menu bar icon, then choose Delete this call.
 
@@ -2814,9 +2814,9 @@ In the transcript, hover over a line: its ⋯ menu lets you play it, send it or 
 
 - Send to Claude opens a conversation with the passage and its surroundings: the lines before and after, what was on screen. The same menu also offers to send it to Cowork or ChatGPT, or to copy it all with its context.
 
-- Edit… corrects the line in place: Return confirms, Esc cancels. The correction creates a new transcript, and the previous one stays in the versions. Assign to gives the line to another voice. Other transcripts of this passage… shows what each transcript heard.   Everything Callrecorder knows about a recording: Details
+- Edit… corrects the line in place: Return confirms, Esc cancels. The correction creates a new transcript, and the previous one stays in the versions. Assign to gives the line to another voice. Other transcripts of this passage… shows what each transcript heard.   Everything Earwall knows about a recording: Details
 
-In an open recording, press ⌘I, or choose Details from its ⋯ menu. A sheet gathers everything Callrecorder knows about it: the recording (title, group, place), the caveats, the text, the audio, the voices, what was shown on screen, what was open on the Mac at the time, the agents that read it, and what else was recorded at the same moment. Esc closes it.  Transcribe again, or review with Claude
+In an open recording, press ⌘I, or choose Details from its ⋯ menu. A sheet gathers everything Earwall knows about it: the recording (title, group, place), the caveats, the text, the audio, the voices, what was shown on screen, what was open on the Mac at the time, the agents that read it, and what else was recorded at the same moment. Esc closes it.  Transcribe again, or review with Claude
 
 Open the recording’s ⋯ menu, at the top. New transcript transcribes the recording again. Review with Claude has Claude review the latest transcript, using what was on screen during the call. Each review creates a new version. Versions, in the same menu, lists them all and checks the one you’re reading.  Copy or export a transcript
 
@@ -2840,15 +2840,15 @@ To manage groups, click in Search, then Manage groups…, below your groups. Cli
 
 To close a group to agents, turn off Accessible to agents. No agent then reads its recordings, Claude included, and no copy takes them along.  Store your recordings online (Google Drive, iCloud, Dropbox)
 
-By default, your recordings are kept in the CallRecordings folder on your Mac. If you put that folder in Google Drive, iCloud Drive or Dropbox, it is stored online and backed up if you lose your Mac. You can then find your transcripts on your phone and your other computers. No Callrecorder account is needed: it’s your own online storage.
+By default, your recordings are kept in the CallRecordings folder on your Mac. If you put that folder in Google Drive, iCloud Drive or Dropbox, it is stored online and backed up if you lose your Mac. You can then find your transcripts on your phone and your other computers. No Earwall account is needed: it’s your own online storage.
 
 - Install the service’s app on your Mac, for example Google Drive for desktop, then sign in. iCloud Drive is already there if you turned it on in System Settings.
 
-- In the Callrecorder sidebar, open Local. Under Locations, click Change folder.
+- In the Earwall sidebar, open Local. Under Locations, click Change folder.
 
 - In the sidebar of the window that opens, click Google Drive (or iCloud Drive, Dropbox). Open My Drive or a folder inside it, then click Move here.
 
-Callrecorder moves the CallRecordings folder there with all your recordings, then restarts. The line then shows where they are.
+Earwall moves the CallRecordings folder there with all your recordings, then restarts. The line then shows where they are.
 
 New recordings go online as they come. When the audio retention period is over, the audio goes to the service’s trash. Changing folders waits until the current recording or transcription is done. To go back, choose your home folder again.
 
@@ -2862,19 +2862,19 @@ Troubleshooting
 
 Claude can’t see your calls
 
-Quit Claude completely (⌘Q), then open it again: it only picks up access to your calls at startup. If nothing changes, open Agents › Claude in Callrecorder and check that Agent access to your recordings is on.  An error during installation
+Quit Claude completely (⌘Q), then open it again: it only picks up access to your calls at startup. If nothing changes, open Agents › Claude in Earwall and check that Agent access to your recordings is on.  An error during installation
 
-Copy all the text from Terminal. Paste it into Claude or another agent: the installer explains each failure in French, and the agent will tell you what to do. Then run the same line again.  Update Callrecorder
+Copy all the text from Terminal. Paste it into Claude or another agent: the installer explains each failure in French, and the agent will tell you what to do. Then run the same line again.  Update Earwall
 
-Callrecorder offers you each new release. Update then appears in the window’s toolbar, and Settings carries an “Update” label in the menu bar panel. To check yourself, click the version at the bottom right of the window, then Check for updates. What changed in each release is in the release notes.
+Earwall offers you each new release. Update then appears in the window’s toolbar, and Settings carries an “Update” label in the menu bar panel. To check yourself, click the version at the bottom right of the window, then Check for updates. What changed in each release is in the release notes.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/technique/
+URL : https://earwall.gildas.fyi/en/technique/
 
 # Under the hood
 
-The models Callrecorder uses, the ones we watch, and our measurements. Nothing here announces a release.
+The models Earwall uses, the ones we watch, and our measurements. Nothing here announces a release.
 
 ## Models in use
 
@@ -3004,7 +3004,7 @@ Google speech recognition · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · Nemotro
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/confidentialite/
+URL : https://earwall.gildas.fyi/en/confidentialite/
 
 Skip to content
 
@@ -3014,11 +3014,11 @@ Remember to tell the people you talk to that you’re recording, and to follow t
 
 ## On your Mac
 
-Audio is recorded and transcribed on your Mac. Callrecorder keeps the transcript there, along with screenshots of the call window and the text they show. Once the recording is transcribed and reviewed, the original audio is erased and a lighter version stays for playback, except for recordings whose audio you keep. The audio then goes to the Trash after 7 days, a duration you can change in Local. If it’s set to “Forever”, the lighter version stays until you delete it. Everything else is kept until you delete it.
+Audio is recorded and transcribed on your Mac. Earwall keeps the transcript there, along with screenshots of the call window and the text they show. Once the recording is transcribed and reviewed, the original audio is erased and a lighter version stays for playback, except for recordings whose audio you keep. The audio then goes to the Trash after 7 days, a duration you can change in Local. If it’s set to “Forever”, the lighter version stays until you delete it. Everything else is kept until you delete it.
 
-Your voiceprint, learned from your notes and the calls you take with a headset, is used to recognize what you say. In the Callrecorder window, Permissions › Recognize my voice turns it off and erases it, except the copies kept in the folder of each recording where it recognized you. Other people’s voices are used to tell them apart during transcription: no voiceprint of theirs is kept.
+Your voiceprint, learned from your notes and the calls you take with a headset, is used to recognize what you say. In the Earwall window, Permissions › Recognize my voice turns it off and erases it, except the copies kept in the folder of each recording where it recognized you. Other people’s voices are used to tell them apart during transcription: no voiceprint of theirs is kept.
 
-Callrecorder only reads WhatsApp messages if you turn on Integrations › WhatsApp voice messages. It only takes the voice messages you send to yourself. macOS then asks you to allow access to WhatsApp’s data.
+Earwall only reads WhatsApp messages if you turn on Integrations › WhatsApp voice messages. It only takes the voice messages you send to yourself. macOS then asks you to allow access to WhatsApp’s data.
 
 ## On your Android phone
 
@@ -3038,23 +3038,23 @@ Send to Claude opens Claude, Cowork or ChatGPT with the chosen passage, the line
 
 ## Data sent to Gildas
 
-During installation, for three days at most, Callrecorder sends its activity log to Gildas Frémont by default to help fix problems: your name and folders are masked, and audio and transcripts are never part of it. This stops on its own after your first transcribed call. After that, Callrecorder sends the app and macOS version, a random ID and some figures each day: calls recorded, missed, transcribed and read, their length, how many per app. Never their content or their names. This data is kept for 90 days. You can turn it off in Permissions, the line “Send information to Gildas”.
+During installation, for three days at most, Earwall sends its activity log to Gildas Frémont by default to help fix problems: your name and folders are masked, and audio and transcripts are never part of it. This stops on its own after your first transcribed call. After that, Earwall sends the app and macOS version, a random ID and some figures each day: calls recorded, missed, transcribed and read, their length, how many per app. Never their content or their names. This data is kept for 90 days. You can turn it off in Permissions, the line “Send information to Gildas”.
 
-If you leave a message from this site, it’s sent to Gildas Frémont and stored privately on a server (Vercel, in Paris) until Gildas’s Callrecorder picks it up, then erased from the server. Only the text, its date and a hash of your IP address are kept; the hash is used to limit abuse. If you dictate your message, your browser has your voice transcribed by its own service (Google for Chrome, Microsoft for Edge, Apple for Safari): only the text is sent.
+If you leave a message from this site, it’s sent to Gildas Frémont and stored privately on a server (Vercel, in Paris) until Gildas’s Earwall picks it up, then erased from the server. Only the text, its date and a hash of your IP address are kept; the hash is used to limit abuse. If you dictate your message, your browser has your voice transcribed by its own service (Google for Chrome, Microsoft for Edge, Apple for Safari): only the text is sent.
 
 ## This site
 
 To know how many people visit and where they come from, this site counts its page views, without cookies: the page, the site you came from, and whether you copy the install line or open the message. Your visits for the day are recognized by a hash of your IP address and browser, which changes every day and is never kept: only the daily totals are, for 13 months.
 
-GitHub hosts this site and the app’s releases: it sees your IP address when you visit the site or when Callrecorder checks for an update. This site loads its fonts from Google Fonts: Google also receives your IP address. When needed, Callrecorder downloads its voice and transcription models from Hugging Face, which then sees your IP address.
+GitHub hosts this site and the app’s releases: it sees your IP address when you visit the site or when Earwall checks for an update. This site loads its fonts from Google Fonts: Google also receives your IP address. When needed, Earwall downloads its voice and transcription models from Hugging Face, which then sees your IP address.
 
 ## Publisher and terms of use
 
-Gildas Frémont publishes this site and Callrecorder, as an individual. To get in touch, leave a message at the bottom of this page. The site is hosted by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, +1 877 448 4820.
+Gildas Frémont publishes this site and Earwall, as an individual. To get in touch, leave a message at the bottom of this page. The site is hosted by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, +1 877 448 4820.
 
-Callrecorder is free. You can install it and use it, for yourself and for your work. The app, its code, its text and its images remain the property of Gildas Frémont: you may not copy, resell or decompile them, except where the law allows.
+Earwall is free. You can install it and use it, for yourself and for your work. The app, its code, its text and its images remain the property of Gildas Frémont: you may not copy, resell or decompile them, except where the law allows.
 
-Callrecorder is provided as is, without warranty. To the extent permitted by law, Gildas Frémont is not liable for a recording that is lost or poorly transcribed, or for how it is used. You decide what you record and remain responsible for it.
+Earwall is provided as is, without warranty. To the extent permitted by law, Gildas Frémont is not liable for a recording that is lost or poorly transcribed, or for how it is used. You decide what you record and remain responsible for it.
 
 © 2026 Gildas Frémont.
 
@@ -3062,11 +3062,11 @@ Updated November 20, 2026.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/
+URL : https://earwall.gildas.fyi/en/versions/
 
 # Releases
 
-Callrecorder offers you each new version. To check yourself: the version number, bottom right of the window › Check for Updates.
+Earwall offers you each new version. To check yourself: the version number, bottom right of the window › Check for Updates.
 
 Coming next: what the next version brings
 
@@ -3088,7 +3088,7 @@ A day’s Journal reads as lines, Listening is quicker to browse, and each recor
 
 0.30.0November 21, 2026Details
 
-Callrecorder installs from your AI, Claude, Claude Code or Codex, which does it with you, or entirely on the Mac, with nothing leaving it. What’s being recorded shows everywhere: in the list, in the toolbar and in the menu bar, which turns red. Settings are organized into Agents, Local and Integrations, and Local shows the space each retention period would take. Your agents find a passage said in other words, and the Mac recognizes a TV or radio by its sound. The window no longer freezes, and the app makes the Mac work four times less. With an Android phone, in beta, Continuous Listening takes its place in the sidebar.
+Earwall installs from your AI, Claude, Claude Code or Codex, which does it with you, or entirely on the Mac, with nothing leaving it. What’s being recorded shows everywhere: in the list, in the toolbar and in the menu bar, which turns red. Settings are organized into Agents, Local and Integrations, and Local shows the space each retention period would take. Your agents find a passage said in other words, and the Mac recognizes a TV or radio by its sound. The window no longer freezes, and the app makes the Mac work four times less. With an Android phone, in beta, Continuous Listening takes its place in the sidebar.
 
 0.29.1November 16, 2026
 
@@ -3096,11 +3096,11 @@ With “Delete manually,” every recording said its audio would go to the trash
 
 0.29.0November 16, 2026Details
 
-Callrecorder gets a new window: Recordings and Listening at the top (⌘1, ⌘2), Settings in the sidebar, and each recording opening over the list, with its player, its voices and its search. Two recordings of the same conversation merge into one, and Details (⌘I) shows everything the app knows about a recording. You can play a recording back up to twice as fast, and future updates will install without asking you anything. Fewer freezes, at launch and during use.
+Earwall gets a new window: Recordings and Listening at the top (⌘1, ⌘2), Settings in the sidebar, and each recording opening over the list, with its player, its voices and its search. Two recordings of the same conversation merge into one, and Details (⌘I) shows everything the app knows about a recording. You can play a recording back up to twice as fast, and future updates will install without asking you anything. Fewer freezes, at launch and during use.
 
 0.28.0November 10, 2026Details
 
-When someone asks not to be recorded, Callrecorder spots it: you see it in the list and at the top of the conversation, then confirm or dismiss it in Settings › Objections. A transcript can be exported as a PDF. The Mac warns you when its disk is filling up, and Settings › Storage shows where the space goes and what each action would free up. Quiet voices are transcribed better, and the Mac no longer transcribes anything during a recording. On the Mac and the phone alike, the interface was reviewed screen by screen. On the phone, Resume continues the same conversation.
+When someone asks not to be recorded, Earwall spots it: you see it in the list and at the top of the conversation, then confirm or dismiss it in Settings › Objections. A transcript can be exported as a PDF. The Mac warns you when its disk is filling up, and Settings › Storage shows where the space goes and what each action would free up. Quiet voices are transcribed better, and the Mac no longer transcribes anything during a recording. On the Mac and the phone alike, the interface was reviewed screen by screen. On the phone, Resume continues the same conversation.
 
 0.27.0November 10, 2026Details
 
@@ -3132,7 +3132,7 @@ Claude’s review no longer stops partway on accented names. Installation no lon
 
 0.20.0November 5, 2026Details
 
-Callrecorder no longer records Android calls: the phone had to stay plugged into the Mac, which doesn’t hold up over a normal day. An Android app is being prepared in beta. Android calls already recorded stay in your memory, and iPhone calls don’t change.
+Earwall no longer records Android calls: the phone had to stay plugged into the Mac, which doesn’t hold up over a normal day. An Android app is being prepared in beta. Android calls already recorded stay in your memory, and iPhone calls don’t change.
 
 0.19.0November 4, 2026
 
@@ -3176,7 +3176,7 @@ Updates are now in Settings › General: the installed version, Check for Update
 
 0.10.0October 30, 2026
 
-In meetings, each voice now has its own name and color: “Voice 1,” “Voice 2”… Callrecorder tells them apart by where the sound comes from. Your calls can also be stored in a folder of your choice, Google Drive or iCloud for example: Settings › General › Calls folder › Change…
+In meetings, each voice now has its own name and color: “Voice 1,” “Voice 2”… Earwall tells them apart by where the sound comes from. Your calls can also be stored in a folder of your choice, Google Drive or iCloud for example: Settings › General › Calls folder › Change…
 
 0.9.0October 29, 2026
 
@@ -3224,7 +3224,7 @@ Android calls: the other person’s number and name, found even when the phone i
 
 0.5.0October 26, 2026
 
-Callrecorder records calls from the iPhone (the Mac’s Phone app) and from Pixels connected over USB. Fast transcription with Apple’s speech recognition on macOS 26, or max quality with Whisper, fed with the words read on screen.
+Earwall records calls from the iPhone (the Mac’s Phone app) and from Pixels connected over USB. Fast transcription with Apple’s speech recognition on macOS 26, or max quality with Whisper, fed with the words read on screen.
 
 0.4.0October 25, 2026
 
@@ -3248,7 +3248,7 @@ Reliable relaunch after granting screen access.
 
 0.3.1October 24, 2026
 
-Callrecorder also records Slack, Webex and Loom calls.
+Earwall also records Slack, Webex and Loom calls.
 
 0.3.0October 24, 2026
 
@@ -3256,7 +3256,7 @@ First public version: automatic recording, transcription on the Mac, setup assis
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/a-venir/
+URL : https://earwall.gildas.fyi/en/versions/a-venir/
 
 Not released yet
 
@@ -3726,7 +3726,7 @@ As of December 2, 2026
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.33.0/
+URL : https://earwall.gildas.fyi/en/versions/0.33.0/
 
 # Version 0.33.0
 
@@ -3768,7 +3768,7 @@ A search, with the matching passages under each recording
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.32.1/
+URL : https://earwall.gildas.fyi/en/versions/0.32.1/
 
 # Version 0.32.1
 
@@ -3796,7 +3796,7 @@ Search results, with the feed’s card and the words highlighted
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.32.0/
+URL : https://earwall.gildas.fyi/en/versions/0.32.0/
 
 # Version 0.32.0
 
@@ -3826,7 +3826,7 @@ After“Mac” brings together everything about this Mac, with tabs at the top: 
 
 BeforeA settings page, with a sentence of explanation under each option.
 
-AfterA discreet button at the bottom of the sidebar opens a menu of checkmarks, as in other apps: Notifications, Show in menu bar, Floating window while recording, Share usage statistics. If Callrecorder no longer opens at login, a line at the top of the menu says so, and fixes it.
+AfterA discreet button at the bottom of the sidebar opens a menu of checkmarks, as in other apps: Notifications, Show in menu bar, Floating window while recording, Share usage statistics. If Earwall no longer opens at login, a line at the top of the menu says so, and fixes it.
 
 ### The ⋯ menus, one design
 
@@ -3878,7 +3878,7 @@ The Mac page and its tabs at the top
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.31.0/
+URL : https://earwall.gildas.fyi/en/versions/0.31.0/
 
 # Version 0.31.0
 
@@ -3968,11 +3968,11 @@ AfterA setting, off by default, in each phone’s ⋯ menu, that asks you to con
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.30.0/
+URL : https://earwall.gildas.fyi/en/versions/0.30.0/
 
 # Version 0.30.0
 
-Callrecorder installs from your AI, or entirely on your Mac. Whatever is recording shows everywhere: in the list, the toolbar and the menu bar. Settings fit on three pages, Agents, Local and Integrations, the window no longer freezes, and your agents find a passage even when it’s phrased differently. With an Android phone, still in beta, Continuous Listening gets its place in the sidebar: a preview of what Callrecorder wants to become, a memory of your whole day.
+Earwall installs from your AI, or entirely on your Mac. Whatever is recording shows everywhere: in the list, the toolbar and the menu bar. Settings fit on three pages, Agents, Local and Integrations, the window no longer freezes, and your agents find a passage even when it’s phrased differently. With an Android phone, still in beta, Continuous Listening gets its place in the sidebar: a preview of what Earwall wants to become, a memory of your whole day.
 
 ## Ready for the next version
 
@@ -3980,7 +3980,7 @@ Callrecorder installs from your AI, or entirely on your Mac. Whatever is recordi
 
 BeforeA line to paste into Terminal, which asked for permissions one at a time. Claude didn’t connect if its app was open.
 
-AfterYou paste a sentence into your AI, Claude, Claude Code or Codex, and it installs Callrecorder with you. The app opens and asks for the microphone, app audio, then the screen on its own. Agents are connected right away, and the Claude app quits and reopens by itself. With “Everything on my Mac”, nothing leaves your Mac from the first launch: no AI is connected, and technical figures are only sent if you check the box.
+AfterYou paste a sentence into your AI, Claude, Claude Code or Codex, and it installs Earwall with you. The app opens and asks for the microphone, app audio, then the screen on its own. Agents are connected right away, and the Claude app quits and reopens by itself. With “Everything on my Mac”, nothing leaves your Mac from the first launch: no AI is connected, and technical figures are only sent if you check the box.
 
 ### A shorter sidebar
 
@@ -4026,7 +4026,7 @@ BeforeRecordings and Listening were picked at the top of the window, and phones 
 
 AfterContinuous Listening is a sidebar item, under Recordings (⌘2). At the top, one tab per device: All, this Mac, then each phone. For a phone, Listen turns it on or off, and a line under the tabs only shows up when something’s wrong.
 
-Listening comes from an Android phone for now, tested on a Pixel 7: it’s a beta that shows where Callrecorder is headed. Without a phone, the page says nothing is listening and offers to add one. Listening through the Mac’s microphone will come later.
+Listening comes from an Android phone for now, tested on a Pixel 7: it’s a beta that shows where Earwall is headed. Without a phone, the page says nothing is listening and offers to add one. Listening through the Mac’s microphone will come later.
 
 ### One Android phone call, one recording
 
@@ -4166,11 +4166,11 @@ Notes (image from the site)
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.29.0/
+URL : https://earwall.gildas.fyi/en/versions/0.29.0/
 
 # Version 0.29.0
 
-Callrecorder gets a new window: Recordings and Listening at the top, Settings in the sidebar, and each recording opening over the list. Two recordings of the same conversation can be merged into one, and Details shows everything the app knows about a conversation. Updates will then arrive without asking you anything, and you can play a conversation back up to twice as fast.
+Earwall gets a new window: Recordings and Listening at the top, Settings in the sidebar, and each recording opening over the list. Two recordings of the same conversation can be merged into one, and Details shows everything the app knows about a conversation. Updates will then arrive without asking you anything, and you can play a conversation back up to twice as fast.
 
 ## Ready for the next version
 
@@ -4342,7 +4342,7 @@ Playback speed
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.28.0/
+URL : https://earwall.gildas.fyi/en/versions/0.28.0/
 
 # Version 0.28.0
 
@@ -4386,7 +4386,7 @@ AfterNothing is transcribed during a recording. The rest of the time, background
 
 ### Windows where they belong
 
-Callrecorder’s window opens with its own menu and its place in the Dock and ⌘Tab, instead of looking like it sits on top of the previous app. The system calls it Callrecorder everywhere.
+Earwall’s window opens with its own menu and its place in the Dock and ⌘Tab, instead of looking like it sits on top of the previous app. The system calls it Earwall everywhere.
 
 ### An interface reworked screen by screen
 
@@ -4506,7 +4506,7 @@ Settings, at double text size
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.27.0/
+URL : https://earwall.gildas.fyi/en/versions/0.27.0/
 
 # Version 0.27.0
 
@@ -4624,7 +4624,7 @@ Home, during playback
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.26.0/
+URL : https://earwall.gildas.fyi/en/versions/0.26.0/
 
 # Version 0.26.0
 
@@ -4714,7 +4714,7 @@ Frequently asked questions, in Settings
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.25.0/
+URL : https://earwall.gildas.fyi/en/versions/0.25.0/
 
 # Version 0.25.0
 
@@ -4768,13 +4768,13 @@ None of this shows on screen. Here’s what it changes, with examples.
 
 ### Another Mac can no longer take your phone without asking you
 
-A Callrecorder code links your phone to a Mac. Until now, a code from elsewhere, shown on a screen during a meeting or received in a link, was enough to send your next recordings to that Mac, without a word. Now the phone asks you first, naming both Macs; until you answer, it stays linked to yours. The first code from your own Mac, on your network, still links without asking.
+A Earwall code links your phone to a Mac. Until now, a code from elsewhere, shown on a screen during a meeting or received in a link, was enough to send your next recordings to that Mac, without a word. Now the phone asks you first, naming both Macs; until you answer, it stays linked to yours. The first code from your own Mac, on your network, still links without asking.
 
 And a device pretending to be your Mac, on a café’s Wi-Fi for example, can no longer ask the phone for anything: not start a recording, not change a setting, not read a conversation. The phone first waits for proof that it really is your Mac. Such a device also can’t cut it off from your Mac by claiming not to know it: the phone keeps its link and finds your Mac again as soon as it’s there.
 
 ### Switch phones without taking the key
 
-When you move to a new phone, Android copies your apps and their data over. Callrecorder now leaves behind the key that links the phone to your Mac, and the voiceprints. The new phone links once with the Mac’s code; whatever hadn’t gone to the Mac yet follows it. The Google backup now only keeps the pill’s position on screen: not your conversations, not your calendar, not the voices of the people talking to you.
+When you move to a new phone, Android copies your apps and their data over. Earwall now leaves behind the key that links the phone to your Mac, and the voiceprints. The new phone links once with the Mac’s code; whatever hadn’t gone to the Mac yet follows it. The Google backup now only keeps the pill’s position on screen: not your conversations, not your calendar, not the voices of the people talking to you.
 
 ### Claude now reads only the conversation it reviews
 
@@ -4840,11 +4840,11 @@ A meeting (image from the site)
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.24.0/
+URL : https://earwall.gildas.fyi/en/versions/0.24.0/
 
 # Version 0.24.0
 
-With 0.24.0, Android phones are open to everyone, in beta: the app records your meetings and calls, then sends them to the Mac. Callrecorder also gets a new icon, and a crash no longer loses a recording.
+With 0.24.0, Android phones are open to everyone, in beta: the app records your meetings and calls, then sends them to the Mac. Earwall also gets a new icon, and a crash no longer loses a recording.
 
 ## Android phones
 
@@ -4878,7 +4878,7 @@ Setup
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.23.0/
+URL : https://earwall.gildas.fyi/en/versions/0.23.0/
 
 # Version 0.23.0
 
@@ -4924,7 +4924,7 @@ A conversation in progress
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.22.0/
+URL : https://earwall.gildas.fyi/en/versions/0.22.0/
 
 # Version 0.22.0
 
@@ -4978,7 +4978,7 @@ Settings
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.21.0/
+URL : https://earwall.gildas.fyi/en/versions/0.21.0/
 
 # Version 0.21.0
 
@@ -5012,7 +5012,7 @@ In a group, older conversations stack by month. The thumbnails behind no longer 
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/versions/0.20.0/
+URL : https://earwall.gildas.fyi/en/versions/0.20.0/
 
 # Version 0.20.0
 
@@ -5048,36 +5048,36 @@ If the file that sorts your conversations into groups became unreadable, the gro
 
 ---
 
-URL : https://callrecorder.gildas.fyi/agents.md
+URL : https://earwall.gildas.fyi/agents.md
 
-# Installer Callrecorder, pour l'agent qui aide
+# Installer Earwall, pour l'agent qui aide
 
 Tu es l'agent dans lequel la personne a collé le message du site. Fais le moins d'opérations possible pour elle, et dis-lui clairement ce qui va se passer.
 
-1. **Dis d'abord si tu pourras lire sa mémoire.** Callrecorder la donne aux agents qui tournent sur ce Mac : Claude (l'app), Claude Code, Codex. Dans un navigateur, tu ne le peux pas : dis-lui d'ouvrir ton app, ou l'un de ceux-là.
+1. **Dis d'abord si tu pourras lire sa mémoire.** Earwall la donne aux agents qui tournent sur ce Mac : Claude (l'app), Claude Code, Codex. Dans un navigateur, tu ne le peux pas : dis-lui d'ouvrir ton app, ou l'un de ceux-là.
 2. **Vérifie le Mac** : puce Apple (`uname -m` = `arm64`), macOS 15 ou plus récent.
 3. **Installe.** Si tu as un shell, lance la ligne toi-même ; sinon, donne-la à coller dans le Terminal (⌘ Espace, « Terminal », Entrée) :
 
    `curl -fsSL https://github.com/gildasfremont/callrecorder/releases/latest/download/install.sh | zsh`
 
-4. **Passe la main à l'app.** Lancée par toi, l'installation ouvre Callrecorder devant la personne, qui demande le micro, le son des apps, puis l'écran (facultatif). La personne clique sur Autoriser ; pour l'écran, macOS lui demande aussi Touch ID ou son mot de passe, préviens-la. Toi, tu ne touches pas aux réglages de macOS. Collée dans le Terminal, c'est le Terminal qui la guide, et rien n'est relié : à la fin, Callrecorder ouvre Réglages › Agents, où la personne te relie.
-5. **Dis comment te retrouver.** Ton accès arrive au prochain lancement : Claude Code et Codex voient Callrecorder dans une nouvelle conversation. L'app Claude, elle, se ferme et se rouvre toute seule une fois les autorisations données : préviens la personne avant, cette conversation-ci sera coupée. Si tu ne le vois pas, la personne te relie dans Callrecorder, Réglages › Agents. Après son prochain appel, elle peut t'écrire : « Résume ma dernière conversation ».
+4. **Passe la main à l'app.** Lancée par toi, l'installation ouvre Earwall devant la personne, qui demande le micro, le son des apps, puis l'écran (facultatif). La personne clique sur Autoriser ; pour l'écran, macOS lui demande aussi Touch ID ou son mot de passe, préviens-la. Toi, tu ne touches pas aux réglages de macOS. Collée dans le Terminal, c'est le Terminal qui la guide, et rien n'est relié : à la fin, Earwall ouvre Réglages › Agents, où la personne te relie.
+5. **Dis comment te retrouver.** Ton accès arrive au prochain lancement : Claude Code et Codex voient Earwall dans une nouvelle conversation. L'app Claude, elle, se ferme et se rouvre toute seule une fois les autorisations données : préviens la personne avant, cette conversation-ci sera coupée. Si tu ne le vois pas, la personne te relie dans Earwall, Réglages › Agents. Après son prochain appel, elle peut t'écrire : « Résume ma dernière conversation ».
 6. **Un souci ?** Demande le texte de l'erreur (Terminal ou app). Il ne contient que du technique.
 
 ---
 
-URL : https://callrecorder.gildas.fyi/en/agents.md
+URL : https://earwall.gildas.fyi/en/agents.md
 
-# Installing Callrecorder, for the agent helping
+# Installing Earwall, for the agent helping
 
 You are the agent this person pasted the site’s message into. Do as much as you can for them, and tell them clearly what is about to happen.
 
-1. **First, say whether you’ll be able to read their memory.** Callrecorder gives it to agents running on this Mac: Claude (the app), Claude Code, Codex. In a browser, you can’t: tell them to open your app, or one of those.
+1. **First, say whether you’ll be able to read their memory.** Earwall gives it to agents running on this Mac: Claude (the app), Claude Code, Codex. In a browser, you can’t: tell them to open your app, or one of those.
 2. **Check the Mac**: Apple silicon (`uname -m` = `arm64`), macOS 15 or later.
 3. **Install.** If you have a shell, run the line yourself; otherwise, give it to them to paste into Terminal (⌘ Space, “Terminal”, Return):
 
    `curl -fsSL https://github.com/gildasfremont/callrecorder/releases/latest/download/install.sh | CALLRECORDER_LANG=en zsh`
 
-4. **Hand over to the app.** When you run it, the installer opens Callrecorder in front of the person, and it asks for the microphone, app audio, then the screen (optional). The person clicks Allow; for the screen, macOS also asks for Touch ID or their password, so warn them. You don’t touch macOS settings. Pasted into Terminal, Terminal guides them and nothing gets connected: at the end, Callrecorder opens Settings › Agents, where the person connects you.
-5. **Tell them how to find you again.** Your access arrives on next launch: Claude Code and Codex see Callrecorder in a new conversation. The Claude app quits and reopens on its own once permissions are granted: warn the person first, this conversation will be cut off. If you don’t see it, the person connects you in Callrecorder, Settings › Agents. After their next call, they can write to you: “Summarize my last conversation”.
+4. **Hand over to the app.** When you run it, the installer opens Earwall in front of the person, and it asks for the microphone, app audio, then the screen (optional). The person clicks Allow; for the screen, macOS also asks for Touch ID or their password, so warn them. You don’t touch macOS settings. Pasted into Terminal, Terminal guides them and nothing gets connected: at the end, Earwall opens Settings › Agents, where the person connects you.
+5. **Tell them how to find you again.** Your access arrives on next launch: Claude Code and Codex see Earwall in a new conversation. The Claude app quits and reopens on its own once permissions are granted: warn the person first, this conversation will be cut off. If you don’t see it, the person connects you in Earwall, Settings › Agents. After their next call, they can write to you: “Summarize my last conversation”.
 6. **A problem?** Ask for the error text (Terminal or app). It only contains technical details.

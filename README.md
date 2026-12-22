@@ -1,6 +1,6 @@
-# Callrecorder · le site public
+# Earwall · le site public
 
-Le site de [callrecorder.gildas.fyi](https://callrecorder.gildas.fyi), servi par GitHub Pages depuis `main`. Il est en français à la racine et en anglais sous `/en/`, au même chemin (`/guides/` ↔ `/en/guides/`). Chaque page porte un lien de langue dans sa barre du haut et ses liens `hreflang` ; à la première visite, `langue.js` propose la langue du navigateur, puis garde le choix.
+Le site de [earwall.gildas.fyi](https://earwall.gildas.fyi), servi par GitHub Pages depuis `main`. Il est en français à la racine et en anglais sous `/en/`, au même chemin (`/guides/` ↔ `/en/guides/`). Chaque page porte un lien de langue dans sa barre du haut et ses liens `hreflang` ; à la première visite, `langue.js` propose la langue du navigateur, puis garde le choix.
 
 ## La langue de l’app vient de la ligne d’installation
 
