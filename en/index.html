@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=aelrw&display=swap">
-<link rel="stylesheet" href="/style.css?v=153">
+<link rel="stylesheet" href="/style.css?v=154">
 <script src="/langue.js?v=1"></script>
 </head>
 <body>
@@ -62,7 +62,7 @@
   </div>
 
   <div class="stage">
-    <img class="decoupe" id="appels" srcset="/img/appels-1280w.webp?v=3 1280w, /img/appels.webp?v=3 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="/img/appels.webp?v=3" width="2560" height="1582" alt="The Earwall window with a CFO’s October calls: over the list, the budget review on Teams with Sophie, Karim and Julie, with screenshots from the video call, everyone’s timestamped lines and the player at the bottom.">
+    <img class="decoupe" id="appels" srcset="/img/appels-1280w.webp?v=5 1280w, /img/appels.webp?v=5 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="/img/appels.webp?v=5" width="2560" height="1582" alt="The Earwall window with a CFO’s October calls: over the list, the budget review on Teams with Sophie, Karim and Julie, with screenshots from the video call, everyone’s timestamped lines and the player at the bottom.">
     <img class="pixel" data-tab="appel" srcset="/img/pixel-7-300w.webp 300w, /img/pixel-7.webp?v=3 600w" sizes="(max-width: 1080px) 23vw, 241px" src="/img/pixel-7.webp?v=3" width="600" height="1270" alt="In front, a Google Pixel 7 open on the Earwall app: the same list, from the October 31 budget review to Caisse Régionale Sud, with a WhatsApp call and two phone calls.">
     <img class="pixel" data-tab="reunion" hidden srcset="/img/pixel-7-reunion-300w.webp 300w, /img/pixel-7-reunion.webp 600w" sizes="(max-width: 1080px) 23vw, 241px" src="/img/pixel-7-reunion.webp" width="600" height="1270" alt="In front, a Google Pixel 7 that recorded the monthly review in the room, open on its lines: you, Voice 1 and Voice 2.">
     <div class="claude" data-tab="appel" role="img" aria-label="On top, a conversation with Claude: before the board meeting, the user asks what the banks really said on the phone about the credit line. Claude reads the budget review and four calls with the banks: two are renewing, on different terms; the third won’t decide before December.">
@@ -370,11 +370,11 @@
     const img = document.getElementById("appels");
     const alts = {
       appel: img.alt,
-      reunion: "The Earwall window: the monthly review with a carrier, recorded in the room, open over the list; its transcript alternates “Me”, “Voice\u00a01” and “Voice\u00a02”, each in its own color."
+      reunion: "The Earwall window: the monthly review with a carrier, recorded in the room, open over the list; its transcript alternates “Me”, “Voice\u00a01” and “Voice\u00a02”."
     };
-    const srcs = { appel: "/img/appels.webp?v=3", reunion: "/img/appels-reunion.webp?v=4" };
+    const srcs = { appel: "/img/appels.webp?v=5", reunion: "/img/appels-reunion.webp?v=4" };
     // La variante réduite pour les petits écrans (scripts/images.py).
-    const small = { appel: "/img/appels-1280w.webp?v=3", reunion: "/img/appels-reunion-1280w.webp?v=4" };
+    const small = { appel: "/img/appels-1280w.webp?v=5", reunion: "/img/appels-reunion-1280w.webp?v=4" };
     const set = tab => small[tab] + " 1280w, " + srcs[tab] + " 2560w";
     Object.keys(srcs).forEach(tab => { const i = new Image(); i.sizes = img.sizes; i.srcset = set(tab); i.src = srcs[tab]; });
     document.querySelectorAll(".tabs:not(.install-tabs) button").forEach(button => button.addEventListener("click", () => {

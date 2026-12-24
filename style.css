@@ -556,7 +556,7 @@ footer .links a { color: var(--text); }
   .with-toc .col { margin: 0; }
   .with-toc .feature figure { margin-left: 0; }
 }
-html { scroll-padding-top: 24px; }
+html { scroll-padding-top: 80px; }  /* la barre, 56, reste en haut de la page */
 
 /* La barre du haut se cache quand on descend et revient dès qu'on remonte (nav.js). Son fond couvre toute la largeur. */
 .nav {

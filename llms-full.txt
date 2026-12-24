@@ -216,7 +216,7 @@ Enregistrer une réunion en face à face
 
 Posez le Mac sur la table, entre vous. Cliquez sur Enregistrer, en haut à droite de la fenêtre (⌘N), ou sur l’icône d’Earwall dans la barre des menus, puis sur Enregistrer une réunion. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur Arrêter l’enregistrement (⌘N). La transcription suit.
 
-Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois qu’Earwall l’a apprise à partir de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Enregistrer une note
+Chaque voix reçoit un numéro, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois qu’Earwall l’a apprise à partir de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Enregistrer une note
 
 Pour garder une idée, choisissez Prendre une note (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur Enregistrer. Le même geste la termine. La note est transcrite et rejoint vos enregistrements.  Capturer l’écran pendant un appel
 
@@ -258,7 +258,7 @@ Le temps de la recherche, la barre latérale devient la liste des filtres : une 
 
 Dans un enregistrement ouvert, la loupe (⌥⌘F) cherche dans son seul texte : Entrée ou ⌘G passent au mot suivant, ⇧⌘G au précédent.    Écouter une seule voix, nommer une voix
 
-Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Son bouton permet de n’entendre qu’elle.
+Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec son nom et son temps de parole. Son bouton permet de n’entendre qu’elle.
 
 Pour nommer une voix, cliquez sur son nom, dans cette ligne ou dans la transcription, puis tapez son vrai nom. Pour une voix de télévision ou de radio, choisissez C’est un média.   Envoyer un passage à Claude ou le corriger
 
@@ -2678,7 +2678,7 @@ Open the Earwall window
 
 Click the Earwall icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window › Conversations (⌘0) opens it too.
 
-At the top of the sidebar are Search, Recordings (⌘1), Listening journal (⌘2), Contacts, Privacy, Agents and Mac. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
+At the top of the sidebar are Search, Recordings (⌘1), Listening log (⌘2), Contacts, Privacy, Agents and Mac. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
 
 - If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Let Claude read your recordings. Claude Code and Codex (in beta) each have their own page, with the same setting.
 
@@ -2712,7 +2712,7 @@ Record an in-person meeting
 
 Put the Mac on the table, between you. Click Record, at the top right of the window (⌘N), or click the Earwall icon in the menu bar, then Record a meeting. During the meeting, the recorder takes the button’s place, with the elapsed time, the sound level, capture, pause and stop. To finish, click Stop recording (⌘N). The transcript follows.
 
-Each voice gets a number and a color: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your headset calls. To give a voice its real name, click its name in the transcript.   Record a note
+Each voice gets a number: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your headset calls. To give a voice its real name, click its name in the transcript.   Record a note
 
 To keep an idea, choose Take a note (⇧⌘N) from the File menu, or right-click Record. The same gesture ends it. The note is transcribed and joins your recordings.  Capture the screen during a call
 
@@ -2754,7 +2754,7 @@ While you search, the sidebar becomes the list of filters: a time period, Calls,
 
 In an open recording, the magnifying glass (⌥⌘F) searches its text only: Return or ⌘G goes to the next match, ⇧⌘G to the previous one.    Listen to a single voice, name a voice
 
-In an open recording, click Voices, at the end of the player. Each voice has its own line, with its color, its name and its speaking time, and the waveform takes the color of whoever is speaking. Its button lets you hear that voice alone.
+In an open recording, click Voices, at the end of the player. Each voice has its own line, with its name and its speaking time. Its button lets you hear that voice alone.
 
 To name a voice, click its name, in that line or in the transcript, then type its real name. For a TV or radio voice, choose It’s media.   Send a passage to Claude or correct it
 
