@@ -372,9 +372,9 @@
       appel: img.alt,
       reunion: "The Earwall window: the monthly review with a carrier, recorded in the room, open over the list; its transcript alternates “Me”, “Voice\u00a01” and “Voice\u00a02”."
     };
-    const srcs = { appel: "/img/appels.webp?v=5", reunion: "/img/appels-reunion.webp?v=4" };
+    const srcs = { appel: "/img/appels.webp?v=5", reunion: "/img/appels-reunion.webp?v=5" };
     // La variante réduite pour les petits écrans (scripts/images.py).
-    const small = { appel: "/img/appels-1280w.webp?v=5", reunion: "/img/appels-reunion-1280w.webp?v=4" };
+    const small = { appel: "/img/appels-1280w.webp?v=5", reunion: "/img/appels-reunion-1280w.webp?v=5" };
     const set = tab => small[tab] + " 1280w, " + srcs[tab] + " 2560w";
     Object.keys(srcs).forEach(tab => { const i = new Image(); i.sizes = img.sizes; i.srcset = set(tab); i.src = srcs[tab]; });
     document.querySelectorAll(".tabs:not(.install-tabs) button").forEach(button => button.addEventListener("click", () => {
