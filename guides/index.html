@@ -61,22 +61,22 @@
         <details class="row" id="fenetre"><summary>Ouvrir la fenêtre d’Earwall</summary><div class="answer">
           <p>Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour&nbsp;: cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre&nbsp;› <b>Enregistrements</b> (⌘0) l’ouvre aussi.</p>
           <p>En haut de la barre latérale se trouvent <b>Rechercher</b>, <b>Enregistrements</b> (⌘1), <b>Journal des écoutes</b> (⌘2), <b>Contacts</b>, <b>Vie privée</b>, <b>Agents</b> et <b>Mac</b>. En bas, <b>Paramètres</b>. En tête des pages, un onglet par appareil&nbsp;: <b>Tous</b>, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre <b>État</b> et recherche les mises à jour.</p>
-          <img class="decoupe" srcset="../img/fenetre/liste-1280w.webp?v=5 1280w, ../img/fenetre/liste.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/liste.webp?v=5" width="2560" height="1582" loading="lazy" alt="La fenêtre d’Earwall. À gauche, Rechercher, Enregistrements, Journal des écoutes, Contacts, Vie privée, Agents et Mac, puis Paramètres en bas. À droite, les enregistrements d’un directeur financier, par jour&nbsp;: l’heure et la durée, le titre, l’app et les gens, les captures de la visio.">
+          <img class="decoupe" srcset="../img/fenetre/liste-1280w.webp?v=6 1280w, ../img/fenetre/liste.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/liste.webp?v=6" width="2560" height="1582" loading="lazy" alt="La fenêtre d’Earwall. À gauche, Rechercher, Enregistrements, Journal des écoutes, Contacts, Vie privée, Agents et Mac, puis Paramètres en bas. À droite, les enregistrements d’un directeur financier, par jour&nbsp;: l’heure et la durée, le titre, l’app et les gens, les captures de la visio.">
         </div></details>
         <details class="row" id="claude"><summary>Donner à Claude l’accès à vos enregistrements</summary><div class="answer">
           <ol>
-            <li>Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Claude</b>. Activez <b>Laisser Claude lire vos enregistrements</b>. Claude Code et Codex (en bêta) ont chacun leur page, avec le même réglage.</li>
+            <li>Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis activez l’interrupteur de <b>Claude</b>. Claude Code et Codex (en bêta) ont chacun le leur.</li>
             <li>Quittez Claude, puis relancez-le.</li>
             <li>Demandez-lui par exemple&nbsp;: «&nbsp;Qu’est-ce que j’ai promis à Paul jeudi&nbsp;?&nbsp;»</li>
           </ol>
-          <img class="decoupe extrait" src="../img/fenetre/agents.webp?v=2" width="1408" height="422" loading="lazy" alt="Agents&nbsp;: Claude, Claude Code, Codex et Autre agent, chacun avec son état, relié ou non.">
+          <img class="decoupe extrait" src="../img/fenetre/agents.webp?v=6" width="1440" height="580" loading="lazy" alt="Agents&nbsp;: Claude, Claude Code et Codex, chacun avec son interrupteur allumé et chez qui part ce qu’il lit, puis Ajouter un agent. Claude Code relit chaque enregistrement.">
         </div></details>
         <details class="row" id="autre-assistant"><summary>Relier vos enregistrements à un autre agent IA</summary><div class="answer">
           <p>Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Earwall est un serveur MCP local&nbsp;: Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.</p>
           <ol>
-            <li>Dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Autre agent</b>.</li>
-            <li>Si l’agent sait modifier lui-même sa configuration, comme Cursor en mode agent, cliquez sur <b>Copier la consigne</b>. Collez-la-lui dans une conversation.</li>
-            <li>Sinon, cliquez sur <b>Copier la configuration MCP</b>. Collez-la dans le fichier de configuration de l’agent, par exemple <code>~/.cursor/mcp.json</code> ou <code>~/.gemini/settings.json</code>.</li>
+            <li>Dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis cliquez sur <b>Ajouter un agent</b>.</li>
+            <li>En face d’<b>Un autre agent</b>, cliquez sur <b>Copier la configuration</b>.</li>
+            <li>Collez-la dans le fichier de configuration de l’agent, par exemple <code>~/.cursor/mcp.json</code> ou <code>~/.gemini/settings.json</code>. Si l’agent sait modifier ce fichier lui-même, comme Cursor en mode agent, collez-la-lui dans une conversation en lui demandant de l’ajouter.</li>
             <li>Redémarrez l’agent, puis demandez-lui&nbsp;: «&nbsp;Liste mes derniers appels&nbsp;».</li>
           </ol>
           <p>La configuration tient en trois lignes&nbsp;: un serveur nommé <code>calls</code>, la commande <code>/Applications/CallRecorder.app/Contents/MacOS/CallRecorder</code> et l’argument <code>mcp</code>.</p>
@@ -97,7 +97,7 @@
         <details class="row" id="reunion"><summary>Enregistrer une réunion en face à face</summary><div class="answer">
           <p>Posez le Mac sur la table, entre vous. Cliquez sur <b>Enregistrer</b>, en haut à droite de la fenêtre (⌘N), ou sur l’icône d’Earwall dans la barre des menus, puis sur <b>Enregistrer une réunion</b>. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur <b>Arrêter l’enregistrement</b> (⌘N). La transcription suit.</p>
           <p>Chaque voix reçoit un numéro, «&nbsp;Voix 1&nbsp;», «&nbsp;Voix 2&nbsp;»… La vôtre devient «&nbsp;Moi&nbsp;» une fois qu’Earwall l’a apprise à partir de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.</p>
-          <img class="decoupe" srcset="../img/fenetre/enregistrement-1280w.webp?v=5 1280w, ../img/fenetre/enregistrement.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/enregistrement.webp?v=5" width="2560" height="1582" loading="lazy" alt="Une réunion en cours&nbsp;: en haut à droite, l’enregistreur remplace Enregistrer, avec le point rouge, le temps écoulé, la pause et l’arrêt. La réunion est en tête de la liste du jour, avec son temps.">
+          <img class="decoupe" srcset="../img/fenetre/enregistrement-1280w.webp?v=6 1280w, ../img/fenetre/enregistrement.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/enregistrement.webp?v=6" width="2560" height="1582" loading="lazy" alt="Une réunion en cours&nbsp;: en haut à droite, l’enregistreur remplace Enregistrer, avec le point rouge, le temps écoulé, la pause et l’arrêt. La réunion est en tête de la liste du jour, avec son temps.">
         </div></details>
         <details class="row" id="note-vocale"><summary>Enregistrer une note</summary><div class="answer">
           <p>Pour garder une idée, choisissez <b>Prendre une note</b> (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur <b>Enregistrer</b>. Le même geste la termine. La note est transcrite et rejoint vos enregistrements.</p>
@@ -139,7 +139,7 @@
           <p>Le temps de la recherche, la barre latérale devient la liste des filtres&nbsp;: une période, <b>Appels</b>, <b>Réunions</b>, <b>Notes</b>, <b>Personnes</b>, puis vos groupes. Si aucun filtre n’est allumé, tout s’affiche.</p>
           <p>Dans un enregistrement ouvert, la loupe (⌥⌘F) cherche dans son seul texte&nbsp;: Entrée ou ⌘G passent au mot suivant, ⇧⌘G au précédent.</p>
           <img class="decoupe" srcset="../img/fenetre/recherche-1280w.webp?v=5 1280w, ../img/fenetre/recherche.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/recherche.webp?v=5" width="2560" height="1582" loading="lazy" alt="La recherche «&nbsp;banque&nbsp;». La barre latérale montre les filtres Appels, Réunions, Notes et Personnes, puis les groupes. La page liste cinq enregistrements, les quatre appels avec une banque puis la revue budgétaire, où le mot est surligné dans une réplique.">
-          <img class="decoupe" srcset="../img/fenetre/dedans-1280w.webp?v=2 1280w, ../img/fenetre/dedans.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/dedans.webp?v=2" width="2560" height="1582" loading="lazy" alt="La revue budgétaire ouverte, avec une recherche dans son texte&nbsp;: «&nbsp;crédit&nbsp;» est surligné dans la première réplique, et le champ, en haut, dit «&nbsp;1 sur 2 répliques&nbsp;».">
+          <img class="decoupe" srcset="../img/fenetre/dedans-1280w.webp?v=6 1280w, ../img/fenetre/dedans.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/dedans.webp?v=6" width="2560" height="1582" loading="lazy" alt="La revue budgétaire ouverte, avec une recherche dans son texte&nbsp;: «&nbsp;crédit&nbsp;» est surligné dans la première réplique, et le champ, en haut, dit «&nbsp;1 sur 2 répliques&nbsp;».">
         </div></details>
         <details class="row" id="voix"><summary>Écouter une seule voix, nommer une voix</summary><div class="answer">
           <p>Dans un enregistrement ouvert, cliquez sur <b>Voix</b>, au bout du lecteur. Chaque voix a sa ligne, avec son nom et son temps de parole. Son bouton permet de n’entendre qu’elle.</p>
@@ -169,7 +169,7 @@
             <li>Cliquez sur <b>Réunir…</b>, dans la barre qui apparaît en bas, puis sur <b>Réunir</b>.</li>
           </ol>
           <p>Rien n’est perdu&nbsp;: les deux enregistrements n’en font plus qu’un, et la transcription repart.</p>
-          <img class="decoupe" srcset="../img/fenetre/choix-1280w.webp?v=2 1280w, ../img/fenetre/choix.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/choix.webp?v=2" width="2560" height="1582" loading="lazy" alt="Des enregistrements choisis dans la liste, cochés dans la marge. En bas, la barre «&nbsp;2 enregistrements&nbsp;» avec Groupe, Réunir…, Garder l’audio et Supprimer.">
+          <img class="decoupe" srcset="../img/fenetre/choix-1280w.webp?v=6 1280w, ../img/fenetre/choix.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/choix.webp?v=6" width="2560" height="1582" loading="lazy" alt="Des enregistrements choisis dans la liste, cochés dans la marge. En bas, la barre «&nbsp;2 enregistrements&nbsp;» avec Groupe, Réunir…, Garder l’audio et Supprimer.">
         </div></details>
       </div>
       <p class="group-label">Ranger et garder</p>
@@ -187,7 +187,7 @@
             <li>Dans la barre latérale de la fenêtre qui s’ouvre, cliquez sur <b>Google Drive</b> (ou iCloud Drive, Dropbox). Ouvrez <b>Mon Drive</b> ou un dossier à l’intérieur, puis cliquez sur <b>Déplacer ici</b>.</li>
           </ol>
           <p>Earwall y déplace le dossier CallRecordings avec tous vos enregistrements, puis redémarre. La ligne indique alors où ils sont.</p>
-          <img class="decoupe extrait" src="../img/fenetre/emplacements.webp?v=1" width="1408" height="194" loading="lazy" alt="Mac, Emplacements&nbsp;: Ce Mac, le dossier des enregistrements (~/CallRecordings) avec Changer de dossier, puis Ajouter une copie.">
+          <img class="decoupe extrait" src="../img/fenetre/emplacements.webp?v=6" width="1440" height="177" loading="lazy" alt="Mac, Emplacements&nbsp;: Ce Mac, le dossier des enregistrements (~/CallRecordings) avec Changer de dossier, puis Ajouter une copie.">
           <p>Les nouveaux enregistrements partent en ligne au fur et à mesure. Quand la durée de conservation de l’audio est passée, il part dans la corbeille du service. Le changement de dossier attend la fin de l’enregistrement ou de la transcription en cours. Pour revenir en arrière, choisissez à nouveau votre dossier personnel.</p>
           <p>Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie&nbsp;: Mac&nbsp;› Stockage&nbsp;› <b>Ajouter une copie</b>.</p>
         </div></details>
