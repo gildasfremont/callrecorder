@@ -61,22 +61,22 @@
         <details class="row" id="fenetre"><summary>Open the Earwall window</summary><div class="answer">
           <p>Click the Earwall icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window&nbsp;› <b>Conversations</b> (⌘0) opens it too.</p>
           <p>At the top of the sidebar are <b>Search</b>, <b>Recordings</b> (⌘1), <b>Listening log</b> (⌘2), <b>Contacts</b>, <b>Privacy</b>, <b>Agents</b> and <b>Mac</b>. At the bottom, <b>Settings</b>. At the top of each page, one tab per device: <b>All</b>, this Mac, then each connected phone. At the bottom right, the version menu opens <b>Status</b> and checks for updates.</p>
-          <img class="decoupe" srcset="/img/fenetre/liste-1280w.webp?v=5 1280w, /img/fenetre/liste.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/liste.webp?v=5" width="2560" height="1582" loading="lazy" alt="The Earwall window. On the left, Search, Recordings, Listening log, Contacts, Privacy, Agents and Mac, then Settings at the bottom. On the right, a CFO’s recordings, by day: the time and length, the title, the app and the people, the screenshots from the video call.">
+          <img class="decoupe" srcset="/img/fenetre/liste-1280w.webp?v=6 1280w, /img/fenetre/liste.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/liste.webp?v=6" width="2560" height="1582" loading="lazy" alt="The Earwall window. On the left, Search, Recordings, Listening log, Contacts, Privacy, Agents and Mac, then Settings at the bottom. On the right, a CFO’s recordings, by day: the time and length, the title, the app and the people, the screenshots from the video call.">
         </div></details>
         <details class="row" id="claude"><summary>Give Claude access to your recordings</summary><div class="answer">
           <ol>
-            <li>If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open <b>Agents</b>, then <b>Claude</b>. Turn on <b>Let Claude read your recordings</b>. Claude Code and Codex (in beta) each have their own page, with the same setting.</li>
+            <li>If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open <b>Agents</b>, then turn on the switch next to <b>Claude</b>. Claude Code and Codex (in beta) each have their own.</li>
             <li>Quit Claude, then open it again.</li>
             <li>Ask it, for example: “What did I promise Paul on Thursday?”</li>
           </ol>
-          <img class="decoupe extrait" src="/img/fenetre/agents.webp?v=2" width="1408" height="422" loading="lazy" alt="Agents: Claude, Claude Code, Codex and Other agent, each with its status, connected or not.">
+          <img class="decoupe extrait" src="/img/fenetre/agents.webp?v=6" width="1440" height="580" loading="lazy" alt="Agents: Claude, Claude Code and Codex, each with its switch on and where what it reads goes, then Add an agent. Claude Code reviews every recording.">
         </div></details>
         <details class="row" id="autre-assistant"><summary>Connect your recordings to another AI agent</summary><div class="answer">
           <p>Codex is connected like Claude, with nothing to do, but it is still in beta. Earwall is a local MCP server: Cursor, VS Code, Gemini CLI, LM Studio and other MCP-compatible agents can read your recordings the same way.</p>
           <ol>
-            <li>In the window’s sidebar, open <b>Agents</b>, then <b>Other agent</b>.</li>
-            <li>If the agent can edit its own configuration, like Cursor in agent mode, click <b>Copy instructions</b>. Paste them into a conversation with it.</li>
-            <li>Otherwise, click <b>Copy MCP configuration</b>. Paste it into the agent’s configuration file, for example <code>~/.cursor/mcp.json</code> or <code>~/.gemini/settings.json</code>.</li>
+            <li>In the window’s sidebar, open <b>Agents</b>, then click <b>Add an agent</b>.</li>
+            <li>Next to <b>Another agent</b>, click <b>Copy configuration</b>.</li>
+            <li>Paste it into the agent’s configuration file, for example <code>~/.cursor/mcp.json</code> or <code>~/.gemini/settings.json</code>. If the agent can edit that file itself, like Cursor in agent mode, paste it into a conversation and ask the agent to add it.</li>
             <li>Restart the agent, then ask it: “List my latest calls”.</li>
           </ol>
           <p>The configuration fits in three lines: a server named <code>calls</code>, the command <code>/Applications/CallRecorder.app/Contents/MacOS/CallRecorder</code> and the argument <code>mcp</code>.</p>
@@ -97,7 +97,7 @@
         <details class="row" id="reunion"><summary>Record an in-person meeting</summary><div class="answer">
           <p>Put the Mac on the table, between you. Click <b>Record</b>, at the top right of the window (⌘N), or click the Earwall icon in the menu bar, then <b>Record a meeting</b>. During the meeting, the recorder takes the button’s place, with the elapsed time, the sound level, capture, pause and stop. To finish, click <b>Stop recording</b> (⌘N). The transcript follows.</p>
           <p>Each voice gets a number: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your headset calls. To give a voice its real name, click its name in the transcript.</p>
-          <img class="decoupe" srcset="/img/fenetre/enregistrement-1280w.webp?v=5 1280w, /img/fenetre/enregistrement.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/enregistrement.webp?v=5" width="2560" height="1582" loading="lazy" alt="A meeting in progress: at the top right, the recorder replaces Record, with the red dot, the elapsed time, pause and stop. The meeting is at the top of the day’s list, with its time.">
+          <img class="decoupe" srcset="/img/fenetre/enregistrement-1280w.webp?v=6 1280w, /img/fenetre/enregistrement.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/enregistrement.webp?v=6" width="2560" height="1582" loading="lazy" alt="A meeting in progress: at the top right, the recorder replaces Record, with the red dot, the elapsed time, pause and stop. The meeting is at the top of the day’s list, with its time.">
         </div></details>
         <details class="row" id="note-vocale"><summary>Record a note</summary><div class="answer">
           <p>To keep an idea, choose <b>Take a note</b> (⇧⌘N) from the File menu, or right-click <b>Record</b>. The same gesture ends it. The note is transcribed and joins your recordings.</p>
@@ -139,7 +139,7 @@
           <p>While you search, the sidebar becomes the list of filters: a time period, <b>Calls</b>, <b>Meetings</b>, <b>Notes</b>, <b>People</b>, then your groups. If no filter is on, everything shows.</p>
           <p>In an open recording, the magnifying glass (⌥⌘F) searches its text only: Return or ⌘G goes to the next match, ⇧⌘G to the previous one.</p>
           <img class="decoupe" srcset="/img/fenetre/recherche-1280w.webp?v=5 1280w, /img/fenetre/recherche.webp?v=5 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/recherche.webp?v=5" width="2560" height="1582" loading="lazy" alt="A search for “banque” (bank). The sidebar shows the filters Calls, Meetings, Notes and People, then the groups. The page lists five recordings, the four calls with a bank then the budget review, where the word is highlighted in a line.">
-          <img class="decoupe" srcset="/img/fenetre/dedans-1280w.webp?v=2 1280w, /img/fenetre/dedans.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/dedans.webp?v=2" width="2560" height="1582" loading="lazy" alt="The budget review open, with a search in its text: “crédit” (loan) is highlighted in the first line, and the field at the top says “1 of 2 lines”.">
+          <img class="decoupe" srcset="/img/fenetre/dedans-1280w.webp?v=6 1280w, /img/fenetre/dedans.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/dedans.webp?v=6" width="2560" height="1582" loading="lazy" alt="The budget review open, with a search in its text: “crédit” (loan) is highlighted in the first line, and the field at the top says “1 of 2 lines”.">
         </div></details>
         <details class="row" id="voix"><summary>Listen to a single voice, name a voice</summary><div class="answer">
           <p>In an open recording, click <b>Voices</b>, at the end of the player. Each voice has its own line, with its name and its speaking time. Its button lets you hear that voice alone.</p>
@@ -169,7 +169,7 @@
             <li>Click <b>Merge…</b> in the bar that appears at the bottom, then <b>Merge</b>.</li>
           </ol>
           <p>Nothing is lost: the two recordings become one, and the transcript runs again.</p>
-          <img class="decoupe" srcset="/img/fenetre/choix-1280w.webp?v=2 1280w, /img/fenetre/choix.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/choix.webp?v=2" width="2560" height="1582" loading="lazy" alt="Recordings selected in the list, checked in the margin. At the bottom, the “2 recordings” bar with Group, Merge…, Keep audio and Delete.">
+          <img class="decoupe" srcset="/img/fenetre/choix-1280w.webp?v=6 1280w, /img/fenetre/choix.webp?v=6 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="/img/fenetre/choix.webp?v=6" width="2560" height="1582" loading="lazy" alt="Recordings selected in the list, checked in the margin. At the bottom, the “2 recordings” bar with Group, Merge…, Keep audio and Delete.">
         </div></details>
       </div>
       <p class="group-label">Organizing and keeping</p>
@@ -187,7 +187,7 @@
             <li>In the sidebar of the window that opens, click <b>Google Drive</b> (or iCloud Drive, Dropbox). Open <b>My Drive</b> or a folder inside it, then click <b>Move here</b>.</li>
           </ol>
           <p>Earwall moves the CallRecordings folder there with all your recordings, then restarts. The line then shows where they are.</p>
-          <img class="decoupe extrait" src="/img/fenetre/emplacements.webp?v=1" width="1408" height="194" loading="lazy" alt="Local, Locations: This Mac, the recordings folder (~/CallRecordings) with Change folder, then Add a copy.">
+          <img class="decoupe extrait" src="/img/fenetre/emplacements.webp?v=6" width="1440" height="177" loading="lazy" alt="Mac, Locations: This Mac, the recordings folder (~/CallRecordings) with Change folder, then Add a copy.">
           <p>New recordings go online as they come. When the audio retention period is over, the audio goes to the service’s trash. Changing folders waits until the current recording or transcription is done. To go back, choose your home folder again.</p>
           <p>Your recordings are then stored with Google, Apple or Dropbox, not only on your Mac. All of them go there, including those in groups closed to agents. To send only some groups, make a copy instead: Mac&nbsp;› Storage&nbsp;› <b>Add a copy</b>.</p>
         </div></details>

@@ -184,7 +184,7 @@ Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements 
 
 En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Journal des écoutes (⌘2), Contacts, Vie privée, Agents et Mac. En bas, Paramètres. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
 
-- Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Laisser Claude lire vos enregistrements. Claude Code et Codex (en bêta) ont chacun leur page, avec le même réglage.
+- Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis activez l’interrupteur de Claude. Claude Code et Codex (en bêta) ont chacun le leur.
 
 - Quittez Claude, puis relancez-le.
 
@@ -192,11 +192,11 @@ En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Jo
 
 Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Earwall est un serveur MCP local : Cursor, VS Code, Gemini CLI, LM Studio et les autres agents compatibles MCP peuvent lire vos enregistrements de la même façon.
 
-- Dans la barre latérale de la fenêtre, ouvrez Agents, puis Autre agent.
+- Dans la barre latérale de la fenêtre, ouvrez Agents, puis cliquez sur Ajouter un agent.
 
-- Si l’agent sait modifier lui-même sa configuration, comme Cursor en mode agent, cliquez sur Copier la consigne. Collez-la-lui dans une conversation.
+- En face d’Un autre agent, cliquez sur Copier la configuration.
 
-- Sinon, cliquez sur Copier la configuration MCP. Collez-la dans le fichier de configuration de l’agent, par exemple ~/.cursor/mcp.json ou ~/.gemini/settings.json.
+- Collez-la dans le fichier de configuration de l’agent, par exemple ~/.cursor/mcp.json ou ~/.gemini/settings.json. Si l’agent sait modifier ce fichier lui-même, comme Cursor en mode agent, collez-la-lui dans une conversation en lui demandant de l’ajouter.
 
 - Redémarrez l’agent, puis demandez-lui : « Liste mes derniers appels ».
 
@@ -2680,7 +2680,7 @@ Click the Earwall icon in the menu bar. Your recordings are listed by day: click
 
 At the top of the sidebar are Search, Recordings (⌘1), Listening log (⌘2), Contacts, Privacy, Agents and Mac. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
 
-- If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Let Claude read your recordings. Claude Code and Codex (in beta) each have their own page, with the same setting.
+- If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then turn on the switch next to Claude. Claude Code and Codex (in beta) each have their own.
 
 - Quit Claude, then open it again.
 
@@ -2688,11 +2688,11 @@ At the top of the sidebar are Search, Recordings (⌘1), Listening log (⌘2), C
 
 Codex is connected like Claude, with nothing to do, but it is still in beta. Earwall is a local MCP server: Cursor, VS Code, Gemini CLI, LM Studio and other MCP-compatible agents can read your recordings the same way.
 
-- In the window’s sidebar, open Agents, then Other agent.
+- In the window’s sidebar, open Agents, then click Add an agent.
 
-- If the agent can edit its own configuration, like Cursor in agent mode, click Copy instructions. Paste them into a conversation with it.
+- Next to Another agent, click Copy configuration.
 
-- Otherwise, click Copy MCP configuration. Paste it into the agent’s configuration file, for example ~/.cursor/mcp.json or ~/.gemini/settings.json.
+- Paste it into the agent’s configuration file, for example ~/.cursor/mcp.json or ~/.gemini/settings.json. If the agent can edit that file itself, like Cursor in agent mode, paste it into a conversation and ask the agent to add it.
 
 - Restart the agent, then ask it: “List my latest calls”.
 
