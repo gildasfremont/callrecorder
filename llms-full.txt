@@ -136,7 +136,9 @@ Enregistrer une réunion en face à faceRelier un téléphone AndroidRéunir deu
 
 ## Chaque enregistrement garde le rendez-vous qui lui correspond
 
-Si vous lui donnez accès à votre agenda, Earwall le lit au moment de chaque conversation. Mardi à 10 h, vous avez « Point fournisseur », qui chevauche un autre créneau : l’enregistrement garde le rendez-vous pour lequel il a été lancé, et note l’autre comme ayant lieu en même temps. Un congé posé sur toute la journée n’est jamais pris pour une réunion. Si le point fournisseur revient chaque mardi, votre IA retrouve les autres fois de la série.
+Si vous lui donnez accès à votre agenda, Earwall le lit au moment de chaque conversation. Mardi à 10 h, vous avez « Point fournisseur », qui chevauche un autre créneau : l’enregistrement garde le rendez-vous pour lequel il a été lancé, et note l’autre comme ayant lieu en même temps. Un congé posé sur toute la journée n’est jamais pris pour une réunion. Un appel téléphonique passé pendant un créneau ne s’y rattache que si le rendez-vous a des invités ou nomme la personne qui appelle. Si le point fournisseur revient chaque mardi, votre IA retrouve les autres fois de la série.
+
+Si Earwall s’est trompé de rendez-vous, vous changez l’événement depuis l’enregistrement : vous choisissez parmi les rendez-vous de la journée, ou « Aucun événement ». Votre choix est gardé, et la relecture de Claude le suit.
 
 Pour ce point fournisseur, Claude relit ensuite la transcription avec votre compte Claude. Il s’aide de l’agenda, des contacts et de ce qui était à l’écran pour écrire correctement les noms ; il dit aussi qui parle, trouve le vrai début et la vraie fin de la réunion, et repère les moments où quelqu’un demande à ne pas être enregistré, ou dit « garde ça pour toi ». Cette relecture se coupe si vous préférez.
 
@@ -2748,7 +2750,9 @@ Record an in-person meetingConnect an Android phoneMerge two recordings of the s
 
 ## Each recording keeps its calendar event
 
-If you give it access to your calendar, Earwall reads it at the time of each conversation. On Tuesday at 10 am, you have “Supplier check-in”, which overlaps another slot: the recording keeps the event it was started for, and notes the other one as happening at the same time. A full-day time-off entry is never taken for a meeting. If the supplier check-in comes back every Tuesday, your AI finds the other times in the series.
+If you give it access to your calendar, Earwall reads it at the time of each conversation. On Tuesday at 10 am, you have “Supplier check-in”, which overlaps another slot: the recording keeps the event it was started for, and notes the other one as happening at the same time. A full-day time-off entry is never taken for a meeting. A phone call made during a slot is only linked to it if the event has guests or names the person calling. If the supplier check-in comes back every Tuesday, your AI finds the other times in the series.
+
+If Earwall picked the wrong event, you change it from the recording: you choose among the day’s events, or “No event”. Your choice is kept, and Claude’s review follows it.
 
 For that supplier check-in, Claude then reviews the transcript with your Claude account. It uses the calendar, your contacts and what was on screen to spell names correctly; it also says who’s speaking, finds the real start and end of the meeting, and spots the moments when someone asks not to be recorded, or says “keep that to yourself”. You can turn this review off if you prefer.
 
