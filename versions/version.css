@@ -4,7 +4,7 @@
    Claire, et sombre quand le système l'est, comme le reste du site : chaque couleur est un jeton de style.css. */
 
 .page-version .page-head .statut { margin: 0 auto 18px; max-width: none; text-align: center; }
-.page-version .statut span { display: inline-block; padding: 2px 9px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; }
+.page-version .statut span { display: inline-block; padding: 2px 9px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 500; }
 
 /* Le contenu commence à la hauteur du sommaire, comme dans Fonctionnalités. */
 .page-version .contenu { padding-top: 80px; min-width: 0; }
@@ -21,7 +21,7 @@
 .page-version .dz-carte > * { margin: 0; }
 .page-version .dz-carte > * + * { margin-top: 14px; }
 .page-version .dz-carte > h3 + p { margin-top: 10px; }
-.page-version .dz-carte h3 { font-size: 19px; line-height: 1.35; font-weight: 600; color: var(--text); margin: 0; text-wrap: balance; }
+.page-version .dz-carte h3 { font-size: 19px; line-height: 1.35; font-weight: 500; color: var(--text); margin: 0; text-wrap: balance; }
 .page-version .dz-carte p { font-size: 17px; color: var(--body); max-width: 640px; }
 .page-version .dz-carte .dz-risque { font-size: 15px; color: var(--secondary); }
 
@@ -37,7 +37,7 @@
 /* Avant, après : deux colonnes de texte, l'étiquette en gris, sans fond ni cadre. */
 .page-version .dz-ab { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 32px; }
 .page-version .dz-ab > div { font-size: 16px; line-height: 1.5; color: var(--body); min-width: 0; }
-.page-version .dz-ab b { display: block; font-size: 14px; font-weight: 600; color: var(--secondary); margin-bottom: 2px; }
+.page-version .dz-ab b { display: block; font-size: 14px; font-weight: 500; color: var(--secondary); margin-bottom: 2px; }
 .page-version .dz-ab > div + div b { color: var(--accent); }
 @media (max-width: 640px) { .page-version .dz-ab { grid-template-columns: 1fr; gap: 14px; } }
 
@@ -86,14 +86,14 @@
 
 /* La page Technique (TECHNIQUE.md) : l'état d'un modèle en étiquette après son nom, à quoi il sert en gris, des listes
    « étiquette, texte » pour ce qui tourne où, et la veille sur deux colonnes quand la place le permet. */
-.page-version .dz-etat { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; font-size: 13px; line-height: 1.5; font-weight: 600; vertical-align: 2px; white-space: nowrap; background: var(--sunken); color: var(--secondary); }
+.page-version .dz-etat { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; font-size: 13px; line-height: 1.5; font-weight: 500; vertical-align: 2px; white-space: nowrap; background: var(--sunken); color: var(--secondary); }
 .page-version .dz-etat-utilise { background: var(--accent-soft); color: var(--accent); }
 .page-version .dz-etat-essai { background: var(--warn-soft); color: var(--warn); }
 .page-version .dz-carte .dz-pour { font-size: 15px; color: var(--secondary); }
 .page-version .dz-carte > h3 + .dz-pour { margin-top: 4px; }
 .page-version .dz-liste { list-style: none; padding: 0; display: grid; gap: 12px; }
 .page-version .dz-liste li { font-size: 17px; line-height: 1.5; color: var(--body); max-width: 640px; }
-.page-version .dz-liste b { display: block; font-weight: 600; color: var(--text); }
+.page-version .dz-liste b { display: block; font-weight: 500; color: var(--text); }
 .page-version .dz-grille.dz-deux { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .page-version .dz-deux .dz-carte { padding: 22px 24px 24px; }
 

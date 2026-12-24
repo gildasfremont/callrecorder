@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Earwall · Remember everything</title>
-<meta name="description" content="Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, your meetings and your voice notes: a memory your AI agents can look up.">
+<meta name="description" content="Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, and your meetings: a memory your AI agents can look up.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Earwall">
 <meta property="og:title" content="Earwall · Remember everything">
-<meta property="og:description" content="Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, your meetings and your voice notes: a memory your AI agents can look up.">
+<meta property="og:description" content="Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, and your meetings: a memory your AI agents can look up.">
 <link rel="canonical" href="https://earwall.com/en/">
 <link rel="alternate" hreflang="fr" href="https://earwall.com/">
 <link rel="alternate" hreflang="en" href="https://earwall.com/en/">
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=aelrw&display=swap">
-<link rel="stylesheet" href="/style.css?v=152">
+<link rel="stylesheet" href="/style.css?v=153">
 <script src="/langue.js?v=1"></script>
 </head>
 <body>
@@ -59,19 +59,17 @@
   <div class="tabs" role="tablist" aria-label="What Earwall remembers">
     <button role="tab" aria-selected="true" data-tab="appel">Calls and video calls</button>
     <button role="tab" aria-selected="false" data-tab="reunion">Meetings</button>
-    <button role="tab" aria-selected="false" data-tab="note">Voice notes</button>
   </div>
 
   <div class="stage">
     <img class="decoupe" id="appels" srcset="/img/appels-1280w.webp?v=3 1280w, /img/appels.webp?v=3 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="/img/appels.webp?v=3" width="2560" height="1582" alt="The Earwall window with a CFO’s October calls: over the list, the budget review on Teams with Sophie, Karim and Julie, with screenshots from the video call, everyone’s timestamped lines and the player at the bottom.">
     <img class="pixel" data-tab="appel" srcset="/img/pixel-7-300w.webp 300w, /img/pixel-7.webp?v=3 600w" sizes="(max-width: 1080px) 23vw, 241px" src="/img/pixel-7.webp?v=3" width="600" height="1270" alt="In front, a Google Pixel 7 open on the Earwall app: the same list, from the October 31 budget review to Caisse Régionale Sud, with a WhatsApp call and two phone calls.">
     <img class="pixel" data-tab="reunion" hidden srcset="/img/pixel-7-reunion-300w.webp 300w, /img/pixel-7-reunion.webp 600w" sizes="(max-width: 1080px) 23vw, 241px" src="/img/pixel-7-reunion.webp" width="600" height="1270" alt="In front, a Google Pixel 7 that recorded the monthly review in the room, open on its lines: you, Voice 1 and Voice 2.">
-    <img class="pixel" data-tab="note" hidden srcset="/img/pixel-7-notes-300w.webp 300w, /img/pixel-7-notes.webp 600w" sizes="(max-width: 1080px) 23vw, 241px" src="/img/pixel-7-notes.webp" width="600" height="1270" alt="In front, a Google Pixel 7 that has been listening since 8 am: the Journal at the top, then the week’s recordings, including a WhatsApp call and a phone call.">
     <div class="claude" data-tab="appel" role="img" aria-label="On top, a conversation with Claude: before the board meeting, the user asks what the banks really said on the phone about the credit line. Claude reads the budget review and four calls with the banks: two are renewing, on different terms; the third won’t decide before December.">
       <div class="bar"><i></i><i></i><i></i><span>Claude</span></div>
       <div class="body">
         <div class="ask">For the board meeting on the 20th: what did the banks really tell me about the credit line this month?</div>
-        <div class="tool"><img width="256" height="256" srcset="/img/icone-micro-64.png 64w, /img/icone-micro.webp?v=12 256w" sizes="21px" src="/img/icone-micro.webp?v=12" alt="">Read 5 calls: the budget review and 4 calls with the banks</div>
+        <div class="tool"><img width="256" height="256" srcset="/img/icone-micro-64.png 64w, /img/icone-micro.webp?v=13 256w" sizes="21px" src="/img/icone-micro.webp?v=13" alt="">Read 5 calls: the budget review and 4 calls with the banks</div>
         <div class="answer">
           <img width="64" height="64" src="/img/logos/claude.png" alt="">
           <div>
@@ -92,7 +90,7 @@
       <div class="bar"><i></i><i></i><i></i><span>Claude</span></div>
       <div class="body">
         <div class="ask">At Thursday’s review, what did Transports Morel commit to, and by when?</div>
-        <div class="tool"><img width="256" height="256" srcset="/img/icone-micro-64.png 64w, /img/icone-micro.webp?v=12 256w" sizes="21px" src="/img/icone-micro.webp?v=12" alt="">Read 1 meeting: monthly review with Transports Morel, Oct 29</div>
+        <div class="tool"><img width="256" height="256" srcset="/img/icone-micro-64.png 64w, /img/icone-micro.webp?v=13 256w" sizes="21px" src="/img/icone-micro.webp?v=13" alt="">Read 1 meeting: monthly review with Transports Morel, Oct 29</div>
         <div class="answer">
           <img width="64" height="64" src="/img/logos/claude.png" alt="">
           <div>
@@ -105,35 +103,6 @@
               </ul>
             </div>
             <p class="next">Shrink-wrapping the pallets at the dock has no date. I can draft an email confirming all four points.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="claude" data-tab="note" hidden role="img" aria-label="On top, a conversation with Claude: the user asks it to sort the week’s voice notes. Claude sorts them into to-dos, ideas and personal.">
-      <div class="bar"><i></i><i></i><i></i><span>Claude</span></div>
-      <div class="body">
-        <div class="ask">Sort out what I dictated to myself this week.</div>
-        <div class="tool"><img width="256" height="256" srcset="/img/icone-micro-64.png 64w, /img/icone-micro.webp?v=12 256w" sizes="21px" src="/img/icone-micro.webp?v=12" alt="">Read 5 voice notes, Oct 27 to 30</div>
-        <div class="answer">
-          <img width="64" height="64" src="/img/logos/claude.png" alt="">
-          <div>
-            <div class="mail">
-              <b>To do</b>
-              <ul>
-                <li>Chase the agency for the trade show visuals, before Wednesday</li>
-                <li>Check the LinkedIn budget: 80% of the quarter already spent</li>
-              </ul>
-              <b>Ideas</b>
-              <ul>
-                <li>Christmas: first name in the email subject line</li>
-                <li>Thursday’s webinar: lead with the survey numbers</li>
-              </ul>
-              <b>Personal</b>
-              <ul>
-                <li>Book the restaurant for Léa’s birthday, Saturday</li>
-              </ul>
-            </div>
-            <p class="next">I can add the first two to your reminders.</p>
           </div>
         </div>
       </div>
@@ -226,7 +195,7 @@
             <div class="avec">
               <button class="prompt" type="button" data-copy="msg" title="Copy the message"><span id="msg">Install Earwall on my Mac: <br><span class="url">https://earwall.com/<wbr>en/agents.md</span></span><span class="hint" aria-hidden="true">Copy</span></button>
               <ol class="steps"></ol>
-              <p class="help">Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Earwall, Settings&nbsp;› Agents. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, <a href="https://claude.ai/download">Claude for Mac</a> for example.</p>
+              <p class="help">Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Earwall, on the Agents page. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, <a href="https://claude.ai/download">Claude for Mac</a> for example.</p>
             </div>
           </div>
 
@@ -238,7 +207,7 @@
               <li><b>Allow</b><span class="sub">Earwall opens and asks for the microphone, app audio, then the screen, which is optional: click <b>Allow</b> when macOS asks. For the screen, macOS also asks for Touch ID or your password.</span></li>
               <li><b>Read</b><span class="sub">Read the text shown after the beep. That reading becomes your first recording: it’s in Earwall, in the menu bar.</span></li>
             </ol>
-            <p class="help">Nothing leaves your Mac, and no AI is connected. At the end, Settings&nbsp;› Agents opens: connect yours there if you want. Technical figures help improve the app: they’re only sent if you tick the box, in Settings&nbsp;› General.</p>
+            <p class="help">Nothing leaves your Mac, and no AI is connected. At the end, the Agents page opens: connect yours there if you want. Technical figures help improve the app: they’re only sent if you tick the box, in the Settings menu.</p>
           </div>
           </div>
         </div>
@@ -363,7 +332,7 @@
       claude:  { nom: "the Claude app", lance: false, relit: false, repond: true, reprise: "Once you’ve granted the permissions, Claude quits and reopens on its own. " },
       codex:   { nom: "Codex",       lance: true,  relit: false, repond: true },
       chatgpt: { nom: "the ChatGPT app", lance: false, relit: false, repond: false, ajout: 'ChatGPT can’t read a memory kept on the Mac. For an AI that can answer from it: <a href="https://openai.com/codex/">Codex</a>, with the same account.' },
-      autre:   { nom: "your AI",     lance: null,  relit: false, repond: true,  ajout: 'Cursor, Gemini CLI, LM Studio… For it to answer, connect it in Earwall, Settings&nbsp;› Agents.' },
+      autre:   { nom: "your AI",     lance: null,  relit: false, repond: true,  ajout: 'Cursor, Gemini CLI, LM Studio… For it to answer, connect it in Earwall, on the Agents page.' },
       local:   { local: true }
     };
     const autoriser = '<li><b>Allow</b><span class="sub">Earwall opens and asks for the microphone, app audio, then the screen, which is optional: click <b>Allow</b> when macOS asks. For the screen, macOS also asks for Touch ID or your password.</span></li>';
@@ -401,12 +370,11 @@
     const img = document.getElementById("appels");
     const alts = {
       appel: img.alt,
-      reunion: "The Earwall window: the monthly review with a carrier, recorded in the room, open over the list; its transcript alternates “Me”, “Voice\u00a01” and “Voice\u00a02”, each in its own color.",
-      note: "The Earwall window: a marketing manager’s recordings from October 27 to 30, with the voice notes she dictated to herself, each with its time, between her video calls and a phone call."
+      reunion: "The Earwall window: the monthly review with a carrier, recorded in the room, open over the list; its transcript alternates “Me”, “Voice\u00a01” and “Voice\u00a02”, each in its own color."
     };
-    const srcs = { appel: "/img/appels.webp?v=3", reunion: "/img/appels-reunion.webp?v=4", note: "/img/appels-note.webp?v=3" };
+    const srcs = { appel: "/img/appels.webp?v=3", reunion: "/img/appels-reunion.webp?v=4" };
     // La variante réduite pour les petits écrans (scripts/images.py).
-    const small = { appel: "/img/appels-1280w.webp?v=3", reunion: "/img/appels-reunion-1280w.webp?v=4", note: "/img/appels-note-1280w.webp?v=3" };
+    const small = { appel: "/img/appels-1280w.webp?v=3", reunion: "/img/appels-reunion-1280w.webp?v=4" };
     const set = tab => small[tab] + " 1280w, " + srcs[tab] + " 2560w";
     Object.keys(srcs).forEach(tab => { const i = new Image(); i.sizes = img.sizes; i.srcset = set(tab); i.src = srcs[tab]; });
     document.querySelectorAll(".tabs:not(.install-tabs) button").forEach(button => button.addEventListener("click", () => {

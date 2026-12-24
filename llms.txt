@@ -1,6 +1,6 @@
 # Earwall
 
-> Earwall se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, de vos réunions et de vos notes vocales : une mémoire que vos agents IA consultent.
+> Earwall se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, et de vos réunions : une mémoire que vos agents IA consultent.
 
 Earwall est une app pour Mac (puce Apple, macOS 15 ou plus récent). Le site est en français, et en anglais sous https://earwall.com/en/.
 Pour installer Earwall en aidant quelqu'un, suivre https://earwall.com/agents.md (en anglais : https://earwall.com/en/agents.md).
@@ -8,8 +8,8 @@ Tout le texte du site, d'un seul tenant : https://earwall.com/llms-full.txt
 
 ## Pages
 
-- [Earwall · Souvenez-vous de tout](https://earwall.com/) : Earwall se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, de vos réunions et de vos notes vocales : une mémoire que vos agents IA consultent.
-- [Fonctionnement · Earwall](https://earwall.com/fonctionnalites/) : Earwall garde les appels, les réunions et les notes de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
+- [Earwall · Souvenez-vous de tout](https://earwall.com/) : Earwall se souvient de vos appels Zoom, Teams, Google Meet, FaceTime et WhatsApp, et de vos réunions : une mémoire que vos agents IA consultent.
+- [Fonctionnement · Earwall](https://earwall.com/fonctionnalites/) : Earwall garde les appels et les réunions de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
 - [Guides · Earwall](https://earwall.com/guides/) : Les guides d’Earwall : relier Claude, enregistrer une réunion ou un téléphone, retrouver un enregistrement, ranger, exporter.
 - [Technique · Earwall](https://earwall.com/technique/) : Modèles utilisés, veille et mesures d’Earwall. Rien ici n’annonce une version.
 - [Données et confidentialité · Earwall](https://earwall.com/confidentialite/) : Où vont l’audio et les transcriptions de vos enregistrements.
@@ -37,8 +37,8 @@ Tout le texte du site, d'un seul tenant : https://earwall.com/llms-full.txt
 
 ## In English
 
-- [Earwall · Remember everything](https://earwall.com/en/) : Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, your meetings and your voice notes: a memory your AI agents can look up.
-- [How it works · Earwall](https://earwall.com/en/fonctionnalites/) : Earwall keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
+- [Earwall · Remember everything](https://earwall.com/en/) : Earwall remembers your Zoom, Teams, Google Meet, FaceTime and WhatsApp calls, and your meetings: a memory your AI agents can look up.
+- [How it works · Earwall](https://earwall.com/en/fonctionnalites/) : Earwall keeps the day’s calls and meetings, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
 - [Guides · Earwall](https://earwall.com/en/guides/) : Earwall guides: connect Claude, record a meeting or a phone, find a recording, organize, export.
 - [Under the hood · Earwall](https://earwall.com/en/technique/) : The models Earwall uses, the ones we watch, and our measurements. Nothing here announces a release.
 - [Data and privacy · Earwall](https://earwall.com/en/confidentialite/) : Where the audio and transcripts of your recordings go.

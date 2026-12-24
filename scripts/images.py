@@ -17,10 +17,10 @@ PAGES = ["index.html", "fonctionnalites/index.html", "guides/index.html", "confi
 # Image → largeur de la variante réduite. Une capture plein écran passe à la moitié ; une illustration à ce qu'il faut
 # pour deux fois sa taille sur téléphone.
 VARIANTES = {
-    "img/appels.webp": 1280, "img/appels-reunion.webp": 1280, "img/appels-note.webp": 1280,
+    "img/appels.webp": 1280, "img/appels-reunion.webp": 1280,
     "img/fenetre/liste.webp": 1280, "img/fenetre/voix.webp": 1280, "img/fenetre/dedans.webp": 1280,
     "img/fenetre/recherche.webp": 1280, "img/fenetre/choix.webp": 1280, "img/fenetre/enregistrement.webp": 1280,
-    "img/pixel-7.webp": 300, "img/pixel-7-reunion.webp": 300, "img/pixel-7-notes.webp": 300,
+    "img/pixel-7.webp": 300, "img/pixel-7-reunion.webp": 300,
     "img/micro-mat.webp": 400, "img/gildas.webp": 340, "img/reunion.webp": 600,
     "img/benefices/cassettes.webp": 600, "img/benefices/jack.webp": 700, "img/benefices/micro.webp": 600,
     "img/benefices/telephone.webp": 600, "img/benefices/ordinateur.webp": 600,

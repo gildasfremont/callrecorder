@@ -1,6 +1,8 @@
 /* L'interface d'un utilitaire macOS sur un fond bleu très pâle : groupes blancs, boutons système, captures de l'app.
    Clair, et sombre quand le système l'est (S43). Chaque couleur est un jeton ; les jetons de texte tiennent 4,5:1 sur le
    fond et sur la carte, dans les deux thèmes : scripts/contraste.py le mesure (S06). */
+/* Le temps que Host Grotesk arrive, Arial mis à sa largeur et à sa hauteur : les titres ne changent plus de taille au chargement. */
+@font-face { font-family: "Host Grotesk secours"; src: local("Arial"); font-weight: 400 500; size-adjust: 102.8%; ascent-override: 98.3%; descent-override: 31.1%; line-gap-override: 0%; }
 :root {
   --window: #edf2f8;          /* le fond de la page */
   --group: #ffffff;           /* les cartes, les groupes, la bulle */
@@ -23,7 +25,7 @@
   --dock-bg: rgb(255 255 255 / .6);
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
   /* Titres : une grotesque récente et soignée, en graisse moyenne ; le reste garde la police du système. */
-  --display: "Host Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --display: "Host Grotesk", "Host Grotesk secours", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   /* Cinq tailles de texte, plus les titres (S40). */
   --t-small: 13px; --t-note: 15px; --t-ui: 16px; --t-body: 17px; --t-lead: clamp(18px, 2.1vw, 20px);
   --focus: 0 0 0 3px rgb(0 100 210 / .45);
@@ -55,6 +57,8 @@
 }
 
 * { box-sizing: border-box; }
+/* Deux graisses, 400 et 500, la même que celle des titres : plus gras, un mot paraît d'un corps au-dessus de sa ligne. */
+b, strong, th { font-weight: 500; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body {
   margin: 0;
@@ -81,7 +85,7 @@ a:hover { text-decoration: underline; }
 /* Bouton principal du haut : plus grand, avec l'icône de l'app. */
 .button.hero {
   display: inline-flex; align-items: center; gap: 14px;
-  font-size: clamp(18px, 2.2vw, 21px); font-weight: 600; letter-spacing: -.01em;
+  font-size: clamp(18px, 2.2vw, 21px); font-weight: 500; letter-spacing: -.01em;
   padding: 12px 14px 12px 24px; border-radius: 18px;
   background: var(--control);
   box-shadow: 0 0 0 1px rgb(var(--line) / .1), 0 2px 4px rgb(var(--shade) / .04);
@@ -190,7 +194,7 @@ h1, h2, .about .lead, .intro p, .req, .notes { text-wrap: balance; }
 }
 .claude .bar { display: flex; align-items: center; gap: 6px; padding: .8em 1em; border-bottom: 1px solid #ebe8de; }
 .claude .bar i { width: .85em; height: .85em; border-radius: 50%; background: #dcdad3; }
-.claude .bar span { flex: 1; text-align: center; margin-right: 3em; font-weight: 600; color: #6b6759; font-size: .92em; }
+.claude .bar span { flex: 1; text-align: center; margin-right: 3em; font-weight: 500; color: #6b6759; font-size: .92em; }
 .claude .body { padding: 1.2em 1.4em 1.4em; }
 .claude .ask { margin: 0 0 1.1em auto; width: fit-content; max-width: 85%; padding: .6em .95em; border-radius: 1em; background: #f0eee6; }
 .claude .tool { display: inline-flex; align-items: center; gap: .5em; margin: 0 0 .9em; padding: .35em .75em; border-radius: .6em; border: 1px solid #e6e2d6; color: #6b6759; font-size: .9em; }
@@ -250,13 +254,13 @@ h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); line-height
 .said { font-size: clamp(20px, 2.6vw, 24px); line-height: 1.45; text-align: center; max-width: 640px; margin: 0 auto; }
 
 /* Groupes à la Réglages Système */
-.group-label { font-size: var(--t-note); font-weight: 600; color: var(--text); margin: 0 0 10px 14px; }
+.group-label { font-size: var(--t-note); font-weight: 500; color: var(--text); margin: 0 0 10px 14px; }
 .group {
   background: var(--group); border-radius: 12px;
   box-shadow: 0 0 0 1px var(--border);
 }
 .row { padding: 18px 20px; }
-.row h3 { font-size: var(--t-body); font-weight: 600; margin: 0 0 4px; }
+.row h3 { font-size: var(--t-body); font-weight: 500; margin: 0 0 4px; }
 .row h3:only-child { margin: 0; }
 .row p { font-size: var(--t-ui); color: var(--secondary); margin: 0; }
 
@@ -293,10 +297,10 @@ h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); line-height
 .install { margin-top: 56px; }
 /* Installation par le Terminal : une fenêtre sombre, comme le Terminal de macOS. */
 /* Le cartouche au-dessus d'un titre de partie : de quoi elle parle, en deux mots. */
-.intro p.tag { display: inline-block; margin: 0 0 32px; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: var(--t-small); font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
-.or { text-align: center; font-size: var(--t-note); font-weight: 600; color: var(--secondary); margin: 0 0 16px; }
+.intro p.tag { display: inline-block; margin: 0 0 32px; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: var(--t-small); font-weight: 500; letter-spacing: .02em; text-transform: uppercase; }
+.or { text-align: center; font-size: var(--t-note); font-weight: 500; color: var(--secondary); margin: 0 0 16px; }
 .install .group-label { margin-top: 0; }
-.steps li b { font-weight: 600; color: var(--text); }
+.steps li b { font-weight: 500; color: var(--text); }
 /* Les étapes dans un cadre, comme un groupe des Réglages ; l'aide en dessous, hors du cadre. */
 .install .card { background: var(--group); border-radius: 16px; box-shadow: 0 0 0 1px var(--border); padding: 30px 32px 0; overflow: hidden; }
 @media (max-width: 640px) { .install .card { padding: 24px 18px 0; } .install .help { margin: 0 -18px; padding: 14px 18px; } }
@@ -313,13 +317,13 @@ h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); line-height
 .cmdline .hint {
   position: absolute; top: 0; right: 0; bottom: 0; display: flex; align-items: center; padding: 0 16px 0 48px;
   border-radius: 0 10px 10px 0; background: linear-gradient(to right, rgba(44,44,46,0), #2c2c2e 40%);
-  font: 600 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: #fff; opacity: 0; transition: opacity .15s;
+  font: 500 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: #fff; opacity: 0; transition: opacity .15s;
 }
 .cmdline:hover .hint, .cmdline:focus-visible .hint { opacity: 1; }
 /* « Copié », qui monte au-dessus du clic et s'efface. */
 .cmdline .copied {
   position: absolute; left: 50%; bottom: calc(100% + 6px); translate: -50% 0; pointer-events: none;
-  font: 600 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); background: var(--control);
+  font: 500 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); background: var(--control);
   padding: 6px 10px; border-radius: 7px; box-shadow: 0 0 0 .5px rgb(var(--line) / .15), 0 8px 20px -8px rgb(var(--shade) / .35);
   animation: rise 1.6s ease-out forwards;
 }
@@ -332,7 +336,7 @@ h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); line-height
   @keyframes rise { 0%, 100% { opacity: 0; } 15%, 55% { opacity: 1; } }
 }
 .steps .sub { display: block; font-size: var(--t-ui); line-height: 1.55; color: var(--secondary); margin-top: 2px; }
-.steps .sub b { font-weight: 600; color: var(--body); }
+.steps .sub b { font-weight: 500; color: var(--body); }
 /* Les touches, petites : un repère, pas un dessin de clavier. */
 .steps kbd { font-size: 12px; padding: 2px 5px; border-radius: 5px; vertical-align: 1px; }
 /* L'aide, au pied du cadre, sur un fond à peine gris (pas de filet). */
@@ -354,14 +358,14 @@ h2 { font-family: var(--display); font-size: clamp(28px, 4vw, 38px); line-height
   box-shadow: inset 0 0 0 1px var(--border);
 }
 kbd {
-  font: 600 14px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); white-space: nowrap;
+  font: 500 14px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); white-space: nowrap;
   padding: 3px 7px; border-radius: 6px; background: var(--group); box-shadow: 0 0 0 1px var(--border), 0 1px 0 1px var(--border);
 }
 /* Le téléchargement : l'icône, le nom, la version et la taille, un bouton bleu. */
 .download { display: flex; align-items: center; gap: 16px; padding: 16px 16px 16px 18px; }
 .download > img { width: 64px; height: 64px; flex: none; filter: drop-shadow(0 2px 4px rgb(var(--shade) / .2)); }
 .download div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-.download b { font-size: 18px; font-weight: 600; }
+.download b { font-size: 18px; font-weight: 500; }
 .download span { font-size: 14px; color: var(--secondary); }
 .download .dl { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-ui); padding: 11px 18px; border-radius: 9px; }
 .download .dl::before { content: ""; width: 14px; height: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v9M4 7.5 8 11.5l4-4M3 14h10'/%3E%3C/svg%3E") center / contain no-repeat; }
@@ -372,7 +376,7 @@ kbd {
 
 footer { padding: 160px 0 96px; }
 footer .col { font-size: var(--t-note); color: var(--secondary); }
-footer h3 { font-size: var(--t-note); font-weight: 600; color: var(--text); margin: 0 0 10px; }
+footer h3 { font-size: var(--t-note); font-weight: 500; color: var(--text); margin: 0 0 10px; }
 footer p { margin: 0 0 8px; }
 footer .signature { margin-top: 40px; color: var(--text); }
 .author { display: flex; align-items: flex-end; gap: 28px; margin: 64px 0 -96px; }
@@ -438,7 +442,7 @@ footer .signature { margin-top: 40px; color: var(--text); }
 details.row { padding: 0; }
 details.row summary {
   list-style: none; cursor: pointer; padding: 18px 44px 18px 20px; position: relative;
-  font-size: var(--t-body); font-weight: 600;
+  font-size: var(--t-body); font-weight: 500;
 }
 details.row summary::-webkit-details-marker { display: none; }
 details.row summary::after {
@@ -452,17 +456,17 @@ details.row .answer ol { margin: 0 0 10px; padding-left: 1.3em; }
 details.row .answer li { margin: 4px 0; }
 details.row .answer code { font: 14px/1.4 var(--mono); background: rgb(var(--line) / .05); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 details.row .answer img { width: 100%; max-width: 560px; height: auto; display: block; margin: 14px 0 6px; border-radius: 9px; border: .5px solid rgb(var(--line) / .2); }
-.answer b { font-weight: 600; color: var(--text); }
+.answer b { font-weight: 500; color: var(--text); }
 
 /* Versions : la plus récente en haut, la date et les nouveautés, une capture quand il y a quelque chose à voir. */
 .version { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 6px 20px; }
-.version .num { font-weight: 600; }
+.version .num { font-weight: 500; }
 .version .num small { display: block; font-weight: 400; font-size: 14px; color: var(--secondary); }
 .version .num a.detail { display: block; margin-top: 2px; font-weight: 400; font-size: 14px; }
 .version p { color: var(--body); }
 .version a.thumb { display: block; margin-top: 12px; width: 240px; max-width: 100%; }
 .version a.thumb img { width: 100%; height: auto; display: block; border-radius: 7px; border: .5px solid rgb(var(--line) / .2); box-shadow: 0 8px 20px -10px rgb(var(--shade) / .3); }
-.version .latest { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; vertical-align: 2px; }
+.version .latest { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 500; vertical-align: 2px; }
 
 /* En dessous de 980 px, la transcription passe sous la capture au lieu de la recouvrir. */
 @media (max-width: 980px) {
@@ -492,8 +496,10 @@ details.row .answer img { width: 100%; max-width: 560px; height: auto; display: 
 @supports (corner-shape: squircle) { .nav .home .marque { border-radius: 0.75em; corner-shape: squircle; } }
 @media (max-width: 480px) { .nav { gap: 8px; } .nav .links { gap: 12px; } }
 .nav .links { display: flex; align-items: center; gap: clamp(14px, 3vw, 28px); font-size: var(--t-note); }
-.nav .links a { color: var(--text); }
-.nav .links a[aria-current="page"] { color: var(--text); font-weight: 600; }
+/* La page où l'on est se dit par la couleur, jamais par la graisse : un mot plus gras est plus large, il paraît grossir et
+   pousse ses voisins d'une page à l'autre (24 décembre 2026). */
+.nav .links a:not(.button) { color: var(--secondary); }
+.nav .links a:not(.button):hover, .nav .links a[aria-current="page"] { color: var(--text); }
 .nav .links .button { padding: 8px 14px; }
 .about { --about-top: 96px; padding-top: var(--about-top); }
 @media (max-width: 760px) { .about { --about-top: 56px; } }
@@ -517,7 +523,7 @@ section.tight { padding-top: 64px; }
 .feature:first-of-type { padding-top: 80px; }
 .feature .col > h2 { text-align: left; }
 .feature .col > p { font-size: var(--t-body); color: var(--body); margin: 0 0 12px; }
-.feature .col > p b { color: var(--text); font-weight: 600; }
+.feature .col > p b { color: var(--text); font-weight: 500; }
 .feature .meta { font-size: var(--t-note); color: var(--secondary); margin: 16px 0 0 !important; }
 .feature .meta a + a::before { content: "\00a0· "; color: var(--secondary); }
 .feature figure { margin: 40px auto 0; max-width: 960px; }
@@ -546,7 +552,7 @@ footer .links a { color: var(--text); }
   .toc nav { display: flex; flex-direction: column; gap: 2px; }
   .toc a { font-size: var(--t-note); color: var(--secondary); padding: 6px 12px; border-radius: 7px; }
   .toc a:hover { color: var(--text); text-decoration: none; background: rgb(var(--line) / .04); }
-  .toc a[aria-current] { color: var(--text); font-weight: 500; background: rgb(var(--line) / .06); }
+  .toc a[aria-current] { color: var(--text); background: rgb(var(--line) / .06); }
   .with-toc .col { margin: 0; }
   .with-toc .feature figure { margin-left: 0; }
 }
@@ -663,7 +669,7 @@ main:focus { outline: none; }
   .toc nav { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
   .toc nav::-webkit-scrollbar { display: none; }
   .toc a { flex: none; font-size: 14px; color: var(--text); padding: 7px 12px; border-radius: 999px; background: var(--group); box-shadow: 0 0 0 1px var(--border); }
-  .toc a[aria-current] { box-shadow: 0 0 0 1px var(--edge); font-weight: 600; }
+  .toc a[aria-current] { box-shadow: 0 0 0 1px var(--edge); }
   .toc a:hover { text-decoration: none; }
 }
 
@@ -706,6 +712,7 @@ main:focus { outline: none; }
 
 /* Le titre d'une page à sommaire s'aligne sur le bord gauche du texte, pas au centre de l'écran (S38). */
 .page-head.avec-sommaire { text-align: left; }
+.page-head.avec-sommaire p { margin-left: 0; }
 @media (min-width: 1000px) and (max-width: 1599px) { .page-head.avec-sommaire { padding-left: 236px; } }
 @media (min-width: 1600px) { .page-head.avec-sommaire { max-width: 760px; margin: 0 auto; } }
 
@@ -716,7 +723,7 @@ main:focus { outline: none; }
 .install { margin-top: 56px; }
 .install .carte[hidden], .install [hidden] { display: none; }
 
-.install .question { margin: 8px 0 4px; text-align: center; font-size: var(--t-ui); font-weight: 600; color: var(--text); }
+.install .question { margin: 8px 0 4px; text-align: center; font-size: var(--t-ui); font-weight: 500; color: var(--text); }
 .agents { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px; }
 .agents button {
   display: flex; flex-direction: column; align-items: center; gap: 8px; width: 104px; padding: 12px 4px 10px; border: 0; border-radius: 14px;
@@ -753,10 +760,10 @@ main:focus { outline: none; }
 .prompt:active { transform: scale(.995); }
 .prompt > span:first-child { flex: 1; min-width: 0; }
 .prompt .url { white-space: nowrap; }
-.prompt .hint { flex: none; padding: 6px 12px; border-radius: 999px; background: var(--control); box-shadow: 0 0 0 1px var(--border); font: 600 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); }
+.prompt .hint { flex: none; padding: 6px 12px; border-radius: 999px; background: var(--control); box-shadow: 0 0 0 1px var(--border); font: 500 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); }
 .prompt .copied {
   position: absolute; left: 50%; bottom: calc(100% + 6px); translate: -50% 0; pointer-events: none;
-  font: 600 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); background: var(--control);
+  font: 500 13px/1 -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); background: var(--control);
   padding: 6px 10px; border-radius: 7px; box-shadow: 0 0 0 .5px rgb(var(--line) / .15), 0 8px 20px -8px rgb(var(--shade) / .35);
   animation: rise 1.6s ease-out forwards;
 }
