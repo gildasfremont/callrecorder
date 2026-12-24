@@ -718,15 +718,67 @@ Pas encore publié
 
 # À venir
 
-Rien de nouveau depuis la 0.33.0 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
+Avec la 0.34.0, Callrecorder devient Earwall. Vos interlocuteurs ont leur page, un enregistrement prend toute la fenêtre, et l’app se lit en français ou en anglais.
+
+## Prêt pour la prochaine version
+
+### Callrecorder s’appelle maintenant Earwall
+
+AvantL’app s’appelait Callrecorder.
+
+AprèsUn avis le dit en tête des Enregistrements, et ce que fera la mise à jour suivante. Vos enregistrements restent où ils sont.
+
+### Contacts, pour tous
+
+AvantLes interlocuteurs n’avaient pas de page dans l’app publiée.
+
+AprèsContacts range vos interlocuteurs, avec leurs enregistrements. Vos Contacts et l’agenda du Mac, si vous les autorisez, donnent les noms et les événements.
+
+### Un enregistrement prend toute la fenêtre
+
+AvantUn enregistrement s’ouvrait par-dessus la liste.
+
+AprèsIl s’ouvre dans la fenêtre, avec son titre en haut, l’événement de l’agenda et les autres fois d’une réunion qui se répète.
+
+### L’enregistrement en cours s’ouvre aussi
+
+AvantIl fallait attendre la fin pour l’ouvrir.
+
+AprèsCe qui s’enregistre s’ouvre comme le reste, avec le texte en direct et les captures d’écran à leur heure.
+
+### Une dictée ne lance plus d’enregistrement
+
+AvantDicter dans un navigateur pouvait lancer un enregistrement.
+
+AprèsLe micro pris dans une zone de texte ou une barre de recherche ne lance rien.
+
+### Un appel, un seul enregistrement (bêta)
+
+AvantUn appel pris par le téléphone et par le Mac donnait deux enregistrements.
+
+AprèsLes deux n’en font plus qu’un.
+
+### Et aussi
+
+- L’app se lit en français ou en anglais.
+
+- Sans casque, la voix de l’autre qui repasse par le haut-parleur est mieux retirée de votre micro.
+
+- À la réécoute, la parole passe devant et le reste derrière.
+
+- Une réunion reprise après une pause peut se réunir en un seul enregistrement.
+
+- Les extraits et « Garder le passage » sont retirés.
+
+- Les groupes ne classent plus les enregistrements ; ils servent à les fermer aux agents et à choisir ce que prend une copie.
 
 ## En essai
 
 Déjà dans l’app, mais pas encore ouvert à tous : ces essais s’ouvriront quand ils seront prêts. Rien n’est promis ni daté.
 
-### Et aussi
+### Votre voix, mieux reconnue
 
-- Votre voix reconnue à partir de plusieurs empreintes.
+Votre voix est reconnue à partir de plusieurs empreintes, au lieu d’une moyenne.
 
 ## Recherches en cours
 
