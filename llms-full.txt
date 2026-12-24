@@ -44,26 +44,6 @@ Trois engagements, le premier dès mercredi :
 
 Le filmage des palettes au quai n’a pas de date. Je peux préparer un mail qui confirme les quatre points.
 
-Claude
-
-Range ce que je me suis dicté cette semaine.
-
-5 notes vocales lues, du 27 au 30 oct.
-
-À faire
-
-- Relancer l’agence pour les visuels du salon, avant mercredi
-
-- Vérifier le budget LinkedIn : 80 % du trimestre déjà dépensés  Idées
-
-- Noël : le prénom dans l’objet du mail
-
-- Webinaire de jeudi : les chiffres de l’étude en premier  Perso
-
-- Réserver le resto pour l’anniversaire de Léa, samedi
-
-Je peux ajouter les deux premières à vos rappels.
-
 Installer Earwall
 
 macOS 15 ou plus récent · Mac M1 ou plus récent
@@ -114,7 +94,7 @@ Earwall s’installe sur un Mac. Envoyez-vous le lien pour l’ouvrir sur votre 
 
 - Répond sur vos conversations
 
-Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations ? Reliez-la dans Earwall, Réglages › Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac : passez par leur app, Claude pour Mac par exemple.
+Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pas vos conversations ? Reliez-la dans Earwall, à la page Agents. Claude et ChatGPT dans le navigateur ne voient pas votre Mac : passez par leur app, Claude pour Mac par exemple.
 
 ### Pas d’IA
 
@@ -124,7 +104,7 @@ Un souci en route ? Collez le texte de l’erreur dans votre IA. Elle ne voit pa
 
 - LireLisez le texte affiché après le bip. Cette lecture devient votre premier enregistrement : il est dans Earwall, dans la barre des menus.
 
-Rien ne part de votre Mac, aucune IA n’est reliée. À la fin, Réglages › Agents s’ouvre : vous y reliez la vôtre si vous le voulez. Des chiffres techniques aident à améliorer l’app : ils ne partent que si vous le cochez, dans Réglages › Général.
+Rien ne part de votre Mac, aucune IA n’est reliée. À la fin, la page Agents s’ouvre : vous y reliez la vôtre si vous le voulez. Des chiffres techniques aident à améliorer l’app : ils ne partent que si vous le cochez, dans le menu Paramètres.
 
 ---
 
@@ -134,7 +114,7 @@ Aller au contenu
 
 # Fonctionnement
 
-Earwall garde les appels, les réunions et les notes de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
+Earwall garde les appels et les réunions de la journée, sur le Mac et, en bêta, sur un téléphone Android relié. Votre IA peut ensuite les lire et y chercher ce dont vous avez besoin.
 
 ## Les appels s’enregistrent dès qu’ils commencent
 
@@ -144,15 +124,15 @@ Ce matin, vous rejoignez la visio d’un client avec votre adresse personnelle p
 
 Choisir les apps et les sites enregistrésEnregistrer les appels de votre iPhone
 
-## Les réunions, les notes et les appels du téléphone rejoignent la même liste
+## Les réunions et les appels du téléphone rejoignent la même liste
 
-Autour d’une table, sans visio, c’est vous qui lancez l’enregistrement en cliquant sur Enregistrer. Entre deux appels, une idée vous vient : vous appuyez sur fn + D, où que vous soyez sur le Mac, vous la dites, puis vous appuyez sur Entrée. La note est aussitôt transcrite et datée.
+Autour d’une table, sans visio, c’est vous qui lancez l’enregistrement en cliquant sur Enregistrer. Le Mac posé entre vous suffit : Earwall distingue les voix, et vous leur donnez un nom ensuite.
 
 Un téléphone Android relié au Mac bêta enregistre aussi. Il garde vos appels téléphoniques ordinaires et ceux de WhatsApp avec les deux voix, et peut lancer seul l’enregistrement des rendez-vous de votre agenda où vous êtes vraisemblablement plusieurs : un déjeuner, un entretien, une réunion avec des invités, mais pas une plage notée « Prépa ». Votre IA voit lesquels seront enregistrés dans les sept jours à venir, et change la règle si vous le lui demandez. Le son part ensuite sur le Mac, qui le transcrit ; le téléphone n’en garde qu’une version légère.
 
 Si vous avez passé la matinée en visio sur le Mac et l’après-midi au téléphone, vous retrouvez toute la journée dans l’ordre ; un onglet par appareil permet de n’en afficher qu’un bêta. Quand une visio se poursuit au téléphone, vous réunissez les deux enregistrements en une seule conversation. Si vous avez lancé une réunion avec le téléphone et que le Mac s’endort, le téléphone continue, et vous retrouvez une seule conversation.
 
-Enregistrer une réunion en face à facePrendre une note vocaleRelier un téléphone AndroidRéunir deux enregistrements d’une même conversation
+Enregistrer une réunion en face à faceRelier un téléphone AndroidRéunir deux enregistrements d’une même conversation
 
 ## Chaque enregistrement garde le rendez-vous qui lui correspond
 
@@ -162,7 +142,7 @@ Pour ce point fournisseur, Claude relit ensuite la transcription avec votre comp
 
 ## La transcription se fait sur le Mac
 
-Prenons un appel passé du bureau, sans casque, avec un fournisseur qui passe de l’anglais au français. La voix de votre interlocuteur sort du haut-parleur et revient dans votre micro : Earwall la retire avant de transcrire, et chaque passage est transcrit dans sa langue (sur macOS 26). Il reconnaît aussi votre voix, qu’il apprend en écoutant vos notes et vos appels passés au casque, et l’inscrit sous le nom « Moi ». La transcription ne passe par aucun compte ni aucun serveur.
+Prenons un appel passé du bureau, sans casque, avec un fournisseur qui passe de l’anglais au français. La voix de votre interlocuteur sort du haut-parleur et revient dans votre micro : Earwall la retire avant de transcrire, et chaque passage est transcrit dans sa langue (sur macOS 26). Il reconnaît aussi votre voix, qu’il apprend en écoutant vos appels passés au casque, et l’inscrit sous le nom « Moi ». La transcription ne passe par aucun compte ni aucun serveur.
 
 Si le Mac est déjà très occupé à ce moment-là, la transcription avance par morceaux, que vous pouvez lire au fur et à mesure. S’il se met en veille, elle reprend à son réveil, et aucune mise à jour ne vient l’interrompre.
 
@@ -176,9 +156,9 @@ Vous pouvez par exemple demander à Claude ce que vous avez promis à Paul jeudi
 
 Quand vous préparez la suite d’une réunion avec Claude Code, il suffit de copier son identifiant (clic droit sur l’enregistrement) et de le donner à Claude : il lit lui-même la réunion, sans que vous ayez à la lui résumer. Depuis la transcription, vous pouvez aussi envoyer un passage à Claude, avec les répliques qui l’entourent et ce qui était à l’écran.
 
-Claude range les nouveaux appels dans des groupes décrits chacun d’une phrase, un client ou un recrutement par exemple. Si un client est confidentiel, vous pouvez fermer son groupe à votre IA : aucune IA ne lit alors ses enregistrements, pas même la relecture, et aucune copie ne les emporte.
+Si un client est confidentiel, réunissez ses enregistrements dans un groupe et fermez-le à votre IA : aucune IA ne lit alors ses enregistrements, pas même la relecture, et aucune copie ne les emporte.
 
-Donner à Claude l’accès à vos enregistrementsRelier vos enregistrements à un autre agent IARanger vos enregistrements en groupes
+Donner à Claude l’accès à vos enregistrementsRelier vos enregistrements à un autre agent IAFermer un groupe à votre IA
 
 ## Vos conversations restent lisibles sans Earwall
 
@@ -200,11 +180,11 @@ Démarrer
 
 Ouvrir la fenêtre d’Earwall
 
-Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Conversations (⌘0) l’ouvre aussi.
+Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Enregistrements (⌘0) l’ouvre aussi.
 
-En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Écoute en continu (⌘2), Contacts, Agents et Local. En bas, Intégrations et Autorisations. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
+En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Journal des écoutes (⌘2), Contacts, Vie privée, Agents et Mac. En bas, Paramètres. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
 
-- Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Accès des agents à vos enregistrements : Claude Code, Claude Desktop et Codex (en bêta) sont reliés.
+- Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis Claude. Activez Laisser Claude lire vos enregistrements. Claude Code et Codex (en bêta) ont chacun leur page, avec le même réglage.
 
 - Quittez Claude, puis relancez-le.
 
@@ -222,11 +202,11 @@ Codex est relié comme Claude, sans rien faire, mais il est encore en bêta. Ear
 
 La configuration tient en trois lignes : un serveur nommé calls, la commande /Applications/CallRecorder.app/Contents/MacOS/CallRecorder et l’argument mcp.  Revoir les autorisations et les réglages
 
-Les réglages sont dans la barre latérale de la fenêtre (⌘,) : Agents et Local en haut, Intégrations et Autorisations en bas. Quand il manque quelque chose, un badge le signale sur l’entrée concernée, par exemple le micro sur Autorisations. Le panneau de la barre des menus le dit aussi, avec le bouton Autoriser.
+Les accès donnés à Earwall sont dans la barre latérale, à Mac › Autorisations : le micro, le son des apps, l’enregistrement de l’écran et l’accessibilité, chacun autorisé d’un clic. Quand il manque le micro ou le son des apps, la page Mac le dit en tête. Le panneau de la barre des menus le dit aussi, avec le bouton Autoriser.
 
-Autorisations donne chaque accès d’un clic. Les accès y sont rangés par usage : Enregistrement, Transcription, Pendant l’appel, Notifications et Protection des données. Vous y réglez aussi les apps et les sites enregistrés, la reconnaissance de votre voix, les captures d’écran, la pastille et l’icône de la barre des menus. Local règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent.  Choisir les apps et les sites enregistrés
+Mac › Stockage règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent. Le menu ⋯ des Enregistrements règle les apps et les sites enregistrés et la reconnaissance des voix. Paramètres, en bas de la barre latérale, règle l’app elle-même : les notifications, l’icône de la barre des menus, la fenêtre flottante pendant l’enregistrement, le partage des statistiques.  Choisir les apps et les sites enregistrés
 
-Dans la barre latérale, ouvrez Autorisations › Apps et sites. Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien : Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall reconnaît le site au titre de la fenêtre. Autres sites couvre les appels qu’il ne reconnaît pas.  Vérifier que tout s’enregistre : la page État
+Dans Enregistrements, ouvrez le menu ⋯, en face des onglets, puis Apps et sites… Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien : Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall reconnaît le site au titre de la fenêtre. Autres sites couvre les appels qu’il ne reconnaît pas.  Vérifier que tout s’enregistre : la page État
 
 En bas à droite de la fenêtre, cliquez sur la version, puis sur État. La page montre ce qu’Earwall a enregistré et transcrit ces 7 derniers jours, ce que les agents ont lu, les appels où le micro ou le son des apps n’a rien capté, ce qui attend et ce qui a échoué. Échap ramène aux enregistrements.
 
@@ -236,21 +216,15 @@ Enregistrer une réunion en face à face
 
 Posez le Mac sur la table, entre vous. Cliquez sur Enregistrer, en haut à droite de la fenêtre (⌘N), ou sur l’icône d’Earwall dans la barre des menus, puis sur Enregistrer une réunion. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur Arrêter l’enregistrement (⌘N). La transcription suit.
 
-Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois qu’Earwall l’a apprise à partir de vos notes et de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Prendre une note vocale
+Chaque voix reçoit un numéro et une couleur, « Voix 1 », « Voix 2 »… La vôtre devient « Moi » une fois qu’Earwall l’a apprise à partir de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.   Enregistrer une note
 
-- Dans Autorisations, activez Prise de note rapide.
-
-- Autorisez Earwall dans Réglages Système › Confidentialité et sécurité › Accessibilité, pour que fn + D fonctionne. Le bouton Ouvrir Réglages Système y mène.
-
-- Dans n’importe quelle app, appuyez sur fn + D : Earwall enregistre une note. Parlez, puis appuyez sur Entrée.
-
-Sans fn + D, choisissez Prendre une note (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur Enregistrer. La note est transcrite aussitôt et rangée dans le groupe Notes. Le filtre Notes de la recherche rassemble les notes. Claude et les autres agents la lisent comme un appel.  Capturer l’écran pendant un appel
+Pour garder une idée, choisissez Prendre une note (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur Enregistrer. Le même geste la termine. La note est transcrite et rejoint vos enregistrements.  Capturer l’écran pendant un appel
 
 Earwall capture déjà la fenêtre de l’appel quand l’affichage change. Pour garder une diapositive ou un document tout de suite :
 
-- Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur Capturer dans la pastille. Dans le panneau de la barre des menus, cliquez sur Capturer l’appel.
+- Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur Capturer l’appel dans le panneau de la barre des menus.
 
-- Ou, depuis n’importe quel bureau, appuyez sur fn + S : un son confirme la capture, sans ouvrir Earwall. Ce raccourci demande l’accès Accessibilité, le même que fn + D.
+- Ou, depuis n’importe quel bureau, appuyez sur fn + S : un son confirme la capture, sans ouvrir Earwall. Ce raccourci demande l’accès Accessibilité, à donner dans Mac › Autorisations.
 
 En réunion, la capture prend la fenêtre au premier plan, une présentation ou un document par exemple. Dans l’enregistrement, chaque capture se place sous la réplique qu’elle accompagne. Cliquez sur une capture pour l’afficher en grand. Les flèches du clavier passent d’une capture à l’autre.  Enregistrer les appels de votre iPhone
 
@@ -264,17 +238,17 @@ Grâce à Continuité, le Mac sert de combiné à votre iPhone : la voix passe p
 
 Un appel décroché sur l’iPhone lui-même ne passe pas par le Mac : il n’est pas enregistré.  Relier un téléphone Android (bêta)
 
-Dans la barre latérale, ouvrez Écoute en continu, puis cliquez sur Ajouter un appareil. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : Manuel, Événements du calendrier ou Tout le temps.  Arrêter ou supprimer un enregistrement
+Dans Enregistrements, cliquez sur le + à côté des onglets. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre : à la main ou tout le temps, avec ou sans les événements du calendrier.  Arrêter ou supprimer un enregistrement
 
 Pendant l’enregistrement, cliquez sur Arrêter l’enregistrement. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Pour effacer l’enregistrement en cours, faites un clic droit sur l’icône de la barre des menus, puis choisissez Supprimer cet appel.
 
-Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur ⌘⌫. Vous pouvez aussi ouvrir son menu ⋯, puis choisir Supprimer… L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur Annuler dans le message qui s’affiche, ou appuyez sur ⌘Z. Les derniers enregistrements supprimés restent aussi dans Local › Récemment supprimés.
+Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur ⌘⌫. Vous pouvez aussi ouvrir son menu ⋯, puis choisir Supprimer… L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur Annuler dans le message qui s’affiche, ou appuyez sur ⌘Z.
 
 Au quotidien
 
 Retrouver et réécouter un enregistrement
 
-Dans Enregistrements, tout se suit par jour, le plus récent en haut. Cliquez sur Jours, dans la barre d’outils, pour voir un jour par ligne, puis sur un jour pour y aller.
+Dans Enregistrements, tout se suit par jour, le plus récent en haut. Choisissez Présentation › Jours, dans la barre des menus, pour voir un jour par ligne, puis cliquez sur un jour pour y aller.
 
 Cliquez sur un enregistrement : il s’ouvre par-dessus la liste, avec le lecteur en bas. Espace lit ou met en pause. Cliquez sur l’onde ou sur l’heure d’une réplique pour aller à ce moment. La vitesse va jusqu’à 2×. Échap, la croix ou un clic à côté referment l’enregistrement. Double-cliquez dessus pour l’ouvrir dans sa propre fenêtre (⌘O).   Chercher dans vos enregistrements
 
@@ -284,7 +258,7 @@ Le temps de la recherche, la barre latérale devient la liste des filtres : une 
 
 Dans un enregistrement ouvert, la loupe (⌥⌘F) cherche dans son seul texte : Entrée ou ⌘G passent au mot suivant, ⇧⌘G au précédent.    Écouter une seule voix, nommer une voix
 
-Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Dans le menu des pistes, choisissez ce que vous entendez : Tout entendre, Sans ma voix ou Sans en face.
+Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Son bouton permet de n’entendre qu’elle.
 
 Pour nommer une voix, cliquez sur son nom, dans cette ligne ou dans la transcription, puis tapez son vrai nom. Pour une voix de télévision ou de radio, choisissez C’est un média.   Envoyer un passage à Claude ou le corriger
 
@@ -322,7 +296,7 @@ Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de 
 
 - Installez l’app du service sur votre Mac, par exemple Google Drive pour ordinateur, puis connectez-vous. iCloud Drive est déjà là si vous l’avez activé dans Réglages Système.
 
-- Dans la barre latérale d’Earwall, ouvrez Local. Sous Emplacements, cliquez sur Changer de dossier.
+- Dans la barre latérale d’Earwall, ouvrez Mac › Stockage. Sous Emplacements, cliquez sur Changer de dossier.
 
 - Dans la barre latérale de la fenêtre qui s’ouvre, cliquez sur Google Drive (ou iCloud Drive, Dropbox). Ouvrez Mon Drive ou un dossier à l’intérieur, puis cliquez sur Déplacer ici.
 
@@ -330,9 +304,9 @@ Earwall y déplace le dossier CallRecordings avec tous vos enregistrements, puis
 
 Les nouveaux enregistrements partent en ligne au fur et à mesure. Quand la durée de conservation de l’audio est passée, il part dans la corbeille du service. Le changement de dossier attend la fin de l’enregistrement ou de la transcription en cours. Pour revenir en arrière, choisissez à nouveau votre dossier personnel.
 
-Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie : Local › Emplacements › Ajouter une copie  Garder l’audio d’un enregistrement
+Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie : Mac › Stockage › Ajouter une copie.  Garder l’audio d’un enregistrement
 
-Une fois l’enregistrement transcrit et relu, le son d’origine s’efface et une version plus légère reste pour l’écoute. L’audio part à la corbeille au bout de 7 jours. Vous pouvez changer cette durée dans Local, à Conservation de l’audio. Avec Pour toujours, il reste jusqu’à ce que vous le supprimiez. La transcription et les captures restent. Au-dessus du lecteur, un avis dit quand l’audio partira, avec Garder l’audio.
+Une fois l’enregistrement transcrit et relu, le son d’origine s’efface et une version plus légère reste pour l’écoute. L’audio part à la corbeille au bout de 7 jours. Vous pouvez changer cette durée dans Mac › Stockage, à Conservation de l’audio. Avec Pour toujours, il reste jusqu’à ce que vous le supprimiez. La transcription et les captures restent. Au-dessus du lecteur, un avis dit quand l’audio partira, avec Garder l’audio.
 
 Pour le garder, choisissez Garder l’audio dans le menu ⋯ de l’enregistrement ou au clic droit dans la liste. Dans le menu Conversation, la commande s’appelle Garder l’enregistrement. Vous pouvez aussi le demander à Claude : « Garde l’enregistrement de cet appel ».
 
@@ -340,7 +314,7 @@ Si ça coince
 
 Claude ne voit pas vos appels
 
-Quittez complètement Claude (⌘Q), puis relancez-le : il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez Agents › Claude dans Earwall et vérifiez que Accès des agents à vos enregistrements est activé.  Une erreur pendant l’installation
+Quittez complètement Claude (⌘Q), puis relancez-le : il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez Agents › Claude dans Earwall et vérifiez que Laisser Claude lire vos enregistrements est activé.  Une erreur pendant l’installation
 
 Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent : l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.  Mettre Earwall à jour
 
@@ -492,9 +466,9 @@ Pensez à informer vos interlocuteurs de l’enregistrement et à respecter la l
 
 ## Sur votre Mac
 
-L’audio est enregistré et transcrit sur votre Mac. Earwall y garde la transcription, des captures de la fenêtre d’appel et le texte qu’elles montrent. Une fois l’enregistrement transcrit et relu, le son d’origine est effacé et une version plus légère reste pour l’écoute, sauf pour les enregistrements dont vous gardez l’audio. L’audio part ensuite à la corbeille au bout de 7 jours, une durée réglable dans Local. Si elle est réglée sur « Pour toujours », la version légère reste jusqu’à ce que vous la supprimiez. Le reste est gardé jusqu’à ce que vous le supprimiez.
+L’audio est enregistré et transcrit sur votre Mac. Earwall y garde la transcription, des captures de la fenêtre d’appel et le texte qu’elles montrent. Une fois l’enregistrement transcrit et relu, le son d’origine est effacé et une version plus légère reste pour l’écoute, sauf pour les enregistrements dont vous gardez l’audio. L’audio part ensuite à la corbeille au bout de 7 jours, une durée réglable dans Mac › Stockage. Si elle est réglée sur « Pour toujours », la version légère reste jusqu’à ce que vous la supprimiez. Le reste est gardé jusqu’à ce que vous le supprimiez.
 
-Votre empreinte de voix, apprise sur vos notes et vos appels au casque, sert à reconnaître vos phrases. Dans la fenêtre d’Earwall, Autorisations › Reconnaître ma voix la coupe et l’efface, sauf les copies gardées dans le dossier de chaque enregistrement où elle vous a reconnu. Les voix des autres servent à les distinguer le temps de la transcription : aucune empreinte n’en est gardée.
+Votre empreinte de voix, apprise sur vos appels au casque et vos notes, sert à reconnaître vos phrases. Dans la fenêtre d’Earwall, « Reconnaître ma voix », dans le menu ⋯ des Enregistrements, la coupe et l’efface, sauf les copies gardées dans le dossier de chaque enregistrement où elle vous a reconnu. Les voix des autres servent à les distinguer le temps de la transcription : aucune empreinte n’en est gardée.
 
 Earwall ne lit les messages de WhatsApp que si vous activez Intégrations › Vocaux WhatsApp. Il n’y prend que les vocaux que vous vous envoyez à vous-même. macOS vous demande alors d’autoriser l’accès aux données de WhatsApp.
 
@@ -506,17 +480,17 @@ Les appels passés sur le téléphone se captent aussi par le Wi-Fi, sans régla
 
 ## Les données qui quittent le Mac
 
-L’audio ne quitte le Mac que si vous placez le dossier des enregistrements dans Google Drive, iCloud Drive ou Dropbox, ou si vous y copiez des groupes (Local › Emplacements › Ajouter une copie) : ce service en garde alors une copie.
+L’audio ne quitte le Mac que si vous placez le dossier des enregistrements dans Google Drive, iCloud Drive ou Dropbox, ou si vous y copiez des groupes (Mac › Stockage › Ajouter une copie) : ce service en garde alors une copie.
 
-Claude Code, Claude Desktop et Codex, s’ils sont installés, ont d’office accès à vos enregistrements. Un agent IA relié peut lire tous ceux qui ne sont pas dans un groupe fermé aux agents : transcriptions, texte lu à l’écran, captures. Tout ce qu’il lit part chez son éditeur, sauf s’il tourne sur votre Mac. Pour couper cet accès : Intégrations, à la page de chaque agent, la ligne « Accès des agents à vos enregistrements ».
+Claude Code, Claude Desktop et Codex, s’ils sont installés, ont d’office accès à vos enregistrements. Un agent IA relié peut lire tous ceux qui ne sont pas dans un groupe fermé aux agents : transcriptions, texte lu à l’écran, captures. Tout ce qu’il lit part chez son éditeur, sauf s’il tourne sur votre Mac. Pour couper cet accès : Agents, à la page de chacun, la ligne « Laisser Claude lire vos enregistrements » (ou Claude Code, ou Codex).
 
-Si Claude Code est connecté à votre compte sur ce Mac, il relit chaque enregistrement, d’office : la transcription, les captures de la fenêtre d’appel, le texte lu à l’écran, les titres de vos groupes et votre nom partent chez Anthropic, sur votre forfait. Les groupes fermés aux agents n’y partent pas. Pour couper cette relecture : Intégrations › Claude Code, à la ligne « Améliorer chaque transcription ». La transcription, elle, reste faite sur votre Mac.
+Si Claude Code est connecté à votre compte sur ce Mac, il relit chaque enregistrement, d’office : la transcription, les captures de la fenêtre d’appel, le texte lu à l’écran, les titres de vos groupes et votre nom partent chez Anthropic, sur votre forfait. Les groupes fermés aux agents n’y partent pas. Pour couper cette relecture : Agents › Claude Code, à la ligne « Améliorer chaque transcription ». La transcription, elle, reste faite sur votre Mac.
 
 Envoyer à Claude ouvre Claude, Cowork ou ChatGPT avec le passage choisi, les répliques autour et ce qui était à l’écran. Rien ne part sans ce clic.
 
 ## Les données envoyées à Gildas
 
-Pendant l’installation, trois jours au plus, Earwall envoie d’office son journal de fonctionnement à Gildas Frémont pour l’aider à corriger les problèmes : votre nom et vos dossiers y sont masqués, l’audio et les transcriptions n’en font jamais partie. Cet envoi s’arrête de lui-même après votre premier appel transcrit. Ensuite, Earwall envoie chaque jour la version de l’app et de macOS, un identifiant tiré au hasard et des chiffres : appels enregistrés, ratés, transcrits et lus, leur durée, leur nombre par app. Jamais leur contenu ni leur nom. Ces envois sont gardés 90 jours. Vous pouvez les couper dans Autorisations, à la ligne « Envoyer des informations à Gildas ».
+Pendant l’installation, trois jours au plus, Earwall envoie d’office son journal de fonctionnement à Gildas Frémont pour l’aider à corriger les problèmes : votre nom et vos dossiers y sont masqués, l’audio et les transcriptions n’en font jamais partie. Cet envoi s’arrête de lui-même après votre premier appel transcrit. Ensuite, Earwall envoie chaque jour la version de l’app et de macOS, un identifiant tiré au hasard et des chiffres : appels enregistrés, ratés, transcrits et lus, leur durée, leur nombre par app. Jamais leur contenu ni leur nom. Ces envois sont gardés 90 jours. Vous pouvez les couper dans le menu Paramètres, à la ligne « Partager les statistiques d’utilisation ».
 
 Si vous laissez un message depuis ce site, il est envoyé à Gildas Frémont et conservé en privé sur un serveur (Vercel, à Paris) jusqu’à ce que son Earwall le récupère, puis effacé du serveur. Seuls sont gardés le texte, sa date et une empreinte de votre adresse IP, qui sert à limiter les envois abusifs. Si vous dictez votre message, votre navigateur fait transcrire votre voix par son propre service (Google pour Chrome, Microsoft pour Edge, Apple pour Safari) : seul le texte est envoyé.
 
@@ -2566,26 +2540,6 @@ Three commitments, the first one starting Wednesday:
 
 Shrink-wrapping the pallets at the dock has no date. I can draft an email confirming all four points.
 
-Claude
-
-Sort out what I dictated to myself this week.
-
-Read 5 voice notes, Oct 27 to 30
-
-To do
-
-- Chase the agency for the trade show visuals, before Wednesday
-
-- Check the LinkedIn budget: 80% of the quarter already spent  Ideas
-
-- Christmas: first name in the email subject line
-
-- Thursday’s webinar: lead with the survey numbers  Personal
-
-- Book the restaurant for Léa’s birthday, Saturday
-
-I can add the first two to your reminders.
-
 Install Earwall
 
 macOS 15 or later · M1 Mac or later
@@ -2636,7 +2590,7 @@ Earwall installs on a Mac. Send yourself the link to open it on your Mac.Send th
 
 - Answers about your conversations
 
-Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Earwall, Settings › Agents. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, Claude for Mac for example.
+Something went wrong? Paste the error text into your AI. It can’t see your conversations? Connect it in Earwall, on the Agents page. Claude and ChatGPT in the browser can’t see your Mac: use their app instead, Claude for Mac for example.
 
 ### No AI
 
@@ -2646,7 +2600,7 @@ Something went wrong? Paste the error text into your AI. It can’t see your con
 
 - ReadRead the text shown after the beep. That reading becomes your first recording: it’s in Earwall, in the menu bar.
 
-Nothing leaves your Mac, and no AI is connected. At the end, Settings › Agents opens: connect yours there if you want. Technical figures help improve the app: they’re only sent if you tick the box, in Settings › General.
+Nothing leaves your Mac, and no AI is connected. At the end, the Agents page opens: connect yours there if you want. Technical figures help improve the app: they’re only sent if you tick the box, in the Settings menu.
 
 ---
 
@@ -2656,7 +2610,7 @@ Skip to content
 
 # How it works
 
-Earwall keeps your calls, meetings and notes from the day, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
+Earwall keeps the day’s calls and meetings, on the Mac and, in beta, on a connected Android phone. Your AI can then read them and find what you need in them.
 
 ## Calls are recorded as soon as they start
 
@@ -2666,15 +2620,15 @@ This morning, you join a client’s video call with your personal address instea
 
 Choose which apps and sites are recordedRecord your iPhone calls
 
-## Meetings, notes and phone calls go into the same list
+## Meetings and phone calls go into the same list
 
-Around a table, with no video call, you start the recording yourself by clicking Record. Between two calls, an idea comes to you: press fn + D wherever you are on the Mac, say it, then press Return. The note is transcribed and dated right away.
+Around a table, with no video call, you start the recording yourself by clicking Record. The Mac sitting between you is enough: Earwall tells the voices apart, and you name them afterwards.
 
 An Android phone connected to the Mac beta records too. It keeps your regular phone calls and WhatsApp calls with both voices, and can start recording on its own for calendar events where you’re likely not alone: a lunch, an interview, a meeting with guests, but not a block labeled “Prep”. Your AI can see which ones will be recorded over the next seven days, and changes the rule if you ask. The audio then goes to the Mac, which transcribes it; the phone keeps only a lightweight version.
 
 If you spent the morning on video calls on the Mac and the afternoon on the phone, you get the whole day in order; a tab for each device lets you show just one beta. When a video call carries on over the phone, you merge the two recordings into one conversation. If you started a meeting with the phone and the Mac goes to sleep, the phone keeps going, and you end up with a single conversation.
 
-Record an in-person meetingTake a voice noteConnect an Android phoneMerge two recordings of the same conversation
+Record an in-person meetingConnect an Android phoneMerge two recordings of the same conversation
 
 ## Each recording keeps its calendar event
 
@@ -2684,7 +2638,7 @@ For that supplier check-in, Claude then reviews the transcript with your Claude 
 
 ## Transcription happens on the Mac
 
-Take a call from the office, without a headset, with a supplier who switches between English and French. The other person’s voice comes out of the speaker and back into your microphone: Earwall removes it before transcribing, and each passage is transcribed in its own language (on macOS 26). It also recognizes your voice, which it learns from your notes and the calls you take with a headset, and labels it “Me”. Transcription goes through no account and no server.
+Take a call from the office, without a headset, with a supplier who switches between English and French. The other person’s voice comes out of the speaker and back into your microphone: Earwall removes it before transcribing, and each passage is transcribed in its own language (on macOS 26). It also recognizes your voice, which it learns from the calls you take with a headset, and labels it “Me”. Transcription goes through no account and no server.
 
 If the Mac is already very busy at that moment, transcription moves forward in chunks, which you can read as they come. If it goes to sleep, transcription picks up when it wakes, and no update interrupts it.
 
@@ -2698,9 +2652,9 @@ You can ask Claude, for example, what you promised Paul on Thursday: it finds th
 
 When you’re preparing the follow-up to a meeting with Claude Code, just copy its ID (right-click the recording) and give it to Claude: it reads the meeting itself, without you having to summarize it. From the transcript, you can also send a passage to Claude, with the lines around it and what was on screen.
 
-Claude sorts new calls into groups, each described in one sentence: a client or a hire, for example. If a client is confidential, you can close their group to your AI: then no AI reads its recordings, not even the review, and no copy takes them along.
+If a client is confidential, put their recordings in a group and close it to your AI: then no AI reads its recordings, not even the review, and no copy takes them along.
 
-Give Claude access to your recordingsConnect your recordings to another AI agentSort your recordings into groups
+Give Claude access to your recordingsConnect your recordings to another AI agentClose a group to your AI
 
 ## Your conversations stay readable without Earwall
 
@@ -2724,9 +2678,9 @@ Open the Earwall window
 
 Click the Earwall icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window › Conversations (⌘0) opens it too.
 
-At the top of the sidebar are Search, Recordings (⌘1), Continuous Listening (⌘2), Contacts, Agents and Local. At the bottom, Integrations and Permissions. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
+At the top of the sidebar are Search, Recordings (⌘1), Listening journal (⌘2), Contacts, Privacy, Agents and Mac. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
 
-- If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Agent access to your recordings: Claude Code, Claude Desktop and Codex (in beta) are connected.
+- If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then Claude. Turn on Let Claude read your recordings. Claude Code and Codex (in beta) each have their own page, with the same setting.
 
 - Quit Claude, then open it again.
 
@@ -2744,11 +2698,11 @@ Codex is connected like Claude, with nothing to do, but it is still in beta. Ear
 
 The configuration fits in three lines: a server named calls, the command /Applications/CallRecorder.app/Contents/MacOS/CallRecorder and the argument mcp.  Review permissions and settings
 
-Settings are in the window’s sidebar (⌘,): Agents and Local at the top, Integrations and Permissions at the bottom. When something is missing, a badge flags it on the item concerned, for example the microphone on Permissions. The menu bar panel says so too, with an Allow button.
+The access you give Earwall is in the sidebar, under Mac › Permissions: microphone, app audio, screen recording and accessibility, each granted in one click. When the microphone or app audio is missing, the Mac page says so at the top. The menu bar panel says so too, with an Allow button.
 
-Permissions grants each access in one click. Access is grouped by use: Recording, Transcription, During the call, Notifications and Data protection. This is also where you set which apps and sites are recorded, recognition of your voice, screenshots, the floating pill and the menu bar icon. Local sets audio retention and the recordings folder, and shows how much space they take up.  Choose which apps and sites are recorded
+Mac › Storage sets audio retention and the recordings folder, and shows how much space they take up. The ⋯ menu in Recordings sets which apps and sites are recorded, and voice recognition. Settings, at the bottom of the sidebar, is for the app itself: notifications, the menu bar icon, the floating window while recording, sharing statistics.  Choose which apps and sites are recorded
 
-In the sidebar, open Permissions › Apps and sites. Each app has its own switch. In a browser, each site has its own: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall recognizes the site from the window title. Other sites covers calls it doesn’t recognize.  Check that everything is being recorded: the Status page
+In Recordings, open the ⋯ menu, across from the tabs, then Apps and sites… Each app has its own switch. In a browser, each site has its own: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall recognizes the site from the window title. Other sites covers calls it doesn’t recognize.  Check that everything is being recorded: the Status page
 
 At the bottom right of the window, click the version, then Status. The page shows what Earwall has recorded and transcribed over the last 7 days, what agents have read, calls where the microphone or app audio picked up nothing, what is waiting and what has failed. Esc takes you back to your recordings.
 
@@ -2758,21 +2712,15 @@ Record an in-person meeting
 
 Put the Mac on the table, between you. Click Record, at the top right of the window (⌘N), or click the Earwall icon in the menu bar, then Record a meeting. During the meeting, the recorder takes the button’s place, with the elapsed time, the sound level, capture, pause and stop. To finish, click Stop recording (⌘N). The transcript follows.
 
-Each voice gets a number and a color: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your notes and your headset calls. To give a voice its real name, click its name in the transcript.   Take a voice note
+Each voice gets a number and a color: “Voice 1”, “Voice 2”… Yours becomes “Me” once Earwall has learned it from your headset calls. To give a voice its real name, click its name in the transcript.   Record a note
 
-- In Permissions, turn on Quick note.
-
-- Allow Earwall in System Settings › Privacy & Security › Accessibility, so that fn + D works. The Open System Settings button takes you there.
-
-- In any app, press fn + D: Earwall records a note. Speak, then press Return.
-
-Without fn + D, choose Take a note (⇧⌘N) from the File menu, or right-click Record. The note is transcribed right away and filed in the Notes group. The Notes filter in search gathers all your notes. Claude and other agents read a note just like a call.  Capture the screen during a call
+To keep an idea, choose Take a note (⇧⌘N) from the File menu, or right-click Record. The same gesture ends it. The note is transcribed and joins your recordings.  Capture the screen during a call
 
 Earwall already captures the call window when the display changes. To keep a slide or a document right now:
 
-- Click the capture button in the recorder, at the top right of the window, or Capture in the floating pill. In the menu bar panel, click Capture the call.
+- Click the capture button in the recorder, at the top right of the window, or Capture the call in the menu bar panel.
 
-- Or, from any desktop, press fn + S: a sound confirms the capture, without opening Earwall. This shortcut needs Accessibility access, the same as fn + D.
+- Or, from any desktop, press fn + S: a sound confirms the capture, without opening Earwall. This shortcut needs Accessibility access, granted under Mac › Permissions.
 
 In a meeting, the capture takes the window in front, a presentation or a document for example. In the recording, each capture sits under the line it goes with. Click a capture to see it full size. The arrow keys move from one capture to the next.  Record your iPhone calls
 
@@ -2786,17 +2734,17 @@ With Continuity, your Mac works as a handset for your iPhone: the voice goes thr
 
 A call answered on the iPhone itself doesn’t go through the Mac: it isn’t recorded.  Connect an Android phone (beta)
 
-In the sidebar, open Continuous Listening, then click Add a device. Earwall walks you through installing its app on the phone, with a code or a cable. The phone then records your calls and meetings, and sends them to the Mac. The phone decides for itself when it records: Manual, Calendar events or All the time.  Stop or delete a recording
+In Recordings, click the + next to the tabs. Earwall walks you through installing its app on the phone, with a code or a cable. The phone then records your calls and meetings, and sends them to the Mac. The phone decides for itself when it records: by hand or all the time, with or without calendar events.  Stop or delete a recording
 
 While recording, click Stop recording. The button is in the recorder, at the top right of the window (the square, ⌘N), in the floating pill and in the menu bar panel. To delete the recording in progress, right-click the menu bar icon, then choose Delete this call.
 
-Once the recording is finished, select it in the list and press ⌘⌫. You can also open its ⋯ menu, then choose Delete… The recording goes to the trash. To get it back, click Undo in the message that appears, or press ⌘Z. Recently deleted recordings also stay in Local › Recently deleted.
+Once the recording is finished, select it in the list and press ⌘⌫. You can also open its ⋯ menu, then choose Delete… The recording goes to the trash. To get it back, click Undo in the message that appears, or press ⌘Z.
 
 Day to day
 
 Find and replay a recording
 
-In Recordings, everything runs by day, most recent at the top. Click Days in the toolbar to see one day per line, then click a day to jump to it.
+In Recordings, everything runs by day, most recent at the top. Choose View › Days in the menu bar to see one day per line, then click a day to jump to it.
 
 Click a recording: it opens over the list, with the player at the bottom. Space plays or pauses. Click the waveform or the time of a line to go to that moment. Speed goes up to 2×. Esc, the close button or a click outside closes the recording. Double-click it to open it in its own window (⌘O).   Search your recordings
 
@@ -2806,7 +2754,7 @@ While you search, the sidebar becomes the list of filters: a time period, Calls,
 
 In an open recording, the magnifying glass (⌥⌘F) searches its text only: Return or ⌘G goes to the next match, ⇧⌘G to the previous one.    Listen to a single voice, name a voice
 
-In an open recording, click Voices, at the end of the player. Each voice has its own line, with its color, its name and its speaking time, and the waveform takes the color of whoever is speaking. In the tracks menu, choose what you hear: Everything, Without my voice or Without the other side.
+In an open recording, click Voices, at the end of the player. Each voice has its own line, with its color, its name and its speaking time, and the waveform takes the color of whoever is speaking. Its button lets you hear that voice alone.
 
 To name a voice, click its name, in that line or in the transcript, then type its real name. For a TV or radio voice, choose It’s media.   Send a passage to Claude or correct it
 
@@ -2844,7 +2792,7 @@ By default, your recordings are kept in the CallRecordings folder on your Mac. I
 
 - Install the service’s app on your Mac, for example Google Drive for desktop, then sign in. iCloud Drive is already there if you turned it on in System Settings.
 
-- In the Earwall sidebar, open Local. Under Locations, click Change folder.
+- In the Earwall sidebar, open Mac › Storage. Under Locations, click Change folder.
 
 - In the sidebar of the window that opens, click Google Drive (or iCloud Drive, Dropbox). Open My Drive or a folder inside it, then click Move here.
 
@@ -2852,9 +2800,9 @@ Earwall moves the CallRecordings folder there with all your recordings, then res
 
 New recordings go online as they come. When the audio retention period is over, the audio goes to the service’s trash. Changing folders waits until the current recording or transcription is done. To go back, choose your home folder again.
 
-Your recordings are then stored with Google, Apple or Dropbox, not only on your Mac. All of them go there, including those in groups closed to agents. To send only some groups, make a copy instead: Local › Locations › Add a copy  Keep a recording’s audio
+Your recordings are then stored with Google, Apple or Dropbox, not only on your Mac. All of them go there, including those in groups closed to agents. To send only some groups, make a copy instead: Mac › Storage › Add a copy.  Keep a recording’s audio
 
-Once the recording is transcribed and reviewed, the original audio is deleted and a lighter version stays for playback. The audio goes to the trash after 7 days. You can change that in Local, under Audio retention. With Forever, it stays until you delete it. The transcript and screenshots stay. Above the player, a notice says when the audio will go, with Keep audio.
+Once the recording is transcribed and reviewed, the original audio is deleted and a lighter version stays for playback. The audio goes to the trash after 7 days. You can change that in Mac › Storage, under Audio retention. With Forever, it stays until you delete it. The transcript and screenshots stay. Above the player, a notice says when the audio will go, with Keep audio.
 
 To keep it, choose Keep audio from the recording’s ⋯ menu or by right-clicking it in the list. In the Conversation menu, the command is called Keep recording. You can also ask Claude: “Keep the recording of this call”.
 
@@ -2862,7 +2810,7 @@ Troubleshooting
 
 Claude can’t see your calls
 
-Quit Claude completely (⌘Q), then open it again: it only picks up access to your calls at startup. If nothing changes, open Agents › Claude in Earwall and check that Agent access to your recordings is on.  An error during installation
+Quit Claude completely (⌘Q), then open it again: it only picks up access to your calls at startup. If nothing changes, open Agents › Claude in Earwall and check that Let Claude read your recordings is on.  An error during installation
 
 Copy all the text from Terminal. Paste it into Claude or another agent: the installer explains each failure in French, and the agent will tell you what to do. Then run the same line again.  Update Earwall
 
@@ -3014,9 +2962,9 @@ Remember to tell the people you talk to that you’re recording, and to follow t
 
 ## On your Mac
 
-Audio is recorded and transcribed on your Mac. Earwall keeps the transcript there, along with screenshots of the call window and the text they show. Once the recording is transcribed and reviewed, the original audio is erased and a lighter version stays for playback, except for recordings whose audio you keep. The audio then goes to the Trash after 7 days, a duration you can change in Local. If it’s set to “Forever”, the lighter version stays until you delete it. Everything else is kept until you delete it.
+Audio is recorded and transcribed on your Mac. Earwall keeps the transcript there, along with screenshots of the call window and the text they show. Once the recording is transcribed and reviewed, the original audio is erased and a lighter version stays for playback, except for recordings whose audio you keep. The audio then goes to the Trash after 7 days, a duration you can change in Mac › Storage. If it’s set to “Forever”, the lighter version stays until you delete it. Everything else is kept until you delete it.
 
-Your voiceprint, learned from your notes and the calls you take with a headset, is used to recognize what you say. In the Earwall window, Permissions › Recognize my voice turns it off and erases it, except the copies kept in the folder of each recording where it recognized you. Other people’s voices are used to tell them apart during transcription: no voiceprint of theirs is kept.
+Your voiceprint, learned from your notes and the calls you take with a headset, is used to recognize what you say. In the Earwall window, “Recognize my voice”, in the ⋯ menu of Recordings, turns it off and erases it, except the copies kept in the folder of each recording where it recognized you. Other people’s voices are used to tell them apart during transcription: no voiceprint of theirs is kept.
 
 Earwall only reads WhatsApp messages if you turn on Integrations › WhatsApp voice messages. It only takes the voice messages you send to yourself. macOS then asks you to allow access to WhatsApp’s data.
 
@@ -3028,17 +2976,17 @@ Calls made on the phone are also picked up over Wi-Fi, with no setting to turn t
 
 ## Data that leaves the Mac
 
-Audio only leaves the Mac if you put the recordings folder in Google Drive, iCloud Drive or Dropbox, or copy groups there (Local › Locations › Add a copy): that service then keeps a copy.
+Audio only leaves the Mac if you put the recordings folder in Google Drive, iCloud Drive or Dropbox, or copy groups there (Mac › Storage › Add a copy): that service then keeps a copy.
 
-Claude Code, Claude Desktop and Codex, if installed, have access to your recordings by default. A connected AI agent can read every recording that isn’t in a group closed to agents: transcripts, text read on screen, screenshots. Everything it reads goes to the company that makes it, unless it runs on your Mac. To turn off this access: Integrations, on each agent’s page, the line “Agent access to your recordings”.
+Claude Code, Claude Desktop and Codex, if installed, have access to your recordings by default. A connected AI agent can read every recording that isn’t in a group closed to agents: transcripts, text read on screen, screenshots. Everything it reads goes to the company that makes it, unless it runs on your Mac. To turn off this access: Agents, on each agent’s page, the line “Let Claude read your recordings” (or Claude Code, or Codex).
 
-If Claude Code is signed in to your account on this Mac, it reviews every recording by default: the transcript, screenshots of the call window, text read on screen, your group titles and your name go to Anthropic, on your plan. Groups closed to agents are not sent. To turn off this review: Integrations › Claude Code, the line “Improve every transcript”. Transcription itself still happens on your Mac.
+If Claude Code is signed in to your account on this Mac, it reviews every recording by default: the transcript, screenshots of the call window, text read on screen, your group titles and your name go to Anthropic, on your plan. Groups closed to agents are not sent. To turn off this review: Agents › Claude Code, the line “Improve every transcript”. Transcription itself still happens on your Mac.
 
 Send to Claude opens Claude, Cowork or ChatGPT with the chosen passage, the lines around it and what was on screen. Nothing is sent without that click.
 
 ## Data sent to Gildas
 
-During installation, for three days at most, Earwall sends its activity log to Gildas Frémont by default to help fix problems: your name and folders are masked, and audio and transcripts are never part of it. This stops on its own after your first transcribed call. After that, Earwall sends the app and macOS version, a random ID and some figures each day: calls recorded, missed, transcribed and read, their length, how many per app. Never their content or their names. This data is kept for 90 days. You can turn it off in Permissions, the line “Send information to Gildas”.
+During installation, for three days at most, Earwall sends its activity log to Gildas Frémont by default to help fix problems: your name and folders are masked, and audio and transcripts are never part of it. This stops on its own after your first transcribed call. After that, Earwall sends the app and macOS version, a random ID and some figures each day: calls recorded, missed, transcribed and read, their length, how many per app. Never their content or their names. This data is kept for 90 days. You can turn it off in the Settings menu, the line “Share usage statistics”.
 
 If you leave a message from this site, it’s sent to Gildas Frémont and stored privately on a server (Vercel, in Paris) until Gildas’s Earwall picks it up, then erased from the server. Only the text, its date and a hash of your IP address are kept; the hash is used to limit abuse. If you dictate your message, your browser has your voice transcribed by its own service (Google for Chrome, Microsoft for Edge, Apple for Safari): only the text is sent.
 

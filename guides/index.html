@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500&text=aelrw&display=swap">
-<link rel="stylesheet" href="../style.css?v=144">
+<link rel="stylesheet" href="../style.css?v=153">
 <script src="/langue.js?v=1"></script>
 </head>
 <body>
@@ -59,13 +59,13 @@
       <p class="group-label">Démarrer</p>
       <div class="group">
         <details class="row" id="fenetre"><summary>Ouvrir la fenêtre d’Earwall</summary><div class="answer">
-          <p>Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour&nbsp;: cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre&nbsp;› <b>Conversations</b> (⌘0) l’ouvre aussi.</p>
-          <p>En haut de la barre latérale se trouvent <b>Rechercher</b>, <b>Enregistrements</b> (⌘1), <b>Écoute en continu</b> (⌘2), <b>Contacts</b>, <b>Agents</b> et <b>Local</b>. En bas, <b>Intégrations</b> et <b>Autorisations</b>. En tête des pages, un onglet par appareil&nbsp;: <b>Tous</b>, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre <b>État</b> et recherche les mises à jour.</p>
+          <p>Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour&nbsp;: cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre&nbsp;› <b>Enregistrements</b> (⌘0) l’ouvre aussi.</p>
+          <p>En haut de la barre latérale se trouvent <b>Rechercher</b>, <b>Enregistrements</b> (⌘1), <b>Journal des écoutes</b> (⌘2), <b>Contacts</b>, <b>Vie privée</b>, <b>Agents</b> et <b>Mac</b>. En bas, <b>Paramètres</b>. En tête des pages, un onglet par appareil&nbsp;: <b>Tous</b>, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre <b>État</b> et recherche les mises à jour.</p>
           <img class="decoupe" srcset="../img/fenetre/liste-1280w.webp?v=2 1280w, ../img/fenetre/liste.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/liste.webp?v=2" width="2560" height="1582" loading="lazy" alt="La fenêtre d’Earwall. À gauche, Rechercher, Enregistrements, Journal des écoutes, Contacts, Agents et Local, puis Intégrations et Autorisations. À droite, les enregistrements d’un directeur financier, par jour, chacun sur sa carte&nbsp;: l’heure et la durée, le titre, l’app et les gens, les captures de la visio.">
         </div></details>
         <details class="row" id="claude"><summary>Donner à Claude l’accès à vos enregistrements</summary><div class="answer">
           <ol>
-            <li>Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Claude</b>. Activez <b>Accès des agents à vos enregistrements</b>&nbsp;: Claude Code, Claude Desktop et Codex (en bêta) sont reliés.</li>
+            <li>Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez <b>Agents</b>, puis <b>Claude</b>. Activez <b>Laisser Claude lire vos enregistrements</b>. Claude Code et Codex (en bêta) ont chacun leur page, avec le même réglage.</li>
             <li>Quittez Claude, puis relancez-le.</li>
             <li>Demandez-lui par exemple&nbsp;: «&nbsp;Qu’est-ce que j’ai promis à Paul jeudi&nbsp;?&nbsp;»</li>
           </ol>
@@ -82,11 +82,11 @@
           <p>La configuration tient en trois lignes&nbsp;: un serveur nommé <code>calls</code>, la commande <code>/Applications/CallRecorder.app/Contents/MacOS/CallRecorder</code> et l’argument <code>mcp</code>.</p>
         </div></details>
         <details class="row" id="autorisations"><summary>Revoir les autorisations et les réglages</summary><div class="answer">
-          <p>Les réglages sont dans la barre latérale de la fenêtre (⌘,)&nbsp;: <b>Agents</b> et <b>Local</b> en haut, <b>Intégrations</b> et <b>Autorisations</b> en bas. Quand il manque quelque chose, un badge le signale sur l’entrée concernée, par exemple le micro sur Autorisations. Le panneau de la barre des menus le dit aussi, avec le bouton <b>Autoriser</b>.</p>
-          <p><b>Autorisations</b> donne chaque accès d’un clic. Les accès y sont rangés par usage&nbsp;: Enregistrement, Transcription, Pendant l’appel, Notifications et Protection des données. Vous y réglez aussi les apps et les sites enregistrés, la reconnaissance de votre voix, les captures d’écran, la pastille et l’icône de la barre des menus. <b>Local</b> règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent.</p>
+          <p>Les accès donnés à Earwall sont dans la barre latérale, à <b>Mac&nbsp;› Autorisations</b>&nbsp;: le micro, le son des apps, l’enregistrement de l’écran et l’accessibilité, chacun autorisé d’un clic. Quand il manque le micro ou le son des apps, la page Mac le dit en tête. Le panneau de la barre des menus le dit aussi, avec le bouton <b>Autoriser</b>.</p>
+          <p><b>Mac&nbsp;› Stockage</b> règle la conservation de l’audio et le dossier des enregistrements, et montre la place qu’ils occupent. Le menu <b>⋯</b> des Enregistrements règle les apps et les sites enregistrés et la reconnaissance des voix. <b>Paramètres</b>, en bas de la barre latérale, règle l’app elle-même&nbsp;: les notifications, l’icône de la barre des menus, la fenêtre flottante pendant l’enregistrement, le partage des statistiques.</p>
         </div></details>
         <details class="row" id="apps-sites"><summary>Choisir les apps et les sites enregistrés</summary><div class="answer">
-          <p>Dans la barre latérale, ouvrez <b>Autorisations&nbsp;› Apps et sites</b>. Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien&nbsp;: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall reconnaît le site au titre de la fenêtre. <b>Autres sites</b> couvre les appels qu’il ne reconnaît pas.</p>
+          <p>Dans <b>Enregistrements</b>, ouvrez le menu <b>⋯</b>, en face des onglets, puis <b>Apps et sites…</b> Chaque app a son interrupteur. Dans un navigateur, chaque site a le sien&nbsp;: Google Meet, Zoom, Teams, WhatsApp Web, Slack… Earwall reconnaît le site au titre de la fenêtre. <b>Autres sites</b> couvre les appels qu’il ne reconnaît pas.</p>
         </div></details>
         <details class="row" id="etat"><summary>Vérifier que tout s’enregistre&nbsp;: la page État</summary><div class="answer">
           <p>En bas à droite de la fenêtre, cliquez sur la version, puis sur <b>État</b>. La page montre ce qu’Earwall a enregistré et transcrit ces 7 derniers jours, ce que les agents ont lu, les appels où le micro ou le son des apps n’a rien capté, ce qui attend et ce qui a échoué. Échap ramène aux enregistrements.</p>
@@ -96,22 +96,17 @@
       <div class="group">
         <details class="row" id="reunion"><summary>Enregistrer une réunion en face à face</summary><div class="answer">
           <p>Posez le Mac sur la table, entre vous. Cliquez sur <b>Enregistrer</b>, en haut à droite de la fenêtre (⌘N), ou sur l’icône d’Earwall dans la barre des menus, puis sur <b>Enregistrer une réunion</b>. Pendant la réunion, l’enregistreur remplace le bouton, avec le temps écoulé, le niveau du son, la capture, la pause et l’arrêt. Pour finir, cliquez sur <b>Arrêter l’enregistrement</b> (⌘N). La transcription suit.</p>
-          <p>Chaque voix reçoit un numéro et une couleur, «&nbsp;Voix 1&nbsp;», «&nbsp;Voix 2&nbsp;»… La vôtre devient «&nbsp;Moi&nbsp;» une fois qu’Earwall l’a apprise à partir de vos notes et de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.</p>
+          <p>Chaque voix reçoit un numéro et une couleur, «&nbsp;Voix 1&nbsp;», «&nbsp;Voix 2&nbsp;»… La vôtre devient «&nbsp;Moi&nbsp;» une fois qu’Earwall l’a apprise à partir de vos appels au casque. Pour donner son vrai nom à une voix, cliquez sur son nom dans la transcription.</p>
           <img class="decoupe" srcset="../img/fenetre/enregistrement-1280w.webp?v=2 1280w, ../img/fenetre/enregistrement.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/enregistrement.webp?v=2" width="2560" height="1582" loading="lazy" alt="Une réunion en cours&nbsp;: en haut à droite, l’enregistreur remplace Enregistrer, avec le point rouge, le temps écoulé, la pause et l’arrêt. La réunion est en tête de la liste du jour, avec son temps.">
         </div></details>
-        <details class="row" id="note-vocale"><summary>Prendre une note vocale</summary><div class="answer">
-          <ol>
-            <li>Dans <b>Autorisations</b>, activez <b>Prise de note rapide</b>.</li>
-            <li>Autorisez Earwall dans <b>Réglages Système&nbsp;› Confidentialité et sécurité&nbsp;› Accessibilité</b>, pour que fn + D fonctionne. Le bouton <b>Ouvrir Réglages Système</b> y mène.</li>
-            <li>Dans n’importe quelle app, appuyez sur <b>fn + D</b>&nbsp;: Earwall enregistre une note. Parlez, puis appuyez sur <b>Entrée</b>.</li>
-          </ol>
-          <p>Sans fn + D, choisissez <b>Prendre une note</b> (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur <b>Enregistrer</b>. La note est transcrite aussitôt et rangée dans le groupe <b>Notes</b>. Le filtre Notes de la recherche rassemble les notes. Claude et les autres agents la lisent comme un appel.</p>
+        <details class="row" id="note-vocale"><summary>Enregistrer une note</summary><div class="answer">
+          <p>Pour garder une idée, choisissez <b>Prendre une note</b> (⇧⌘N) dans le menu Fichier, ou faites un clic droit sur <b>Enregistrer</b>. Le même geste la termine. La note est transcrite et rejoint vos enregistrements.</p>
         </div></details>
         <details class="row" id="capture"><summary>Capturer l’écran pendant un appel</summary><div class="answer">
           <p>Earwall capture déjà la fenêtre de l’appel quand l’affichage change. Pour garder une diapositive ou un document tout de suite&nbsp;:</p>
           <ol>
-            <li>Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur <b>Capturer</b> dans la pastille. Dans le panneau de la barre des menus, cliquez sur <b>Capturer l’appel</b>.</li>
-            <li>Ou, depuis n’importe quel bureau, appuyez sur <b>fn + S</b>&nbsp;: un son confirme la capture, sans ouvrir Earwall. Ce raccourci demande l’accès <b>Accessibilité</b>, le même que fn + D.</li>
+            <li>Cliquez sur le bouton de capture de l’enregistreur, en haut à droite de la fenêtre, ou sur <b>Capturer l’appel</b> dans le panneau de la barre des menus.</li>
+            <li>Ou, depuis n’importe quel bureau, appuyez sur <b>fn + S</b>&nbsp;: un son confirme la capture, sans ouvrir Earwall. Ce raccourci demande l’accès <b>Accessibilité</b>, à donner dans <b>Mac&nbsp;› Autorisations</b>.</li>
           </ol>
           <p>En réunion, la capture prend la fenêtre au premier plan, une présentation ou un document par exemple. Dans l’enregistrement, chaque capture se place sous la réplique qu’elle accompagne. Cliquez sur une capture pour l’afficher en grand. Les flèches du clavier passent d’une capture à l’autre.</p>
         </div></details>
@@ -125,17 +120,17 @@
           <p>Un appel décroché sur l’iPhone lui-même ne passe pas par le Mac&nbsp;: il n’est pas enregistré.</p>
         </div></details>
         <details class="row" id="android"><summary>Relier un téléphone Android (bêta)</summary><div class="answer">
-          <p>Dans la barre latérale, ouvrez <b>Écoute en continu</b>, puis cliquez sur <b>Ajouter un appareil</b>. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre&nbsp;: Manuel, Événements du calendrier ou Tout le temps.</p>
+          <p>Dans <b>Enregistrements</b>, cliquez sur le <b>+</b> à côté des onglets. Earwall vous guide pour installer son app sur le téléphone, avec un code ou un câble. Le téléphone enregistre ensuite vos appels et vos réunions, puis les envoie au Mac. Le téléphone règle lui-même quand il enregistre&nbsp;: à la main ou tout le temps, avec ou sans les événements du calendrier.</p>
         </div></details>
         <details class="row" id="arreter"><summary>Arrêter ou supprimer un enregistrement</summary><div class="answer">
           <p>Pendant l’enregistrement, cliquez sur <b>Arrêter l’enregistrement</b>. Le bouton se trouve dans l’enregistreur, en haut à droite de la fenêtre (le carré, ⌘N), dans la pastille et dans le panneau de la barre des menus. Pour effacer l’enregistrement en cours, faites un clic droit sur l’icône de la barre des menus, puis choisissez <b>Supprimer cet appel</b>.</p>
-          <p>Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur <b>⌘⌫</b>. Vous pouvez aussi ouvrir son menu <b>⋯</b>, puis choisir <b>Supprimer…</b> L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur <b>Annuler</b> dans le message qui s’affiche, ou appuyez sur ⌘Z. Les derniers enregistrements supprimés restent aussi dans <b>Local&nbsp;› Récemment supprimés</b>.</p>
+          <p>Une fois l’enregistrement terminé, choisissez-le dans la liste et appuyez sur <b>⌘⌫</b>. Vous pouvez aussi ouvrir son menu <b>⋯</b>, puis choisir <b>Supprimer…</b> L’enregistrement part à la corbeille. Pour le récupérer, cliquez sur <b>Annuler</b> dans le message qui s’affiche, ou appuyez sur ⌘Z.</p>
         </div></details>
       </div>
       <p class="group-label">Au quotidien</p>
       <div class="group">
         <details class="row" id="retrouver"><summary>Retrouver et réécouter un enregistrement</summary><div class="answer">
-          <p>Dans <b>Enregistrements</b>, tout se suit par jour, le plus récent en haut. Cliquez sur <b>Jours</b>, dans la barre d’outils, pour voir un jour par ligne, puis sur un jour pour y aller.</p>
+          <p>Dans <b>Enregistrements</b>, tout se suit par jour, le plus récent en haut. Choisissez Présentation&nbsp;› <b>Jours</b>, dans la barre des menus, pour voir un jour par ligne, puis cliquez sur un jour pour y aller.</p>
           <p>Cliquez sur un enregistrement&nbsp;: il s’ouvre par-dessus la liste, avec le lecteur en bas. <b>Espace</b> lit ou met en pause. Cliquez sur l’onde ou sur l’heure d’une réplique pour aller à ce moment. La vitesse va jusqu’à 2×. Échap, la croix ou un clic à côté referment l’enregistrement. Double-cliquez dessus pour l’ouvrir dans sa propre fenêtre (⌘O).</p>
           <img class="decoupe" srcset="../img/appels-1280w.webp?v=3 1280w, ../img/appels.webp?v=3 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/appels.webp?v=3" width="2560" height="1582" loading="lazy" alt="La revue budgétaire sur Teams, ouverte par-dessus la liste&nbsp;: le titre, la date et les boutons en haut, les captures de la visio, les répliques horodatées de Sophie, Karim et «&nbsp;Moi&nbsp;», et le lecteur en bas, avec la vitesse et Voix.">
         </div></details>
@@ -147,7 +142,7 @@
           <img class="decoupe" srcset="../img/fenetre/dedans-1280w.webp?v=2 1280w, ../img/fenetre/dedans.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/dedans.webp?v=2" width="2560" height="1582" loading="lazy" alt="La revue budgétaire ouverte, avec une recherche dans son texte&nbsp;: «&nbsp;crédit&nbsp;» est surligné dans la première réplique, et le champ, en haut, dit «&nbsp;1 sur 2 répliques&nbsp;».">
         </div></details>
         <details class="row" id="voix"><summary>Écouter une seule voix, nommer une voix</summary><div class="answer">
-          <p>Dans un enregistrement ouvert, cliquez sur <b>Voix</b>, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Dans le menu des pistes, choisissez ce que vous entendez&nbsp;: <b>Tout entendre</b>, <b>Sans ma voix</b> ou <b>Sans en face</b>.</p>
+          <p>Dans un enregistrement ouvert, cliquez sur <b>Voix</b>, au bout du lecteur. Chaque voix a sa ligne, avec sa couleur, son nom et son temps de parole, et l’onde prend la couleur de qui parle. Son bouton permet de n’entendre qu’elle.</p>
           <p>Pour nommer une voix, cliquez sur son nom, dans cette ligne ou dans la transcription, puis tapez son vrai nom. Pour une voix de télévision ou de radio, choisissez <b>C’est un média</b>.</p>
           <img class="decoupe" srcset="../img/fenetre/voix-1280w.webp?v=2 1280w, ../img/fenetre/voix.webp?v=2 2560w" sizes="(max-width: 1000px) calc(100vw - 32px), 960px" src="../img/fenetre/voix.webp?v=2" width="2560" height="1582" loading="lazy" alt="La revue budgétaire ouverte, avec Voix&nbsp;: au-dessus de l’onde, une ligne par voix, Moi, Sophie Marchand, Karim Benali et Julie Roussel, chacune avec son bouton pour n’entendre qu’elle et son temps de parole.">
         </div></details>
@@ -188,23 +183,23 @@
           <p>Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de votre Mac. Si vous placez ce dossier dans Google Drive, iCloud Drive ou Dropbox, il est hébergé en ligne et sauvegardé si votre Mac se perd. Vous retrouvez alors vos transcriptions sur votre téléphone et vos autres ordinateurs. Aucun compte Earwall n’est nécessaire&nbsp;: c’est votre propre espace en ligne.</p>
           <ol>
             <li>Installez l’app du service sur votre Mac, par exemple <a href="https://www.google.com/drive/download/">Google Drive pour ordinateur</a>, puis connectez-vous. iCloud Drive est déjà là si vous l’avez activé dans Réglages Système.</li>
-            <li>Dans la barre latérale d’Earwall, ouvrez <b>Local</b>. Sous <b>Emplacements</b>, cliquez sur <b>Changer de dossier</b>.</li>
+            <li>Dans la barre latérale d’Earwall, ouvrez <b>Mac&nbsp;› Stockage</b>. Sous <b>Emplacements</b>, cliquez sur <b>Changer de dossier</b>.</li>
             <li>Dans la barre latérale de la fenêtre qui s’ouvre, cliquez sur <b>Google Drive</b> (ou iCloud Drive, Dropbox). Ouvrez <b>Mon Drive</b> ou un dossier à l’intérieur, puis cliquez sur <b>Déplacer ici</b>.</li>
           </ol>
           <p>Earwall y déplace le dossier CallRecordings avec tous vos enregistrements, puis redémarre. La ligne indique alors où ils sont.</p>
-          <img class="decoupe extrait" src="../img/fenetre/emplacements.webp?v=1" width="1408" height="194" loading="lazy" alt="Local, Emplacements&nbsp;: Ce Mac, le dossier des enregistrements (~/CallRecordings) avec Changer de dossier, puis Ajouter une copie.">
+          <img class="decoupe extrait" src="../img/fenetre/emplacements.webp?v=1" width="1408" height="194" loading="lazy" alt="Mac, Emplacements&nbsp;: Ce Mac, le dossier des enregistrements (~/CallRecordings) avec Changer de dossier, puis Ajouter une copie.">
           <p>Les nouveaux enregistrements partent en ligne au fur et à mesure. Quand la durée de conservation de l’audio est passée, il part dans la corbeille du service. Le changement de dossier attend la fin de l’enregistrement ou de la transcription en cours. Pour revenir en arrière, choisissez à nouveau votre dossier personnel.</p>
-          <p>Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie&nbsp;: Local&nbsp;› Emplacements&nbsp;› <b>Ajouter une copie</b></p>
+          <p>Vos enregistrements sont alors stockés chez Google, Apple ou Dropbox, et plus seulement sur votre Mac. Tous y partent, y compris ceux des groupes fermés aux agents. Pour n’envoyer que certains groupes, faites plutôt une copie&nbsp;: Mac&nbsp;› Stockage&nbsp;› <b>Ajouter une copie</b>.</p>
         </div></details>
         <details class="row" id="garder-audio"><summary>Garder l’audio d’un enregistrement</summary><div class="answer">
-          <p>Une fois l’enregistrement transcrit et relu, le son d’origine s’efface et une version plus légère reste pour l’écoute. L’audio part à la corbeille au bout de 7&nbsp;jours. Vous pouvez changer cette durée dans <b>Local</b>, à <b>Conservation de l’audio</b>. Avec <b>Pour toujours</b>, il reste jusqu’à ce que vous le supprimiez. La transcription et les captures restent. Au-dessus du lecteur, un avis dit quand l’audio partira, avec <b>Garder l’audio</b>.</p>
+          <p>Une fois l’enregistrement transcrit et relu, le son d’origine s’efface et une version plus légère reste pour l’écoute. L’audio part à la corbeille au bout de 7&nbsp;jours. Vous pouvez changer cette durée dans <b>Mac&nbsp;› Stockage</b>, à <b>Conservation de l’audio</b>. Avec <b>Pour toujours</b>, il reste jusqu’à ce que vous le supprimiez. La transcription et les captures restent. Au-dessus du lecteur, un avis dit quand l’audio partira, avec <b>Garder l’audio</b>.</p>
           <p>Pour le garder, choisissez <b>Garder l’audio</b> dans le menu <b>⋯</b> de l’enregistrement ou au clic droit dans la liste. Dans le menu Conversation, la commande s’appelle <b>Garder l’enregistrement</b>. Vous pouvez aussi le demander à Claude&nbsp;: «&nbsp;Garde l’enregistrement de cet appel&nbsp;».</p>
         </div></details>
       </div>
       <p class="group-label">Si ça coince</p>
       <div class="group">
         <details class="row" id="claude-ne-voit-pas"><summary>Claude ne voit pas vos appels</summary><div class="answer">
-          <p>Quittez complètement Claude (⌘Q), puis relancez-le&nbsp;: il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez <b>Agents&nbsp;› Claude</b> dans Earwall et vérifiez que <b>Accès des agents à vos enregistrements</b> est activé.</p>
+          <p>Quittez complètement Claude (⌘Q), puis relancez-le&nbsp;: il ne prend en compte l’accès à vos appels qu’au démarrage. Si rien ne change, ouvrez <b>Agents&nbsp;› Claude</b> dans Earwall et vérifiez que <b>Laisser Claude lire vos enregistrements</b> est activé.</p>
         </div></details>
         <details class="row" id="erreur-installation"><summary>Une erreur pendant l’installation</summary><div class="answer">
           <p>Copiez tout le texte du Terminal. Collez-le dans Claude ou un autre agent&nbsp;: l’installation explique chaque échec en français, et l’agent vous dira quoi faire. Relancez ensuite la même ligne.</p>
