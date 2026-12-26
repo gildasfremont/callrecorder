@@ -720,59 +720,7 @@ Pas encore publié
 
 # À venir
 
-Avec la 0.34.0, Callrecorder devient Earwall. Vos interlocuteurs ont leur page, un enregistrement prend toute la fenêtre, et l’app se lit en français ou en anglais.
-
-## Prêt pour la prochaine version
-
-### Callrecorder s’appelle maintenant Earwall
-
-AvantL’app s’appelait Callrecorder.
-
-AprèsUn avis le dit en tête des Enregistrements, et ce que fera la mise à jour suivante. Vos enregistrements restent où ils sont.
-
-### Contacts, pour tous
-
-AvantLes interlocuteurs n’avaient pas de page dans l’app publiée.
-
-AprèsContacts range vos interlocuteurs, avec leurs enregistrements. Vos Contacts et l’agenda du Mac, si vous les autorisez, donnent les noms et les événements.
-
-### Un enregistrement prend toute la fenêtre
-
-AvantUn enregistrement s’ouvrait par-dessus la liste.
-
-AprèsIl s’ouvre dans la fenêtre, avec son titre en haut, l’événement de l’agenda et les autres fois d’une réunion qui se répète.
-
-### L’enregistrement en cours s’ouvre aussi
-
-AvantIl fallait attendre la fin pour l’ouvrir.
-
-AprèsCe qui s’enregistre s’ouvre comme le reste, avec le texte en direct et les captures d’écran à leur heure.
-
-### Une dictée ne lance plus d’enregistrement
-
-AvantDicter dans un navigateur pouvait lancer un enregistrement.
-
-AprèsLe micro pris dans une zone de texte ou une barre de recherche ne lance rien.
-
-### Un appel, un seul enregistrement (bêta)
-
-AvantUn appel pris par le téléphone et par le Mac donnait deux enregistrements.
-
-AprèsLes deux n’en font plus qu’un.
-
-### Et aussi
-
-- L’app se lit en français ou en anglais.
-
-- Sans casque, la voix de l’autre qui repasse par le haut-parleur est mieux retirée de votre micro.
-
-- À la réécoute, la parole passe devant et le reste derrière.
-
-- Une réunion reprise après une pause peut se réunir en un seul enregistrement.
-
-- Les extraits et « Garder le passage » sont retirés.
-
-- Les groupes ne classent plus les enregistrements ; ils servent à les fermer aux agents et à choisir ce que prend une copie.
+Rien de nouveau depuis la 0.34.0 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
 
 ## En essai
 
@@ -790,7 +738,7 @@ Une recherche peut ne rien donner : rien n’est promis ni daté.
 
 Relue par Claude, une conversation transcrite garde-t-elle plus de mots justes ?
 
-Un peu, sur trois extraits.
+Un peu, sur quelques extraits.
 
 Au 1er décembre 2026
 
@@ -798,15 +746,15 @@ Au 1er décembre 2026
 
 Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il autant, pour moins cher ?
 
-Moins cher, mais il corrige moins.
+Elle coûte moins cher, mais corrige moins.
 
 Au 10 décembre 2026  Voir les 56 autres recherches
 
-### L’heure de chaque mot
+### Le moment de chaque mot
 
-L’heure que l’app donne à un mot est-elle celle où il a été dit ?
+Le moment que l’app donne à un mot est-il celui où il a été dit ?
 
-Pas encore pour l’app : son moteur donne l’heure de chaque mot, mais elle n’était gardée qu’au début et à la fin de chaque phrase.
+Pas encore : le moteur situe chaque mot, mais l’app ne gardait que le début et la fin de chaque phrase.
 
 Au 30 novembre 2026
 
@@ -820,7 +768,7 @@ Au 30 novembre 2026
 
 ### Un banc plus large
 
-Les conclusions tirées de deux heures tiennent-elles sur d’autres conversations, réunions en visio et appels ?
+Les conclusions tirées des premiers enregistrements tiennent-elles sur d’autres conversations, des réunions en visio et des appels ?
 
 En partie.
 
@@ -830,15 +778,15 @@ Au 1er décembre 2026
 
 D’une version à l’autre, l’app transcrit-elle mieux ?
 
-Aucune version publiée n’a abîmé les transcriptions : toutes rendent exactement le même texte, celui du moteur d’Apple, qui n’a pas changé.
+Aucune version publiée n’a abîmé les transcriptions : toutes rendent le même texte, celui du moteur de transcription du Mac, qui n’a pas changé.
 
 Au 1er décembre 2026
 
-### Retrouver ce qui a été dit, dans de vraies conversations
+### Retrouver ce qui a été dit
 
 Sur de vraies conversations, la recherche retrouve-t-elle une phrase qu’on se rappelle à peu près ?
 
-Presque : quatre fois sur cinq, la bonne réplique arrive dans les cinq premiers résultats.
+Presque : le plus souvent, la bonne réplique arrive dans les premiers résultats.
 
 Au 1er décembre 2026
 
@@ -852,7 +800,7 @@ Au 1er décembre 2026
 
 ### Qui parle, à trois voix et plus
 
-Dans une réunion ou un repas à plusieurs, l’app rend-elle chaque phrase à la bonne voix ?
+Dans une réunion à plusieurs, l’app rend-elle chaque phrase à la bonne voix ?
 
 Oui, avec un modèle plus récent, déjà en essai dans la version de développement.
 
@@ -862,7 +810,7 @@ Au 30 novembre 2026
 
 Quand l’app saute un bout de phrase dite clairement, est-ce le moteur qui ne l’entend pas, ou la façon dont l’app découpe le son ?
 
-C’est le moteur.
+C’est le moteur qui ne l’entend pas.
 
 Au 15 décembre 2026
 
@@ -870,29 +818,29 @@ Au 15 décembre 2026
 
 Une conversation dont le son a été allégé se retranscrit-elle aussi bien qu’avec le son d’origine ?
 
-Pas tout à fait : retranscrite depuis le son allégé, une conversation perd environ un mot sur quarante.
+Pas tout à fait : depuis le son allégé, la transcription perd quelques mots.
 
 Au 30 novembre 2026
 
 ### Rien d’écrit quand personne ne parle
 
-Combien de mots les moteurs inventent-ils sur un silence, un souffle ou un bruit de cuisine ?
+Les moteurs inventent-ils des mots sur un silence, un souffle ou des bruits de vaisselle ?
 
-L’app n’invente presque rien : rien sur un silence, un bruit de circulation ou un clavier, à peine un mot par dix minutes sur un souffle ou une cuisine.
+L’app n’invente presque rien : rien sur un silence, un bruit de circulation ou un clavier, à peine un mot de loin en loin sur un souffle ou de la vaisselle.
 
 Au 30 novembre 2026
 
 ### Les mots qui comptent
 
-L’app perd-elle plus souvent les mots qui portent le sens, les noms, les nombres, les dates ?
+L’app perd-elle plus souvent les mots qui portent le sens : les noms, les nombres, les dates ?
 
-Les noms propres, oui : ce sont les mots porteurs que l’app écrit le plus mal.
+Oui pour les noms propres : ce sont les mots porteurs que l’app écrit le plus mal.
 
 Au 30 novembre 2026
 
-### Le banc des vraies conversations, juste à un point près
+### Un banc assez fin pour voir un progrès
 
-Quand une version transcrit mieux de vraies conversations, le voit-on à coup sûr ?
+Quand une version transcrit mieux de vraies conversations, le banc le voit-il à coup sûr ?
 
 Oui.
 
@@ -900,7 +848,7 @@ Au 30 novembre 2026
 
 ### Les noms qu’on connaît déjà
 
-Donner au moteur les noms et les termes qu’on connaît déjà (agenda, contacts) lui fait-il retrouver les mots qu’il rate ?
+Donner au moteur les noms et les termes qu’on connaît déjà, par l’agenda et les contacts, lui fait-il retrouver les mots qu’il rate ?
 
 Non.
 
@@ -908,7 +856,7 @@ Au 30 novembre 2026
 
 ### Chercher par ce qu’on entend
 
-Peut-on retrouver un moment par ce qu’on y entendait (de la musique, un rire, la pluie, une gare), et pas seulement par ce qui s’y disait ?
+Peut-on retrouver un moment par ce qu’on y entendait, de la musique, un rire, la pluie, et pas seulement par ce qui s’y disait ?
 
 Oui, pour les bruits que le Mac reconnaît déjà, sans modèle nouveau.
 
@@ -916,33 +864,33 @@ Au 23 novembre 2026
 
 ### La voix gardée, le bruit du dehors baissé
 
-Dehors, peut-on baisser le bruit de la circulation et de la foule dans ce qui est gardé, sans abîmer la voix ni ce que la transcription en tire ?
+Dehors, peut-on baisser le bruit de la circulation et de la foule dans ce qui est gardé, sans abîmer la voix ni sa transcription ?
 
-Oui, sur la mesure.
+Oui, d’après les mesures.
 
 Au 23 novembre 2026
 
 ### Les sons autour, en très léger
 
-Peut-on garder les sons qui entourent la parole (rires, musique, circulation, télévision) dans un format si léger qu’il ne coûte presque rien, tout en pouvant encore les réécouter et les reconnaître ?
+Peut-on garder les sons qui entourent la parole, rires, musique, circulation, télévision, dans un format qui ne coûte presque rien, tout en pouvant encore les réécouter et les reconnaître ?
 
-Objectif atteint, mesuré en deux fois sur une vingtaine d’heures d’écoute réelles, puis confirmé sur une dizaine d’heures arrivées depuis.
+Objectif atteint sur de vraies écoutes, et confirmé depuis sur de nouvelles.
 
 Au 29 novembre 2026
 
 ### Reconnaître votre voix
 
-L’empreinte de votre voix vous reconnaît-elle partout : au casque, au téléphone, dans une salle ?
+L’empreinte de votre voix vous reconnaît-elle partout : au casque, au téléphone, de loin ?
 
 Oui, dès qu’on la juge sur quelques secondes de voix.
 
 Au 26 novembre 2026
 
-### Les lieux de la journée
+### Retracer les déplacements d’une journée
 
-Peut-on retracer une journée par ses lieux, sans lancer de recherche de position ni garder de tracé ?
+Peut-on retracer les déplacements d’une journée sans lancer de recherche de position ni garder de tracé ?
 
-Mesuré sur huit jours réels, mais rien n’a changé dans l’app.
+Mesuré sur de vraies journées, mais rien n’a changé dans l’app.
 
 Au 27 novembre 2026
 
@@ -958,11 +906,11 @@ Au 18 novembre 2026
 
 Un modèle plus récent dirait-il mieux qui parle quand, surtout quand le téléphone entend les voix de loin ?
 
-Mesuré sur de vraies conversations à deux voix dont on sait qui parle, entendues par le micro du Mac et par le téléphone posé dans la pièce.
+Mesuré sur de vraies conversations à deux voix, entendues à la fois par le micro du Mac et par le téléphone posé plus loin.
 
 Au 25 novembre 2026
 
-### Séparer les voix d’une pièce
+### Séparer les voix en réunion
 
 En réunion, un modèle peut-il rendre une voix lointaine plus claire à la réécoute, sans l’effacer ?
 
@@ -974,7 +922,7 @@ Au 18 novembre 2026
 
 Une transcription imparfaite garde-t-elle assez de sens pour qu’une IA, qui lit tout l’échange, retrouve ce qui a été dit ?
 
-Mesuré sur une conversation entendue à la fois de près, par le Mac, et de loin, par le téléphone posé dans la pièce.
+Mesuré sur une conversation entendue à la fois de près par le Mac et de loin par le téléphone.
 
 Au 14 novembre 2026
 
@@ -982,13 +930,13 @@ Au 14 novembre 2026
 
 L’app peut-elle dire ce qu’on entend autour d’une conversation, et surtout reconnaître une télévision, une radio ou une vidéo, pour ne pas les prendre pour une vraie conversation ?
 
-Les bruits de chaque heure sont classés sur le Mac, sans être montrés.
+Les bruits sont classés sur le Mac au fil de la journée, sans être montrés.
 
 Au 24 novembre 2026
 
 ### Ne garder que la parole
 
-L’écoute de fond est surtout faite de silence. Peut-on ne garder que les passages où l’on parle, sans rien perdre ?
+L’écoute de fond est surtout faite de silence : peut-on ne garder que les passages où l’on parle, sans rien perdre ?
 
 Au 24 novembre 2026
 
@@ -996,13 +944,13 @@ Au 24 novembre 2026
 
 Peut-on tout garder, chaque jour, sans que la place devienne un problème, et sans que le texte y perde ?
 
-L’écoute arrive en qualité pleine, est transcrite, puis repasse en format léger : le premier texte ne perd rien.
+L’écoute arrive en qualité pleine, est transcrite, puis passe en format léger : le premier texte ne perd rien.
 
 Au 12 novembre 2026
 
 ### L’écho, sans casque
 
-Sans casque, ce que joue le Mac revient dans son micro. Peut-on retirer cet écho du son lui-même, et pas seulement les phrases en double ?
+Sans casque, ce que joue le Mac revient dans son micro : peut-on retirer cet écho du son lui-même, et pas seulement les phrases en double ?
 
 Au 10 novembre 2026
 
@@ -1032,15 +980,15 @@ Au 14 novembre 2026
 
 ### Trois micros du téléphone pour dire qui parle
 
-Posé sur la table, le téléphone entend une réunion par trois micros. Savoir d’où vient chaque voix aide-t-il à dire qui parle ?
+Posé au milieu d’une réunion, le téléphone l’entend par trois micros : savoir d’où vient chaque voix aide-t-il à dire qui parle ?
 
-Mesuré sur de vraies réunions : la réponse est non, là où ça compterait.
+Mesuré sur de vraies réunions : non, pas là où ça compterait.
 
 Au 16 novembre 2026
 
 ### Corriger sans Claude ce qu’il corrige toujours
 
-Les corrections que Claude refait d’une conversation à l’autre peuvent-elles devenir des règles que l’app applique seule, sans lui ?
+Les corrections que Claude refait d’une conversation à l’autre peuvent-elles devenir des règles que l’app applique seule ?
 
 Presque pas.
 
@@ -1054,7 +1002,7 @@ Non.
 
 Au 17 novembre 2026
 
-### Relier les conversations entre elles par le sens
+### Relier les conversations par le sens
 
 La recherche par le sens peut-elle relier d’elle-même deux conversations qui parlent de la même chose, et ces liens sont-ils justes ?
 
@@ -1064,15 +1012,15 @@ Au 13 décembre 2026
 
 ### Les moments coupés là où ça change
 
-Le Journal peut-il couper la journée là où quelque chose change vraiment (un appel commence ou finit, un rendez-vous de l’agenda, un départ d’un lieu), plutôt qu’au fil des morceaux d’enregistrement ?
+Le Journal peut-il couper la journée là où quelque chose change vraiment, un appel qui commence ou finit, un rendez-vous de l’agenda, un départ, plutôt qu’au fil des morceaux d’enregistrement ?
 
-Mesuré sur cinq journées réelles, face aux moments qu’ont posés des lecteurs qui ne voyaient ni la règle ni les faits.
+Mesuré sur de vraies journées, face aux moments posés par des lecteurs qui ne voyaient ni la règle ni les faits.
 
 Au 21 novembre 2026
 
-### Une personne, une seule étiquette tant qu’on l’entend
+### Une personne, une seule étiquette
 
-Une voix que l’app ne connaît pas peut-elle garder la même étiquette d’un bout à l’autre de la journée, pour qu’un seul nom suffise, sans que l’app la reconnaisse plus de deux jours après l’avoir entendue ?
+Une voix que l’app ne connaît pas peut-elle garder la même étiquette toute la journée, pour qu’un seul nom suffise, sans que l’app s’en souvienne longtemps après ?
 
 Non, pas au timbre seul.
 
@@ -1086,19 +1034,19 @@ En maquettes : un fil continu qui traverse les jours, une seule recherche, le ca
 
 Au 10 novembre 2026
 
-### Ce que les captures ajoutent au texte lu à l’écran
+### Ce que les captures ajoutent au texte de l’écran
 
-Pendant un appel, Claude lit déjà le texte de l’écran. Les images de l’écran l’aident-elles en plus à savoir qui était là ?
+Pendant un appel, Claude lit déjà le texte de l’écran : les images de l’écran l’aident-elles en plus à savoir qui était là ?
 
-Non, pas pour les personnes : avec ou sans images, la relecture trouve les mêmes, et les noms viennent du texte lu à l’écran.
+Non : avec ou sans images, la relecture trouve les mêmes personnes, et les noms viennent du texte lu à l’écran.
 
 Au 15 novembre 2026
 
 ### Des mots redits en boucle
 
-Un moteur de transcription qui « boucle » redit la même phrase plusieurs fois de suite. Cela arrive-t-il dans votre mémoire, et faut-il s’en garder ?
+Un moteur de transcription peut redire la même phrase plusieurs fois de suite : cela arrive-t-il dans votre mémoire, et faut-il s’en garder ?
 
-Mesuré sur près de trois semaines de transcriptions réelles.
+Mesuré sur plusieurs semaines de transcriptions réelles.
 
 Au 17 novembre 2026
 
@@ -1112,7 +1060,7 @@ Au 22 novembre 2026
 
 ### Le vrai début d’une réunion
 
-Quand l’enregistrement démarre avant la réunion (le trajet, l’attente, la salle d’attente de la visio) ou continue après, l’app peut-elle trouver seule le moment où elle commence et finit vraiment ?
+Quand l’enregistrement démarre avant la réunion, pendant l’attente ou avant l’entrée dans la visio, ou continue après, l’app peut-elle trouver seule où elle commence et finit vraiment ?
 
 Oui, à condition de le demander.
 
@@ -1120,9 +1068,9 @@ Au 24 novembre 2026
 
 ### Ce que l’app consomme sur le Mac
 
-Combien de processeur l’app prend-elle par heure d’écoute de fond, où, et comment le diviser par deux ?
+Quelle part du processeur l’app prend-elle pendant l’écoute de fond, pour quel travail, et comment l’alléger ?
 
-Le processeur de chaque travail est maintenant relevé, heure par heure.
+La part du processeur de chaque travail est maintenant relevée, au fil de la journée.
 
 Au 28 novembre 2026
 
@@ -1152,7 +1100,7 @@ Au 29 novembre 2026
 
 ### Les essais, d’après leurs propres relevés
 
-Les essais en cours font-ils ce pour quoi ils ont été allumés ?
+Les essais en cours font-ils ce pour quoi ils ont été lancés ?
 
 Pas encore fouillé.
 
@@ -1168,7 +1116,7 @@ Au 29 novembre 2026
 
 ### La place, jour après jour
 
-Combien la mémoire grossit-elle par jour, et quelles conversations échappent à l’allègement ?
+De combien la mémoire grossit-elle chaque jour, et quelles conversations échappent à l’allègement ?
 
 Pas encore fouillé.
 
@@ -1184,39 +1132,37 @@ Au 16 décembre 2026
 
 Le traitement de fond tombe-t-il pendant qu’on se sert du Mac, et pourrait-il attendre qu’il soit libre ?
 
-Oui, en partie : une bonne part du traitement de fond tombe pendant qu’on se sert du Mac, et l’index du sens pourrait attendre qu’il soit libre sans retarder aucun texte.
+En partie : une bonne part du traitement de fond tombe pendant qu’on se sert du Mac, et l’index du sens pourrait attendre qu’il soit libre sans retarder aucun texte.
 
 Au 3 décembre 2026
 
 ### Ce que l’émulateur ne montre pas
 
-Quels avertissements voit-on en installant l’app hors du Play Store, et que changent Samsung et Xiaomi ?
+Quels avertissements voit-on en installant l’app hors de la boutique d’applications, et que changent les surcouches de certaines marques ?
 
 Au 2 décembre 2026
 
 ### Le quota de Claude, réparti entre modèles
 
-Les petites tâches de Claude (classer, repérer les réserves) peuvent-elles passer à un modèle plus léger sans rien perdre ?
-
-Passage fait : non.
+Les petites tâches de Claude, classer ou repérer les réserves, peuvent-elles passer à un modèle plus léger sans rien perdre ?
 
 Au 15 décembre 2026
 
 ### Le téléphone en fait plus
 
-Le téléphone peut-il faire une partie du travail (repérer la parole, couper le son) pour soulager le Mac, sans vider sa batterie ?
+Le téléphone peut-il faire une partie du travail, repérer la parole ou couper le son, pour soulager le Mac, sans vider sa batterie ?
 
 Au 14 décembre 2026
 
 ### Une journée chargée, en accéléré
 
-Quand tout arrive en même temps (une longue réunion, l’écoute, la relecture), où le traitement s’empile-t-il ?
+Quand tout arrive en même temps, une longue réunion, l’écoute et la relecture, où le traitement s’empile-t-il ?
 
 Au 2 décembre 2026
 
 ### La mémoire vive, quand les modèles se croisent
 
-Les modèles de l’app (voix, transcription, sens) chargés en même temps prennent-ils trop de mémoire sur un Mac de 8 Go ?
+Chargés en même temps, les modèles de l’app pour la voix, la transcription et le sens prennent-ils trop de mémoire sur un petit Mac ?
 
 Au 10 décembre 2026
 
