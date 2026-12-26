@@ -62,7 +62,7 @@
   </div>
 
   <div class="stage">
-    <img class="decoupe" id="appels" srcset="img/appels-1280w.webp?v=5 1280w, img/appels.webp?v=5 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="img/appels.webp?v=5" width="2560" height="1582" alt="La fenêtre d’Earwall, avec les appels d’octobre d’un directeur financier&nbsp;: par-dessus la liste, la revue budgétaire sur Teams avec Sophie, Karim et Julie, ses captures de la visio, les répliques horodatées de chacun et le lecteur en bas.">
+    <img class="decoupe" id="appels" srcset="img/appels-1280w.webp?v=7 1280w, img/appels.webp?v=7 2560w" sizes="(max-width: 1080px) calc(100vw - 32px), 1048px" src="img/appels.webp?v=7" width="2560" height="1582" alt="La fenêtre d’Earwall, avec les appels d’octobre d’un directeur financier&nbsp;: la revue budgétaire sur Teams avec Sophie, Karim et Julie, ouverte dans toute la fenêtre, ses captures de la visio, les répliques horodatées de chacun et le lecteur en bas.">
     <img class="pixel" data-tab="appel" srcset="img/pixel-7-300w.webp?v=5 300w, img/pixel-7.webp?v=5 600w" sizes="(max-width: 1080px) 23vw, 241px" src="img/pixel-7.webp?v=5" width="600" height="1270" alt="Devant, un Google Pixel 7 ouvert sur l’app Earwall&nbsp;: la même liste, par jour, de la revue budgétaire du 31 octobre à l’appel de la Banque Ferrand le 23, avec le Journal des écoutes de chaque jour.">
     <img class="pixel" data-tab="reunion" hidden srcset="img/pixel-7-reunion-300w.webp?v=5 300w, img/pixel-7-reunion.webp?v=5 600w" sizes="(max-width: 1080px) 23vw, 241px" src="img/pixel-7-reunion.webp?v=5" width="600" height="1270" alt="Devant, un Google Pixel 7 qui a enregistré la revue mensuelle dans la salle, ouvert sur ses répliques&nbsp;: vous, Voix 1 et Voix 2.">
     <div class="claude" data-tab="appel" role="img" aria-label="Par-dessus, une conversation avec Claude&nbsp;: avant le conseil, on lui demande ce que les banques ont vraiment dit au téléphone sur la ligne de crédit. Claude lit la revue budgétaire et quatre appels avec les banques&nbsp;: deux renouvellent, à des conditions différentes, la troisième ne décidera pas avant décembre.">
@@ -370,11 +370,11 @@
     const img = document.getElementById("appels");
     const alts = {
       appel: img.alt,
-      reunion: "La fenêtre d’Earwall\u00a0: la revue mensuelle avec un transporteur, enregistrée en salle, ouverte par-dessus la liste\u00a0; sa transcription alterne «\u00a0Moi\u00a0», «\u00a0Voix\u00a01\u00a0» et «\u00a0Voix\u00a02\u00a0»."
+      reunion: "La fenêtre d’Earwall\u00a0: la revue mensuelle avec un transporteur, enregistrée en salle\u00a0; sa transcription alterne «\u00a0Moi\u00a0», «\u00a0Voix\u00a01\u00a0» et «\u00a0Voix\u00a02\u00a0»."
     };
-    const srcs = { appel: "img/appels.webp?v=5", reunion: "img/appels-reunion.webp?v=6" };
+    const srcs = { appel: "img/appels.webp?v=7", reunion: "img/appels-reunion.webp?v=7" };
     // La variante réduite pour les petits écrans (scripts/images.py).
-    const small = { appel: "img/appels-1280w.webp?v=5", reunion: "img/appels-reunion-1280w.webp?v=6" };
+    const small = { appel: "img/appels-1280w.webp?v=7", reunion: "img/appels-reunion-1280w.webp?v=7" };
     const set = tab => small[tab] + " 1280w, " + srcs[tab] + " 2560w";
     Object.keys(srcs).forEach(tab => { const i = new Image(); i.sizes = img.sizes; i.srcset = set(tab); i.src = srcs[tab]; });
     document.querySelectorAll(".tabs:not(.install-tabs) button").forEach(button => button.addEventListener("click", () => {

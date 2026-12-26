@@ -1294,6 +1294,14 @@ AprèsLes deux n’en font plus qu’un.
 
 - Les groupes ne classent plus les enregistrements ; ils servent à les fermer aux agents et à choisir ce que prend une copie.
 
+## À l’écran
+
+Sur des conversations fictives.
+
+Contacts, vos interlocuteurs et leurs enregistrements
+
+Un enregistrement ouvert dans toute la fenêtre
+
 ---
 
 URL : https://earwall.com/versions/0.33.0/
@@ -3855,6 +3863,14 @@ AfterThe two become one.
 - Excerpts and “Keep the passage” are removed.
 
 - Groups no longer sort recordings; they are used to close them to agents and to choose what a copy includes.
+
+## On screen
+
+On made-up conversations.
+
+Contacts: the people you talk to and their recordings
+
+A recording open in the full window
 
 ---
 
