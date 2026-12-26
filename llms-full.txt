@@ -154,11 +154,11 @@ Si le Mac est déjà très occupé à ce moment-là, la transcription avance par
 
 Earwall ne rédige pas de compte rendu. Il garde la transcription complète et la met à la disposition de l’IA dont vous vous servez : Claude Code et Claude Desktop y sont reliés dès l’installation, Codex aussi bêta ; Cursor, VS Code ou Gemini CLI demandent trois lignes de configuration. C’est votre IA qui rédige un résumé ou un message de relance, quand vous le lui demandez.
 
-Vous pouvez par exemple demander à Claude ce que vous avez promis à Paul jeudi : il retrouve l’appel et cite la phrase, avec l’heure. Comme la recherche porte sur le sens, il trouve le passage même si vous ne vous rappelez plus les mots exacts.
+Vous pouvez par exemple demander à Claude ce que vous avez promis à un client lors d’un appel la semaine dernière : il retrouve l’appel et cite la phrase, avec l’heure.
 
-Quand vous préparez la suite d’une réunion avec Claude Code, il suffit de copier son identifiant (clic droit sur l’enregistrement) et de le donner à Claude : il lit lui-même la réunion, sans que vous ayez à la lui résumer. Depuis la transcription, vous pouvez aussi envoyer un passage à Claude, avec les répliques qui l’entourent et ce qui était à l’écran.
+Depuis la transcription, vous pouvez aussi envoyer un passage à Claude, avec les répliques qui l’entourent et ce qui était à l’écran.
 
-Si un client est confidentiel, réunissez ses enregistrements dans un groupe et fermez-le à votre IA : aucune IA ne lit alors ses enregistrements, pas même la relecture, et aucune copie ne les emporte.
+Chaque IA a son interrupteur : vous choisissez celles qui lisent vos enregistrements, et la relecture par Claude se coupe si vous préférez. Un groupe existant peut aussi être fermé à votre IA : plus aucune IA ne lit alors ses enregistrements, pas même la relecture, et aucune copie ne les emporte.
 
 Donner à Claude l’accès à vos enregistrementsRelier vos enregistrements à un autre agent IAFermer un groupe à votre IA
 
@@ -184,7 +184,9 @@ Ouvrir la fenêtre d’Earwall
 
 Cliquez sur l’icône d’Earwall dans la barre des menus. Vos enregistrements s’affichent par jour : cliquez sur l’un d’eux pour l’ouvrir dans la fenêtre. Fenêtre › Enregistrements (⌘0) l’ouvre aussi.
 
-En haut de la barre latérale se trouvent Rechercher, Enregistrements (⌘1), Journal des écoutes (⌘2), Contacts, Vie privée, Agents et Mac. En bas, Paramètres. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié. En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
+En haut de la barre latérale se trouvent Enregistrements (⌘1), Journal des écoutes (⌘2), Contacts, Agents, Mac et Vie privée, en bêta. En bas, Paramètres. En tête des pages, un onglet par appareil : Tous, ce Mac, puis chaque téléphone relié.
+
+À gauche de la barre du haut se trouvent le bouton qui masque ou affiche la barre latérale (⌃⌘S), les flèches Précédent et Suivant (⌘[ et ⌘]), puis le titre de la page. À droite se trouvent la loupe de la recherche (⌘F) et le micro, qui commence un enregistrement (⌘N). En bas à droite, le menu de la version ouvre État et recherche les mises à jour.   Donner à Claude l’accès à vos enregistrements
 
 - Si Claude était installé avant Earwall, c’est déjà fait. Sinon, dans la barre latérale de la fenêtre, ouvrez Agents, puis activez l’interrupteur de Claude. Claude Code et Codex (en bêta) ont chacun le leur.
 
@@ -250,15 +252,15 @@ Au quotidien
 
 Retrouver et réécouter un enregistrement
 
-Dans Enregistrements, tout se suit par jour, le plus récent en haut. Choisissez Présentation › Jours, dans la barre des menus, pour voir un jour par ligne, puis cliquez sur un jour pour y aller.
+Dans Enregistrements, tout se suit par jour, le plus récent en haut. Une réglette des mois et des semaines vous amène d’un clic à un mois ou à une semaine.
 
-Cliquez sur un enregistrement : il s’ouvre par-dessus la liste, avec le lecteur en bas. Espace lit ou met en pause. Cliquez sur l’onde ou sur l’heure d’une réplique pour aller à ce moment. La vitesse va jusqu’à 2×. Échap, la croix ou un clic à côté referment l’enregistrement. Double-cliquez dessus pour l’ouvrir dans sa propre fenêtre (⌘O).   Chercher dans vos enregistrements
+Cliquez sur un enregistrement : il s’ouvre à la place de la liste, avec le lecteur en bas. Espace lit ou met en pause. Cliquez sur l’onde ou sur l’heure d’une réplique pour aller à ce moment. La vitesse va jusqu’à 2×. La flèche ‹, en haut à gauche, ou Échap ramènent à la liste. Double-cliquez sur un enregistrement de la liste pour l’ouvrir dans sa propre fenêtre (⌘O).   Chercher dans vos enregistrements
 
-Appuyez sur ⌘F, ou cliquez sur Rechercher, en haut de la barre latérale. La recherche fouille les titres et les transcriptions, et trouve aussi les personnes et les réglages. Les enregistrements les plus pertinents viennent d’abord. Entrée ouvre le premier. Échap ou la croix du champ ferment la recherche.
+Appuyez sur ⌘F, ou cliquez sur la loupe, en haut à droite de la fenêtre. La recherche fouille les titres et les transcriptions, et trouve aussi les personnes et les réglages. Les enregistrements les plus pertinents viennent d’abord. Entrée ouvre le premier. Échap ou la croix du champ ferment la recherche.
 
-Le temps de la recherche, la barre latérale devient la liste des filtres : une période, Appels, Réunions, Notes, Personnes, puis vos groupes. Si aucun filtre n’est allumé, tout s’affiche.
+Le temps de la recherche, la barre latérale devient la liste des filtres : Appels, Réunions, Notes, Personnes et Réglages, chacun avec son nombre de résultats. Si aucun filtre n’est allumé, tout s’affiche.
 
-Dans un enregistrement ouvert, la loupe (⌥⌘F) cherche dans son seul texte : Entrée ou ⌘G passent au mot suivant, ⇧⌘G au précédent.    Écouter une seule voix, nommer une voix
+Dans un enregistrement ouvert, la loupe en haut à droite (⌘F) cherche seulement dans son texte. Une barre s’ouvre au-dessus de la transcription et compte les répliques trouvées : Entrée ou ⌘G passent à la suivante, ⇧⌘G à la précédente. Terminé ou Échap la referment.    Écouter une seule voix, nommer une voix
 
 Dans un enregistrement ouvert, cliquez sur Voix, au bout du lecteur. Chaque voix a sa ligne, avec son nom et son temps de parole. Son bouton permet de n’entendre qu’elle.
 
@@ -286,13 +288,13 @@ Rien n’est perdu : les deux enregistrements n’en font plus qu’un, et la tr
 
 Ranger et garder
 
-Ranger vos enregistrements en groupes
+Fermer un groupe aux agents
 
-Un groupe réunit des enregistrements qui vont ensemble : un client, un recrutement, le perso. Pour ranger un enregistrement, ouvrez son menu ⋯, puis Groupe. Vous pouvez aussi le glisser sur la barre latérale : le temps du geste, elle montre vos groupes et Nouveau groupe. Pour en ranger plusieurs, choisissez-les, puis cliquez sur Groupe dans la barre du bas.
+Un groupe réunit des enregistrements qui vont ensemble. Pour voir vos groupes, ouvrez Agents dans la barre latérale, puis cliquez sur Groupes, au pied de la page.
 
-Pour gérer les groupes, cliquez dans Rechercher, puis sur Gérer les groupes…, sous vos groupes. Cliquez sur Ajouter un sous-titre pour dire ce qu’un groupe rassemble, par exemple « Refonte de la boutique en ligne, du devis à la mise en ligne ». Après chaque appel, Claude se sert de ce sous-titre comme consigne. Quand il est sûr de lui, il range l’enregistrement dans le groupe qui lui correspond, et une petite icône Claude le signale. Il ne touche jamais à un enregistrement que vous avez déjà rangé.
+Pour fermer un groupe aux agents, éteignez Accessible aux agents. Plus aucun agent ne lit alors ses enregistrements, Claude compris, et aucune copie ne les emporte. Pour sortir un enregistrement du groupe, cliquez sur Retirer du groupe (⊖), à côté de lui ; ⌘Z annule. Pour supprimer le groupe, ouvrez son menu ⋯, puis choisissez Supprimer le groupe : ses enregistrements restent, sans groupe. Si le groupe était fermé aux agents, ils redeviennent accessibles aux agents et aux copies.
 
-Pour fermer un groupe aux agents, éteignez Accessible aux agents. Aucun agent ne lit alors ses enregistrements, Claude compris, et aucune copie ne les emporte.  Héberger vos enregistrements en ligne (Google Drive, iCloud, Dropbox)
+Un enregistrement qui n’est dans aucun groupe n’a pas de réglage à lui. Pour qu’un agent ne lise plus vos enregistrements, éteignez son interrupteur dans Agents. Pour que Claude ne les relise plus, ouvrez Agents › Claude Code, puis cliquez sur Arrêter la relecture.  Héberger vos enregistrements en ligne (Google Drive, iCloud, Dropbox)
 
 Par défaut, vos enregistrements sont rangés dans le dossier CallRecordings de votre Mac. Si vous placez ce dossier dans Google Drive, iCloud Drive ou Dropbox, il est hébergé en ligne et sauvegardé si votre Mac se perd. Vous retrouvez alors vos transcriptions sur votre téléphone et vos autres ordinateurs. Aucun compte Earwall n’est nécessaire : c’est votre propre espace en ligne.
 
@@ -2722,11 +2724,11 @@ Listen to a single voice, name a voiceTranscribe again, or review with Claude
 
 Earwall doesn’t write minutes. It keeps the full transcript and makes it available to the AI you use: Claude Code and Claude Desktop are connected from install, and so is Codex beta; Cursor, VS Code or Gemini CLI take three lines of configuration. Your AI writes a summary or a follow-up message when you ask it to.
 
-You can ask Claude, for example, what you promised Paul on Thursday: it finds the call and quotes the sentence, with the time. Since search works on meaning, it finds the passage even if you don’t remember the exact words.
+You can ask Claude, for example, what you promised a client on a call last week: it finds the call and quotes the sentence, with the time.
 
-When you’re preparing the follow-up to a meeting with Claude Code, just copy its ID (right-click the recording) and give it to Claude: it reads the meeting itself, without you having to summarize it. From the transcript, you can also send a passage to Claude, with the lines around it and what was on screen.
+From the transcript, you can also send a passage to Claude, with the lines around it and what was on screen.
 
-If a client is confidential, put their recordings in a group and close it to your AI: then no AI reads its recordings, not even the review, and no copy takes them along.
+Each AI has its own switch: you choose which ones read your recordings, and you can turn off Claude’s review if you prefer. You can also close an existing group to your AI: from then on no AI reads its recordings, not even the review, and no copy takes them along.
 
 Give Claude access to your recordingsConnect your recordings to another AI agentClose a group to your AI
 
@@ -2752,7 +2754,9 @@ Open the Earwall window
 
 Click the Earwall icon in the menu bar. Your recordings are listed by day: click one to open it in the window. Window › Conversations (⌘0) opens it too.
 
-At the top of the sidebar are Search, Recordings (⌘1), Listening log (⌘2), Contacts, Privacy, Agents and Mac. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone. At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
+At the top of the sidebar are Recordings (⌘1), Listening log (⌘2), Contacts, Agents, Mac and Privacy, in beta. At the bottom, Settings. At the top of each page, one tab per device: All, this Mac, then each connected phone.
+
+On the left of the bar at the top are the button that hides or shows the sidebar (⌃⌘S), the Back and Forward arrows (⌘[ and ⌘]), then the page title. On the right are the search magnifying glass (⌘F) and the microphone, which starts a recording (⌘N). At the bottom right, the version menu opens Status and checks for updates.   Give Claude access to your recordings
 
 - If Claude was installed before Earwall, it’s already done. Otherwise, in the window’s sidebar, open Agents, then turn on the switch next to Claude. Claude Code and Codex (in beta) each have their own.
 
@@ -2818,15 +2822,15 @@ Day to day
 
 Find and replay a recording
 
-In Recordings, everything runs by day, most recent at the top. Choose View › Days in the menu bar to see one day per line, then click a day to jump to it.
+In Recordings, everything runs by day, most recent at the top. A strip of months and weeks takes you to any month or week in one click.
 
-Click a recording: it opens over the list, with the player at the bottom. Space plays or pauses. Click the waveform or the time of a line to go to that moment. Speed goes up to 2×. Esc, the close button or a click outside closes the recording. Double-click it to open it in its own window (⌘O).   Search your recordings
+Click a recording: it opens in place of the list, with the player at the bottom. Space plays or pauses. Click the waveform or the time of a line to go to that moment. Speed goes up to 2×. The ‹ arrow at the top left, or Esc, takes you back to the list. Double-click a recording in the list to open it in its own window (⌘O).   Search your recordings
 
-Press ⌘F, or click Search at the top of the sidebar. Search looks through titles and transcripts, and also finds people and settings. The most relevant recordings come first. Return opens the first one. Esc or the field’s clear button closes search.
+Press ⌘F, or click the magnifying glass at the top right of the window. Search looks through titles and transcripts, and also finds people and settings. The most relevant recordings come first. Return opens the first one. Esc or the field’s clear button closes search.
 
-While you search, the sidebar becomes the list of filters: a time period, Calls, Meetings, Notes, People, then your groups. If no filter is on, everything shows.
+While you search, the sidebar becomes the list of filters: Calls, Meetings, Notes, People and Settings, each with its number of results. If no filter is on, everything shows.
 
-In an open recording, the magnifying glass (⌥⌘F) searches its text only: Return or ⌘G goes to the next match, ⇧⌘G to the previous one.    Listen to a single voice, name a voice
+In an open recording, the magnifying glass at the top right (⌘F) searches only that recording’s text. A bar opens above the transcript and counts the matching lines: Return or ⌘G goes to the next one, ⇧⌘G to the previous one. Done or Esc closes it.    Listen to a single voice, name a voice
 
 In an open recording, click Voices, at the end of the player. Each voice has its own line, with its name and its speaking time. Its button lets you hear that voice alone.
 
@@ -2854,13 +2858,13 @@ Nothing is lost: the two recordings become one, and the transcript runs again.
 
 Organizing and keeping
 
-Sort your recordings into groups
+Close a group to agents
 
-A group brings together recordings that belong together: a client, a hiring process, personal stuff. To file a recording, open its ⋯ menu, then Group. You can also drag it onto the sidebar: while you drag, it shows your groups and New group. To file several, select them, then click Group in the bottom bar.
+A group brings together recordings that belong together. To see your groups, open Agents in the sidebar, then click Groups at the bottom of the page.
 
-To manage groups, click in Search, then Manage groups…, below your groups. Click Add a subtitle to say what a group gathers, for example “Online store redesign, from quote to launch”. After each call, Claude uses that subtitle as an instruction. When it is confident, it files the recording in the matching group, and a small Claude icon shows it. It never touches a recording you have already filed.
+To close a group to agents, turn off Available to agents. From then on no agent reads its recordings, Claude included, and no copy takes them along. To take a recording out of the group, click Remove from group (⊖) next to it; ⌘Z undoes it. To delete the group, open its ⋯ menu, then choose Delete group: its recordings stay, with no group. If the group was closed to agents, agents and copies can reach them again.
 
-To close a group to agents, turn off Accessible to agents. No agent then reads its recordings, Claude included, and no copy takes them along.  Store your recordings online (Google Drive, iCloud, Dropbox)
+A recording that isn’t in any group has no setting of its own. To stop an agent from reading your recordings, turn off its switch in Agents. To stop Claude from reviewing them, open Agents › Claude Code, then click Stop Reviewing.  Store your recordings online (Google Drive, iCloud, Dropbox)
 
 By default, your recordings are kept in the CallRecordings folder on your Mac. If you put that folder in Google Drive, iCloud Drive or Dropbox, it is stored online and backed up if you lose your Mac. You can then find your transcripts on your phone and your other computers. No Earwall account is needed: it’s your own online storage.
 
