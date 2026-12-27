@@ -334,57 +334,57 @@ Modèles utilisés, veille et mesures d’Earwall. Rien ici n’annonce une vers
 
 ## Modèles utilisés
 
-Presque tout se calcule sur l’appareil qui enregistre. Seule la relecture par Claude, si vous l’utilisez, part ailleurs.
+Presque tout se calcule sur l’appareil qui enregistre. Seule la relecture par Claude, si vous l’avez, part ailleurs.
 
 ### Mac
 
-- TranscriptionDepuis macOS 26, SpeechTranscriber, le moteur d’Apple, transcrit sur le Mac. Avant macOS 26, c’est Whisper large-v3-turbo, avec Silero VAD qui ne garde que la parole.
+- TranscriptionLe moteur d’Apple, SpeechTranscriber, depuis macOS 26. Avant, Whisper large-v3-turbo, avec Silero VAD pour ne garder que la parole.
 
-- Qui parleFluidAudio fait tourner en Core ML les modèles de pyannote : il repère les tours de parole et reconnaît les voix par leur empreinte.
+- Qui parleLes modèles de pyannote, portés en Core ML par FluidAudio, repèrent les tours de parole et les empreintes de voix.
 
 - Écho sans casqueUn filtre adaptatif retire du micro le son que joue le Mac. Un petit modèle, LocalVQE, est en essai.
 
-- Voix à la réécouteL’isolation de voix d’Apple s’applique piste par piste, là où elle aide, et le volume s’ajuste à chaque réplique.
+- Voix à la réécouteL’isolation de voix d’Apple, décidée piste par piste, et un volume ajusté à chaque réplique.
 
-- Bruits et paroleSoundAnalysis d’Apple classe les sons captés pendant l’écoute de fond.
+- Bruits et paroleLes sons de l’écoute de fond sont classés par SoundAnalysis d’Apple.
 
-- Texte à l’écranVision d’Apple lit le texte des captures de la fenêtre d’appel.
+- Texte à l’écranLe texte des captures de la fenêtre d’appel est lu par Vision d’Apple.
 
-- Recherche par le sensEn essai, EmbeddingGemma 300M tourne sur le Mac par ONNX Runtime.
+- Recherche par le sensEn essai, EmbeddingGemma 300M, qui tourne sur le Mac avec ONNX Runtime.
 
-- RelectureClaude relit par Claude Code, s’il est connecté à votre compte. La transcription part alors chez Anthropic, sur votre forfait.
+- RelectureFaite par Claude, si Claude Code est relié à votre compte. La transcription part alors chez l’éditeur de Claude, sur votre forfait.
 
 ### Téléphone
 
-- Parole et silenceSilero VAD, en ONNX, distingue la parole du silence.
+- Parole et silenceC’est Silero VAD, au format ONNX, qui sépare la parole du silence.
 
-- Qui parleEn essai, WeSpeaker ResNet34-LM, en ONNX, s’aide de l’empreinte de votre voix que le Mac lui envoie.
+- Qui parleEn essai, WeSpeaker ResNet34-LM, au format ONNX, avec l’empreinte de votre voix envoyée par le Mac.
 
-- MoteurONNX Runtime pour Android fait tourner ces deux modèles sur le téléphone.
+- MoteurLes deux modèles tournent avec ONNX Runtime pour Android.
 
-- Le resteLe Mac reprend ensuite l’enregistrement entier pour dire plus justement qui parle, et renvoie au téléphone un son plus léger.
+- Le resteLe Mac refait le calcul de qui parle sur tout l’enregistrement, plus justement, et renvoie au téléphone un son allégé.
 
 ### Données locales
 
-- Le sonIl est enregistré, transcrit et analysé sur le Mac ou le téléphone. Il ne part que si vous rangez vos enregistrements dans un dossier synchronisé.
+- Le sonIl est enregistré, transcrit et analysé sur le Mac ou le téléphone. Il ne part que si vous mettez vos enregistrements dans un dossier synchronisé.
 
 - Les voixVotre empreinte reste sur vos appareils. Celles des autres ne servent que le temps de la transcription et ne sont pas gardées.
 
-- Les modèlesIls se téléchargent une fois depuis Hugging Face, puis fonctionnent hors ligne.
+- Les modèlesTéléchargés une seule fois depuis Hugging Face, ils servent ensuite hors ligne.
 
 ### Stack
 
-- MacSwift et SwiftUI, sur macOS 15 et plus, pour les Mac Apple Silicon.
+- MacL’app est écrite en Swift et SwiftUI, pour macOS 15 et plus, sur Apple Silicon.
 
-- TéléphoneKotlin et Jetpack Compose, sur Android 10 et plus.
+- TéléphoneL’app est écrite en Kotlin et Jetpack Compose, pour Android 10 et plus.
 
-- AgentsUn serveur MCP sur le Mac ouvre la mémoire aux agents IA qui y sont reliés. Les enregistrements qui leur sont fermés restent hors de leur portée.
+- AgentsUn serveur MCP, sur le Mac, ouvre la mémoire aux agents IA que vous y reliez. Les enregistrements leur restent fermés.
 
-- MémoireDes fichiers ouverts, lisibles même sans l’app : le son, la transcription en Markdown et les métadonnées en JSON.
+- MémoireDe simples fichiers ouverts, lisibles sans l’app : le son, la transcription en Markdown, les métadonnées en JSON.
 
 ## Veille
 
-Chaque modèle est jugé sur quatre critères : il tourne sur l’appareil, vite sur un M1 ou un Pixel, il comprend le français et sa licence est ouverte.
+Chaque modèle est jugé sur quatre critères : tourner sur l’appareil, aller vite sur un M1 ou un Pixel, comprendre le français, avoir une licence ouverte.
 
 ### Transcription d’Apple Utilisé
 
@@ -400,7 +400,7 @@ huggingface.co
 
 ### FluidAudio Utilisé
 
-Pour reconnaître qui parle sur le Mac
+Pour dire qui parle, sur le Mac
 
 huggingface.co
 
@@ -410,7 +410,7 @@ Pour faire ressortir les voix à la réécoute
 
 ### SoundAnalysis d’Apple Utilisé
 
-Pour reconnaître les bruits et repérer la parole
+Pour classer les bruits et repérer la parole
 
 developer.apple.com
 
@@ -422,7 +422,7 @@ github.com
 
 ### EmbeddingGemma 300M Utilisé
 
-Pour chercher un passage par le sens
+Pour chercher par le sens
 
 huggingface.co
 
@@ -434,19 +434,19 @@ anthropic.com
 
 ### LocalVQE En essai
 
-Pour retirer l’écho quand vous parlez sans casque
+Pour retirer l’écho quand on n’a pas de casque
 
 huggingface.co
 
 ### WeSpeaker ResNet34-LM En essai
 
-Pour reconnaître qui parle sur le téléphone
+Pour dire qui parle, sur le téléphone
 
 huggingface.co
 
 ### YAMNet En essai
 
-Pour reconnaître au son une télévision, une radio ou une vidéo, sur le téléphone comme sur le Mac
+Pour reconnaître au son une télévision, une radio ou une vidéo, sur le téléphone et sur le Mac
 
 kaggle.com
 
@@ -456,7 +456,7 @@ Reconnaissance vocale de Google · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · N
 
 ## Mesures
 
-34 mesures, du 27 octobre 2026 au 27 décembre 2026, sur de vraies conversations et un corpus fictif. Un modèle n’entre dans l’app qu’après avoir été mesuré.
+34 mesures, de fin octobre à fin décembre 2026, sur de vraies conversations et sur un corpus fictif.
 
 ---
 
