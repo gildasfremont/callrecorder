@@ -456,7 +456,7 @@ Reconnaissance vocale de Google · EmbeddingGemma 2 · Parakeet TDT 0.6B v3 · N
 
 ## Mesures
 
-33 mesures, prises sur cinq semaines, sur de vraies conversations et sur un corpus fictif.
+34 mesures, du 27 octobre 2026 au 27 décembre 2026, sur de vraies conversations et un corpus fictif. Un modèle n’entre dans l’app qu’après avoir été mesuré.
 
 ---
 
