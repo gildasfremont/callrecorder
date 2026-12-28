@@ -722,27 +722,21 @@ Pas encore publié
 
 # À venir
 
-Pendant leur trajet vers le Mac, les enregistrements du téléphone s’affichent chacun sur sa ligne, avec où il en est. Le téléphone passe à Earwall sans rien perdre, et il use moins sa batterie en attendant un appel.
+Les enregistrements du téléphone se montrent un par un pendant qu’ils arrivent sur le Mac. Chaque appareil peut aussi porter le nom que vous lui donnez.
 
-## Ce qui arrive du téléphone, ligne par ligne
+## Chaque enregistrement qui arrive du téléphone a sa ligne
 
-Dans les Enregistrements et dans le Journal des écoutes, chaque enregistrement en route depuis le téléphone a sa propre ligne. On y voit son heure, sa durée, son nom, et un anneau qui se remplit à mesure qu’il arrive. Le nom dit ce que c’est : un appel, avec l’app qui l’a passé, une réunion, une écoute, ou bien le titre de l’événement de l’agenda quand il y en a un.
+Quand le téléphone a des enregistrements à envoyer, la journée en cours ne dit plus seulement combien sont en route : chacun a sa ligne, dans les Enregistrements comme dans le Journal des écoutes. On y voit son heure, sa durée et son nom : le titre de la réunion dans l’agenda, ou bien un appel, une réunion ou une écoute, avec son heure. Un anneau se remplit à mesure qu’il arrive.
 
-Sous le nom s’affiche son état : « Arrive du téléphone », avec la part déjà reçue, puis « Reçu, rangement en cours ». Les suivants attendent leur tour avec « Sur le téléphone, arrive ensuite ». Si le téléphone est hors d’atteinte, la ligne dit qu’ils arriveront quand il retrouvera ce Mac. On voit trois lignes au plus. Au-delà, une dernière ligne compte ceux qui restent sur le téléphone.
+La ligne dit aussi où il en est : il arrive, il est reçu et se range, il attend son tour sur le téléphone, ou il arrivera quand le téléphone retrouvera ce Mac. Les trois premiers sont montrés, et les autres sont comptés en dessous.
 
-## Le téléphone passe à Earwall
+## Chaque appareil peut porter le nom que vous choisissez
 
-Quand l’app du téléphone devient Earwall, l’ancienne app Callrecorder lui donne tout ce qu’elle garde, ses réglages comme ses enregistrements. Si elle est en train d’enregistrer, le passage attend la fin de l’enregistrement.
+Dans le menu d’un appareil, « Renommer… » lui donne un autre nom, pour ce Mac comme pour un téléphone relié. Ce nom le suit dans toute l’app : la liste des appareils, les événements de l’agenda, le Journal des écoutes. Si vous laissez le champ vide, il reprend son nom d’origine.
 
-Une notification vous invite à ouvrir Earwall, qui reprend tout. Une fois tout repris, une autre notification vous propose de supprimer l’ancienne app. Le Mac ne propose ce passage qu’aux téléphones dont l’app sait passer la main. Sinon, l’app reste telle quelle et continue d’enregistrer.
+## Les icônes ont les mêmes tailles partout
 
-## Le téléphone use moins sa batterie en attendant
-
-En dehors d’un appel ou d’un enregistrement, le téléphone ne guette plus les appels en continu : sur les téléphones récents, c’est le système qui le prévient. Il ne garde le Wi-Fi à pleine puissance que pendant un enregistrement, et il arrête de chercher le Mac quand cela ne sert à rien. Sa batterie tient plus longtemps entre deux recharges.
-
-## Le Mac travaille moins
-
-Une fenêtre qui n’a pas changé n’est plus relue à chaque capture de l’écran. Pendant un long enregistrement, le texte en direct s’écrit au fil de la parole, sans être réécrit en entier. Enfin, une transcription n’attend plus indéfiniment que la mémoire du Mac se libère : après un court moment, elle se lance.
+Les icônes de l’app suivent maintenant quelques tailles communes, d’une page à l’autre. Dans la liste des appareils, le micro de chaque appareil grandit avec elles et se clique plus facilement. Dans les menus, un espace sépare les groupes de lignes, sans trait.
 
 ## Recherches en cours
 
