@@ -722,15 +722,27 @@ Pas encore publié
 
 # À venir
 
-Rien de nouveau depuis la 0.34.0 pour l’instant. Ce qui sera prêt pour la prochaine version s’ajoutera ici, avant de vous arriver.
+Pendant leur trajet vers le Mac, les enregistrements du téléphone s’affichent chacun sur sa ligne, avec où il en est. Le téléphone passe à Earwall sans rien perdre, et il use moins sa batterie en attendant un appel.
 
-## En essai
+## Ce qui arrive du téléphone, ligne par ligne
 
-Déjà dans l’app, mais pas encore ouvert à tous : ces essais s’ouvriront quand ils seront prêts. Rien n’est promis ni daté.
+Dans les Enregistrements et dans le Journal des écoutes, chaque enregistrement en route depuis le téléphone a sa propre ligne. On y voit son heure, sa durée, son nom, et un anneau qui se remplit à mesure qu’il arrive. Le nom dit ce que c’est : un appel, avec l’app qui l’a passé, une réunion, une écoute, ou bien le titre de l’événement de l’agenda quand il y en a un.
 
-### Votre voix, mieux reconnue
+Sous le nom s’affiche son état : « Arrive du téléphone », avec la part déjà reçue, puis « Reçu, rangement en cours ». Les suivants attendent leur tour avec « Sur le téléphone, arrive ensuite ». Si le téléphone est hors d’atteinte, la ligne dit qu’ils arriveront quand il retrouvera ce Mac. On voit trois lignes au plus. Au-delà, une dernière ligne compte ceux qui restent sur le téléphone.
 
-Votre voix est reconnue à partir de plusieurs empreintes, au lieu d’une moyenne.
+## Le téléphone passe à Earwall
+
+Quand l’app du téléphone devient Earwall, l’ancienne app Callrecorder lui donne tout ce qu’elle garde, ses réglages comme ses enregistrements. Si elle est en train d’enregistrer, le passage attend la fin de l’enregistrement.
+
+Une notification vous invite à ouvrir Earwall, qui reprend tout. Une fois tout repris, une autre notification vous propose de supprimer l’ancienne app. Le Mac ne propose ce passage qu’aux téléphones dont l’app sait passer la main. Sinon, l’app reste telle quelle et continue d’enregistrer.
+
+## Le téléphone use moins sa batterie en attendant
+
+En dehors d’un appel ou d’un enregistrement, le téléphone ne guette plus les appels en continu : sur les téléphones récents, c’est le système qui le prévient. Il ne garde le Wi-Fi à pleine puissance que pendant un enregistrement, et il arrête de chercher le Mac quand cela ne sert à rien. Sa batterie tient plus longtemps entre deux recharges.
+
+## Le Mac travaille moins
+
+Une fenêtre qui n’a pas changé n’est plus relue à chaque capture de l’écran. Pendant un long enregistrement, le texte en direct s’écrit au fil de la parole, sans être réécrit en entier. Enfin, une transcription n’attend plus indéfiniment que la mémoire du Mac se libère : après un court moment, elle se lance.
 
 ## Recherches en cours
 
