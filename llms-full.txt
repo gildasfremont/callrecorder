@@ -1596,7 +1596,7 @@ AvantUne tête de micro entière, avec sa bague de couleur et une plaque noire.
 
 AprèsLa grille du micro seule, avec le nom de l’app posé dessus, sur une plaque blanche légèrement bombée. Le téléphone et l’onglet du navigateur prennent la même.
 
-### Ce qui change pour vos données
+### Changements pour vos données
 
 - Le son que le téléphone entend avant et après une réunion n’est plus effacé : il est gardé à part, avec la même durée de conservation que le reste, et vos agents peuvent le lire.
 
@@ -1880,7 +1880,7 @@ URL : https://earwall.com/versions/0.28.0/
 
 Quand quelqu’un demande à ne pas être enregistré, l’app le repère et vous le montre. Une transcription s’exporte en PDF, le Mac prévient quand son disque se remplit et une page montre où va la place. Sur le Mac comme sur le téléphone, l’interface a été revue écran par écran, et le Mac reste plus léger pendant que vous travaillez.
 
-## Ce que vous gardez
+## Données gardées
 
 ### Les réserves des personnes enregistrées
 
