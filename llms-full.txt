@@ -756,7 +756,7 @@ Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il a
 
 C’est moins cher, mais il corrige moins.
 
-Au 10 décembre 2026  Voir les 56 autres recherches
+Au 10 décembre 2026  Voir les 49 autres recherches
 
 ### Le moment de chaque mot
 
@@ -795,14 +795,6 @@ Au 1er décembre 2026
 Sur de vraies conversations, la recherche retrouve-t-elle une phrase dont on se souvient à peu près ?
 
 Presque : le plus souvent, la bonne réplique arrive parmi les tout premiers résultats.
-
-Au 1er décembre 2026
-
-### Ce que les agents cherchent vraiment
-
-Quand un agent cherche dans la mémoire, trouve-t-il la bonne phrase, et lui suffit-elle pour répondre ?
-
-Il trouve toujours quelque chose, mais il relit chaque fois toute la conversation juste après : la recherche montre le bon appel, pas assez la bonne phrase.
 
 Au 1er décembre 2026
 
@@ -926,14 +918,6 @@ Non, pas sur de vraies voix.
 
 Au 18 novembre 2026
 
-### Ce qu’une IA comprend du texte
-
-Une transcription imparfaite garde-t-elle assez de sens pour qu’une IA qui lit tout l’échange retrouve ce qui a été dit ?
-
-Mesuré sur une conversation entendue à la fois de près, par le Mac, et de loin, par le téléphone posé plus loin.
-
-Au 14 novembre 2026
-
 ### Les sons autour de vous, médias compris
 
 L’app peut-elle dire ce qu’on entend autour d’une conversation, et surtout reconnaître une télévision, une radio ou une vidéo pour ne pas la prendre pour une vraie conversation ?
@@ -1042,14 +1026,6 @@ En maquettes : un fil continu qui traverse les jours, une seule recherche, et le
 
 Au 10 novembre 2026
 
-### Ce que les captures ajoutent au texte de l’écran
-
-Pendant un appel, Claude lit déjà le texte de l’écran : les images de l’écran l’aident-elles en plus à savoir qui était là ?
-
-Non : avec ou sans images, la relecture trouve les mêmes personnes, et les noms viennent du texte lu à l’écran.
-
-Au 15 novembre 2026
-
 ### Des mots redits en boucle
 
 Un moteur qui boucle redit la même phrase plusieurs fois de suite : cela arrive-t-il dans votre mémoire, et faut-il s’en garder ?
@@ -1074,14 +1050,6 @@ Oui, si on le lui demande.
 
 Au 24 novembre 2026
 
-### Ce que l’app consomme sur le Mac
-
-Combien de processeur l’app prend-elle pour l’écoute de fond, à quel endroit, et comment en prendre beaucoup moins ?
-
-Le processeur de chaque travail est désormais relevé, heure par heure.
-
-Au 28 novembre 2026
-
 ### Les transcriptions qui tournent mal
 
 Certaines transcriptions sont-elles bien plus lentes, plus fautives ou plus souvent en échec que les autres, et pourquoi ?
@@ -1098,25 +1066,9 @@ Pas encore étudié.
 
 Au 29 novembre 2026
 
-### Ce que coûte la relecture
-
-Combien coûte chaque relecture de Claude, et quelles conversations coûtent bien plus que les autres ?
-
-Pas encore étudié.
-
-Au 29 novembre 2026
-
 ### Les essais, d’après leurs propres relevés
 
 Les essais en cours font-ils ce pour quoi ils ont été lancés ?
-
-Pas encore étudié.
-
-Au 29 novembre 2026
-
-### Ce qui sert, ce qui ne sert pas
-
-Quels gestes, quelles recherches et quels outils des agents servent vraiment, et lesquels échouent sans bruit ?
 
 Pas encore étudié.
 
@@ -1143,12 +1095,6 @@ Le traitement de fond tombe-t-il pendant qu’on se sert du Mac, et pourrait-il 
 En partie : une bonne part tombe pendant qu’on se sert du Mac, et l’index du sens pourrait attendre sans retarder aucun texte.
 
 Au 3 décembre 2026
-
-### Ce que l’émulateur ne montre pas
-
-Quels avertissements voit-on en installant l’app hors de la boutique Android, et que changent les surcouches des fabricants ?
-
-Au 2 décembre 2026
 
 ### Le quota de Claude, réparti entre modèles
 
