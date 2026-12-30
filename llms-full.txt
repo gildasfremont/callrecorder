@@ -742,7 +742,7 @@ Les icônes de l’app suivent maintenant quelques tailles communes, d’une pag
 
 Une recherche peut ne rien donner : rien n’est promis ni daté.
 
-### La relecture de Claude, sur de vraies conversations
+### Relecture de Claude sur de vraies conversations
 
 Une conversation transcrite, une fois relue par Claude, garde-t-elle plus de mots justes ?
 
@@ -750,23 +750,23 @@ Un peu, sur quelques extraits.
 
 Au 1er décembre 2026
 
-### La relecture ciblée
+### Relecture ciblée
 
-Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il autant, pour moins cher ?
+Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il autant pour moins cher ?
 
 C’est moins cher, mais il corrige moins.
 
-Au 10 décembre 2026  Voir les 49 autres recherches
+Au 10 décembre 2026  Voir les 56 autres recherches
 
-### Le moment de chaque mot
+### Moment exact de chaque mot
 
-Le moment que l’app donne à un mot est-il bien celui où il a été dit ?
+Le moment que l’app attribue à un mot est-il bien celui où il a été dit ?
 
 Pas encore : le moteur donne le moment de chaque mot, mais l’app ne le gardait qu’au début et à la fin de chaque phrase.
 
 Au 30 novembre 2026
 
-### L’anglais et les phrases mêlées
+### Anglais et phrases mêlées
 
 Une conversation en anglais, ou qui passe du français à l’anglais, est-elle transcrite dans la bonne langue ?
 
@@ -774,9 +774,9 @@ Pas encore mesuré.
 
 Au 30 novembre 2026
 
-### Un banc plus large
+### Banc d’essai élargi
 
-Les conclusions tirées d’un premier banc tiennent-elles sur d’autres conversations, réunions en visio et appels ?
+Les conclusions tirées d’un premier petit ensemble tiennent-elles sur d’autres conversations, réunions en visio et appels ?
 
 En partie.
 
@@ -786,29 +786,37 @@ Au 1er décembre 2026
 
 D’une version à l’autre, l’app transcrit-elle mieux ?
 
-Aucune version publiée n’a abîmé les transcriptions : toutes rendent le même texte, celui du moteur du Mac, qui n’a pas changé.
+Aucune version publiée n’a abîmé les transcriptions : toutes rendent le même texte, celui du moteur d’Apple, qui n’a pas changé.
 
 Au 1er décembre 2026
 
-### Retrouver ce qui a été dit
+### Retrouver une phrase dans de vraies conversations
 
 Sur de vraies conversations, la recherche retrouve-t-elle une phrase dont on se souvient à peu près ?
 
-Presque : le plus souvent, la bonne réplique arrive parmi les tout premiers résultats.
+Presque : la plupart du temps, la bonne réplique arrive parmi les premiers résultats.
+
+Au 1er décembre 2026
+
+### Recherches des agents dans la mémoire
+
+Quand un agent cherche dans la mémoire, trouve-t-il la bonne phrase, et lui suffit-elle pour répondre ?
+
+Il trouve toujours quelque chose, mais relit chaque fois toute la conversation juste après : la recherche désigne le bon appel, pas assez la bonne phrase.
 
 Au 1er décembre 2026
 
 ### Qui parle, à trois voix et plus
 
-Dans une conversation à plusieurs, l’app rend-elle chaque phrase à la bonne voix ?
+Dans une réunion ou une conversation à plusieurs, l’app attribue-t-elle chaque phrase à la bonne voix ?
 
 Oui, avec un modèle plus récent, déjà en essai dans la version de développement.
 
 Au 30 novembre 2026
 
-### Les phrases sautées
+### Phrases sautées
 
-Quand l’app saute un bout de phrase dit clairement, est-ce le moteur qui ne l’entend pas, ou la façon dont l’app découpe le son ?
+Quand l’app saute un bout de phrase pourtant dit clairement, est-ce le moteur qui ne l’entend pas, ou la façon dont l’app découpe le son ?
 
 C’est le moteur.
 
@@ -818,27 +826,27 @@ Au 15 décembre 2026
 
 Une conversation dont le son a été allégé se retranscrit-elle aussi bien qu’avec le son d’origine ?
 
-Pas tout à fait : depuis le son allégé, elle perd quelques mots.
+Pas tout à fait : retranscrite depuis le son allégé, une conversation perd quelques mots.
 
 Au 30 novembre 2026
 
 ### Rien d’écrit quand personne ne parle
 
-Combien de mots les moteurs inventent-ils sur un silence, un souffle ou un bruit de vaisselle ?
+Combien de mots les moteurs inventent-ils sur un silence, un souffle ou un bruit de fond ?
 
-L’app n’invente presque rien : rien sur un silence, un bruit de circulation ou un clavier, à peine un mot de temps en temps sur un souffle ou de la vaisselle.
+L’app n’invente presque rien : rien sur un silence, un bruit de circulation ou un clavier, à peine un mot de loin en loin sur un souffle ou des bruits d’objets.
 
 Au 30 novembre 2026
 
-### Les mots qui comptent
+### Mots qui portent le sens
 
 L’app perd-elle plus souvent les mots qui portent le sens : les noms, les nombres, les dates ?
 
-Pour les noms propres, oui : ce sont ceux qu’elle écrit le plus mal.
+Pour les noms propres, oui : ce sont les mots porteurs que l’app écrit le plus mal.
 
 Au 30 novembre 2026
 
-### Un banc assez fin pour voir un progrès
+### Fiabilité du banc des vraies conversations
 
 Quand une version transcrit mieux de vraies conversations, le voit-on à coup sûr ?
 
@@ -846,9 +854,9 @@ Oui.
 
 Au 30 novembre 2026
 
-### Les noms qu’on connaît déjà
+### Noms déjà connus
 
-Donner au moteur les noms et les termes déjà connus, ceux de l’agenda et des contacts, l’aide-t-il à retrouver les mots qu’il rate ?
+Donner au moteur les noms et les termes qu’on connaît déjà, par l’agenda ou les contacts, l’aide-t-il à retrouver les mots qu’il rate ?
 
 Non.
 
@@ -856,61 +864,61 @@ Au 30 novembre 2026
 
 ### Chercher par ce qu’on entend
 
-Peut-on retrouver un moment par ce qu’on y entendait, de la musique, un rire, la pluie, et pas seulement par ce qui s’y disait ?
+Peut-on retrouver un moment par ce qu’on y entendait, de la musique, un rire ou la pluie, et pas seulement par ce qui s’y disait ?
 
-Oui, pour les bruits que le Mac reconnaît déjà, sans modèle nouveau.
+Oui, pour les bruits que le Mac sait déjà reconnaître, sans nouveau modèle.
 
 Au 23 novembre 2026
 
-### La voix gardée, le bruit du dehors baissé
+### Voix gardée, bruit du dehors baissé
 
-Dehors, peut-on baisser la circulation et la foule dans ce qui est gardé, sans abîmer la voix ni la transcription ?
+Dehors, peut-on baisser le bruit de la circulation et de la foule dans le son gardé, sans abîmer la voix ni sa transcription ?
 
 Oui, d’après la mesure.
 
 Au 23 novembre 2026
 
-### Les sons autour, en très léger
+### Sons alentour, en très léger
 
-Peut-on garder les sons autour de la parole, rires, musique, circulation, télévision, dans un format si léger qu’il ne coûte presque rien, tout en pouvant encore les réécouter et les reconnaître ?
+Peut-on garder les sons qui entourent la parole (rires, musique, circulation, télévision) dans un format si léger qu’il ne coûte presque rien, tout en pouvant encore les réécouter et les reconnaître ?
 
-Objectif atteint sur de longues heures d’écoute réelle, et confirmé depuis sur de nouvelles écoutes.
+Objectif atteint, mesuré sur de nombreuses heures d’écoute réelle, puis confirmé sur des heures arrivées depuis.
 
 Au 29 novembre 2026
 
 ### Reconnaître votre voix
 
-L’empreinte de votre voix vous reconnaît-elle partout : au casque, au téléphone, en réunion ?
+L’empreinte de votre voix vous reconnaît-elle partout : au casque, au téléphone, ou de loin ?
 
-Oui, dès qu’elle en juge sur quelques secondes de voix.
+Oui, dès qu’on la juge sur quelques secondes de voix.
 
 Au 26 novembre 2026
 
-### Une journée, par ses déplacements
+### Journée retracée par ses déplacements
 
-Peut-on retracer les déplacements d’une journée sans demander la position ni garder de tracé ?
+Peut-on retracer les déplacements d’une journée sans lancer de recherche de position ni garder de tracé ?
 
-Mesuré sur des journées réelles ; rien n’a changé dans l’app.
+Mesuré sur des journées réelles, mais rien n’a changé dans l’app.
 
 Au 27 novembre 2026
 
-### Les longues réunions, découpées en tranches
+### Longues réunions découpées en tranches
 
 Sur une longue réunion à plusieurs, le modèle récent qui dit qui parle confond-il deux personnes, et le découpage en tranches l’en empêche-t-il ?
 
-Oui, il les confondait, parce qu’il entendait la réunion d’un seul bloc.
+Oui, il les confondait, parce qu’il entendait toute la réunion d’un seul bloc.
 
 Au 18 novembre 2026
 
 ### Qui parle quand, avec un modèle plus récent
 
-Un modèle plus récent dirait-il mieux qui parle quand, surtout quand le téléphone entend les voix de loin ?
+Un modèle plus récent dirait-il mieux qui parle et quand, surtout quand le téléphone entend les voix de loin ?
 
 Mesuré sur de vraies conversations à deux voix dont on sait qui parle, entendues à la fois par le micro du Mac et par le téléphone posé plus loin.
 
 Au 25 novembre 2026
 
-### Séparer les voix d’une réunion
+### Séparer les voix en réunion
 
 En réunion, un modèle peut-il rendre une voix lointaine plus claire à la réécoute, sans l’effacer ?
 
@@ -918,11 +926,19 @@ Non, pas sur de vraies voix.
 
 Au 18 novembre 2026
 
-### Les sons autour de vous, médias compris
+### Compréhension d’une transcription par une IA
 
-L’app peut-elle dire ce qu’on entend autour d’une conversation, et surtout reconnaître une télévision, une radio ou une vidéo pour ne pas la prendre pour une vraie conversation ?
+Une transcription imparfaite garde-t-elle assez de sens pour qu’une IA qui lit tout l’échange retrouve ce qui a été dit ?
 
-Le Mac classe les bruits de chaque heure, sans les montrer.
+Mesuré sur une conversation entendue à la fois de près par le Mac et de loin par le téléphone.
+
+Au 14 novembre 2026
+
+### Sons alentour, médias compris
+
+L’app peut-elle dire ce qu’on entend autour d’une conversation, et surtout reconnaître une télévision, une radio ou une vidéo pour ne pas les prendre pour une vraie conversation ?
+
+Le Mac classe les bruits heure par heure, sans encore les montrer.
 
 Au 24 novembre 2026
 
@@ -940,13 +956,13 @@ L’écoute arrive en pleine qualité, est transcrite, puis passe en format lég
 
 Au 12 novembre 2026
 
-### L’écho, sans casque
+### Écho sans casque
 
-Sans casque, ce que joue le Mac revient dans son micro : peut-on retirer cet écho du son lui-même, et pas seulement les phrases en double ?
+Sans casque, le son joué par le Mac revient dans son micro : peut-on retirer cet écho du son lui-même, et pas seulement les phrases en double ?
 
 Au 10 novembre 2026
 
-### Quel moteur de transcription
+### Choix du moteur de transcription
 
 Un autre moteur que celui du Mac transcrirait-il mieux le français ?
 
@@ -958,7 +974,7 @@ Au 18 novembre 2026
 
 Le téléphone peut-il reconnaître, pendant qu’elle a lieu, une conversation qui mérite un meilleur son, sans bouton ni rendez-vous ?
 
-Une règle simple est en essai sur le téléphone de développement, mais elle n’y a pas encore tourné.
+Une règle simple est prête sur le téléphone de développement, mais n’y a pas encore tourné.
 
 Au 15 novembre 2026
 
@@ -970,7 +986,7 @@ Un essai tourne sur le téléphone de développement.
 
 Au 14 novembre 2026
 
-### Trois micros pour dire qui parle
+### Trois micros du téléphone pour dire qui parle
 
 Posé sur la table, le téléphone entend une réunion par trois micros : savoir d’où vient chaque voix aide-t-il à dire qui parle ?
 
@@ -982,7 +998,7 @@ Au 16 novembre 2026
 
 Les corrections que Claude refait d’une conversation à l’autre peuvent-elles devenir des règles que l’app applique seule ?
 
-Très peu.
+Presque pas.
 
 Au 16 novembre 2026
 
@@ -998,23 +1014,23 @@ Au 17 novembre 2026
 
 La recherche par le sens peut-elle relier d’elle-même deux conversations qui parlent de la même chose, et ces liens sont-ils justes ?
 
-Oui, sans modèle nouveau.
+Oui, sans nouveau modèle.
 
 Au 13 décembre 2026
 
-### Les moments coupés là où ça change
+### Moments coupés là où ça change
 
-Le Journal peut-il couper la journée là où quelque chose change vraiment, un appel qui commence ou finit, un rendez-vous de l’agenda, un départ, plutôt qu’au fil des morceaux d’enregistrement ?
+Le Journal peut-il découper la journée là où quelque chose change vraiment (un appel qui commence ou finit, un rendez-vous de l’agenda, un départ), plutôt qu’au fil des morceaux d’enregistrement ?
 
 Mesuré sur des journées réelles, face aux moments posés par des lecteurs qui ne voyaient ni la règle ni les faits.
 
 Au 21 novembre 2026
 
-### Une voix, une seule étiquette dans la journée
+### Une personne, une seule étiquette tant qu’on l’entend
 
-Une voix inconnue peut-elle garder la même étiquette toute la journée, pour qu’un seul nom suffise, sans que l’app la reconnaisse encore quelques jours plus tard ?
+Une voix inconnue de l’app peut-elle garder la même étiquette toute la journée, pour qu’un seul nom suffise, sans que l’app la reconnaisse encore plus de deux jours après ?
 
-Non, pas au timbre seul.
+Non, pas au seul timbre.
 
 Au 21 novembre 2026
 
@@ -1026,47 +1042,71 @@ En maquettes : un fil continu qui traverse les jours, une seule recherche, et le
 
 Au 10 novembre 2026
 
-### Des mots redits en boucle
+### Apport des captures au texte lu à l’écran
 
-Un moteur qui boucle redit la même phrase plusieurs fois de suite : cela arrive-t-il dans votre mémoire, et faut-il s’en garder ?
+Pendant un appel, Claude lit déjà le texte de l’écran : les images de l’écran l’aident-elles en plus à savoir qui était là ?
 
-Mesuré sur des semaines de transcriptions réelles.
+Non, pas pour les personnes : avec ou sans images, la relecture trouve les mêmes, et les noms viennent du texte lu à l’écran.
+
+Au 15 novembre 2026
+
+### Mots redits en boucle
+
+Un moteur de transcription qui part en boucle redit la même phrase plusieurs fois : cela arrive-t-il dans votre mémoire, et faut-il s’en protéger ?
+
+Mesuré sur plusieurs semaines de transcriptions réelles.
 
 Au 17 novembre 2026
 
-### Le bon terme, sous les yeux
+### Bon terme déjà sous les yeux
 
-Quand le bon nom est déjà dans l’invitation, dans vos contacts ou à l’écran pendant l’appel, la transcription l’écrit-elle bien ?
+Quand le bon nom figure déjà dans l’invitation, dans vos contacts ou à l’écran pendant l’appel, la transcription l’écrit-elle correctement ?
 
 Mesuré sur tout le corpus.
 
 Au 22 novembre 2026
 
-### Le vrai début d’une réunion
+### Vrai début d’une réunion
 
-Quand l’enregistrement commence avant la réunion, pendant l’attente ou l’entrée dans la visio, ou continue après, l’app peut-elle trouver seule son vrai début et sa vraie fin ?
+Quand l’enregistrement démarre avant la réunion (l’attente, l’entrée en visio) ou continue après, l’app peut-elle trouver seule le moment où elle commence et finit vraiment ?
 
-Oui, si on le lui demande.
+Oui, à condition de le lui demander.
 
 Au 24 novembre 2026
 
-### Les transcriptions qui tournent mal
+### Consommation de l’app sur le Mac
 
-Certaines transcriptions sont-elles bien plus lentes, plus fautives ou plus souvent en échec que les autres, et pourquoi ?
+Combien de processeur l’app prend-elle pour l’écoute de fond, à quel endroit, et comment diviser cette part par deux ?
+
+Le processeur utilisé par chaque tâche est désormais relevé heure par heure.
+
+Au 28 novembre 2026
+
+### Transcriptions qui tournent mal
+
+Certaines transcriptions sont-elles beaucoup plus lentes, plus fautives ou plus souvent en échec que les autres, et pourquoi ?
 
 Pas encore étudié.
 
 Au 29 novembre 2026
 
-### Le lien avec le téléphone, vu de près
+### Lien avec le téléphone, vu de près
 
-Le lien entre le Mac et le téléphone tombe-t-il à des moments qui se ressemblent ?
+Le lien entre le Mac et le téléphone tombe-t-il dans des circonstances qui se ressemblent ?
 
 Pas encore étudié.
 
 Au 29 novembre 2026
 
-### Les essais, d’après leurs propres relevés
+### Coût de la relecture
+
+Combien coûte chaque relecture de Claude, et quelles conversations coûtent bien plus que les autres ?
+
+Pas encore étudié.
+
+Au 29 novembre 2026
+
+### Essais jugés sur leurs propres relevés
 
 Les essais en cours font-ils ce pour quoi ils ont été lancés ?
 
@@ -1074,7 +1114,15 @@ Pas encore étudié.
 
 Au 29 novembre 2026
 
-### La place, jour après jour
+### Usages réels et échecs silencieux
+
+Quels gestes, quelles recherches et quels outils des agents servent vraiment, et lesquels échouent sans le signaler ?
+
+Pas encore étudié.
+
+Au 29 novembre 2026
+
+### Place occupée, jour après jour
 
 De combien la mémoire grossit-elle chaque jour, et quelles conversations échappent à l’allègement ?
 
@@ -1082,53 +1130,61 @@ Pas encore étudié.
 
 Au 29 novembre 2026
 
-### Le premier lancement sur Android
+### Premier lancement sur Android, fenêtre par fenêtre
 
-Sur un téléphone neuf, quelles fenêtres du système l’installation fait-elle apparaître, et lesquelles bloquent ?
+Sur un téléphone neuf, quelles fenêtres du système apparaissent pendant l’installation, et lesquelles bloquent ?
 
 Au 16 décembre 2026
 
-### Le travail lourd, quand le Mac est libre
+### Travail lourd quand le Mac est libre
 
-Le traitement de fond tombe-t-il pendant qu’on se sert du Mac, et pourrait-il attendre qu’il soit libre ?
+Le traitement de fond tombe-t-il pendant qu’on se sert du Mac, et pourrait-il attendre que le Mac soit libre ?
 
-En partie : une bonne part tombe pendant qu’on se sert du Mac, et l’index du sens pourrait attendre sans retarder aucun texte.
+En partie : une bonne part du traitement de fond tombe pendant qu’on se sert du Mac, et l’index de la recherche par le sens pourrait attendre sans retarder aucun texte.
 
 Au 3 décembre 2026
 
-### Le quota de Claude, réparti entre modèles
+### Angles morts de l’émulateur
+
+Quels avertissements voit-on en installant l’app hors du Play Store, et que changent les surcouches des différents fabricants ?
+
+Au 2 décembre 2026
+
+### Quota de Claude réparti entre modèles
 
 Les petites tâches de Claude, comme classer ou repérer les réserves, peuvent-elles passer à un modèle plus léger sans rien perdre ?
+
+Le passage est fait.
 
 Au 15 décembre 2026
 
 ### Le téléphone en fait plus
 
-Le téléphone peut-il prendre une part du travail, repérer la parole ou couper le son, pour soulager le Mac sans vider sa batterie ?
+Le téléphone peut-il prendre une part du travail, repérer la parole ou couper le son, pour soulager le Mac, sans vider sa batterie ?
 
 Au 14 décembre 2026
 
-### Une journée chargée, en accéléré
+### Journée chargée en accéléré
 
-Quand tout arrive en même temps, une longue réunion, l’écoute et la relecture, où le traitement s’empile-t-il ?
+Quand tout arrive en même temps, une longue réunion, l’écoute et la relecture, où le traitement s’accumule-t-il ?
 
 Au 2 décembre 2026
 
-### La mémoire vive, quand les modèles se croisent
+### Mémoire vive quand les modèles se croisent
 
-Chargés en même temps, les modèles de l’app pour la voix, la transcription et le sens prennent-ils trop de mémoire sur un Mac de 8 Go ?
+Les modèles de l’app (voix, transcription, sens), chargés en même temps, prennent-ils trop de mémoire sur un Mac de 8 Go ?
 
 Au 10 décembre 2026
 
 ### Après une mise à jour ou une longue pause
 
-Après une mise à jour, ou des mois sans ouvrir l’app, le téléphone lui retire-t-il des autorisations, et l’app le dit-elle ?
+Après une mise à jour, ou des mois sans ouvrir l’app, le téléphone lui retire-t-il des autorisations, et l’app vous le signale-t-elle ?
 
 Au 16 décembre 2026
 
-### Le premier lancement sur le Mac
+### Premier lancement sur le Mac, fenêtre par fenêtre
 
-Combien de fenêtres d’autorisation macOS montre-t-il au premier lancement, et dans quel ordre ?
+Combien de fenêtres d’autorisation macOS affiche-t-il au premier lancement, et dans quel ordre ?
 
 Pas encore mesuré.
 
