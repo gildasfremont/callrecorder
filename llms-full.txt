@@ -756,7 +756,7 @@ Si Claude ne relit que les passages douteux d’une conversation, corrige-t-il a
 
 C’est moins cher, mais il corrige moins.
 
-Au 10 décembre 2026  Voir les 56 autres recherches
+Au 10 décembre 2026  Voir les 55 autres recherches
 
 ### Moment exact de chaque mot
 
@@ -1023,14 +1023,6 @@ Au 13 décembre 2026
 Le Journal peut-il découper la journée là où quelque chose change vraiment (un appel qui commence ou finit, un rendez-vous de l’agenda, un départ), plutôt qu’au fil des morceaux d’enregistrement ?
 
 Mesuré sur des journées réelles, face aux moments posés par des lecteurs qui ne voyaient ni la règle ni les faits.
-
-Au 21 novembre 2026
-
-### Une personne, une seule étiquette tant qu’on l’entend
-
-Une voix inconnue de l’app peut-elle garder la même étiquette toute la journée, pour qu’un seul nom suffise, sans que l’app la reconnaisse encore plus de deux jours après ?
-
-Non, pas au seul timbre.
 
 Au 21 novembre 2026
 
